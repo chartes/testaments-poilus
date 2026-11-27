@@ -152,6 +152,7 @@
   <xsl:template match="*[local-name() = 'wrapper']/tei:text[@xml:id]" name="tp-testament" priority="30">
     <xsl:param name="avec-nav" select="true()"/>
     <article id="{@xml:id}" class="testament sans-sommaire-bas">
+      <xsl:call-template name="tp-bande"/>
       <xsl:if test="$avec-nav"><xsl:call-template name="tp-will-nav"/></xsl:if>
       <xsl:call-template name="tp-mode-bar"/>
       <xsl:apply-templates/>
@@ -465,15 +466,10 @@
       <xsl:when test="@facs">
         <xsl:variable name="ref" select="normalize-space(ancestor::tei:text[@xml:id][1]/tei:front/tei:div[@type = 'reference'])"/>
         <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
-        <span class="tp-pb tp-pb-facs">
+        <!-- 2026-11-27 (Maxime : « vignette => bande ») : plus de vignette ici ; l'image est dans la bande du testament
+             (modèle tei:text ci-dessous) ; le repère garde son libellé et un identifiant que la bande suit. -->
+        <span class="tp-pb tp-pb-facs" id="{tp:pb-id(.)}">
           <span class="tp-pb-lib"><xsl:value-of select="$lib"/></span>
-          <a class="tp-page-facs-lien" target="_blank" rel="noopener"
-             title="{concat('Voir l’image : ', $lib, if ($ref != '') then concat(' — Archives nationales, ', $ref) else '')}">
-            <xsl:attribute name="href"><xsl:call-template name="tp-facs-src-full"/></xsl:attribute>
-            <img class="tp-page-img" loading="lazy" alt="{$lib}">
-              <xsl:attribute name="src"><xsl:call-template name="tp-facs-src"/></xsl:attribute>
-            </img>
-          </a>
         </span>
       </xsl:when>
       <xsl:otherwise><span class="tp-pb"><xsl:call-template name="tp-page-label"/></span></xsl:otherwise>
@@ -481,6 +477,27 @@
     <xsl:call-template name="tp-page-comment"/>
   </xsl:template>
   <xsl:template match="tei:pb[ancestor::tei:div[@subtype = 'edited-from-notary-transcription']]" priority="12"/>
+  <!-- 2026-11-27 (Maxime : « vignette => bande, prev next zoom navigation, clique on met en plein écran ») : en tête d'un
+       testament (une page de dots-vue), la bande de ses pages (figure.elec-bande, bloc 8 de elec.customJs.js), image en grand
+       pour le plein écran, reliée au repère de sa page. -->
+  <xsl:function name="tp:pb-id" as="xs:string">
+    <xsl:param name="pb" as="element()"/>
+    <xsl:variable name="t" select="$pb/ancestor::tei:text[@xml:id][1]"/>
+    <xsl:sequence select="concat($t/@xml:id, '-page', count($t//tei:pb[@facs][. &lt;&lt; $pb]) + 1)"/>
+  </xsl:function>
+  <xsl:template name="tp-bande">
+    <xsl:variable name="pbs" select=".//tei:pb[@facs][not(ancestor::tei:div[@subtype = 'edited-from-notary-transcription'])]"/>
+    <xsl:if test="$pbs">
+      <figure class="elec-bande" data-cote="droite">
+        <xsl:for-each select="$pbs">
+          <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
+          <img data-cible="{tp:pb-id(.)}" alt="{normalize-space(translate($lib, '[]', ''))}">
+            <xsl:attribute name="src"><xsl:call-template name="tp-facs-src-full"/></xsl:attribute>
+          </img>
+        </xsl:for-each>
+      </figure>
+    </xsl:if>
+  </xsl:template>
   <xsl:template name="tp-page-comment">
     <xsl:variable name="t" select="normalize-space(@type)"/>
     <xsl:variable name="txt">
