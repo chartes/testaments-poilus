@@ -493,6 +493,9 @@
           <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
           <img data-cible="{tp:pb-id(.)}" alt="{normalize-space(translate($lib, '[]', ''))}">
             <xsl:attribute name="src"><xsl:call-template name="tp-facs-src-full"/></xsl:attribute>
+            <xsl:if test="@corresp">
+              <xsl:attribute name="data-manifest" select="@corresp"/>
+            </xsl:if>
           </img>
         </xsl:for-each>
       </figure>
@@ -541,8 +544,22 @@
     <xsl:value-of select="concat($elec-base, '/testaments-poilus/images/vignettes/', substring-before($fn, '.jpg'), '_ptt.jpg')"/>
   </xsl:template>
   <xsl:template name="tp-facs-src-full">
-    <xsl:variable name="fn"><xsl:call-template name="tp-facs-nom"/></xsl:variable>
-    <xsl:value-of select="concat($elec-base, '/testaments-poilus/images/sources/', $fn)"/>
+    <xsl:choose>
+      <xsl:when test="matches(@facs, '^https?://')"><xsl:value-of select="@facs"/></xsl:when>
+      <xsl:otherwise>
+        <xsl:variable name="fn"><xsl:call-template name="tp-facs-nom"/></xsl:variable>
+        <xsl:value-of select="concat($elec-base, '/testaments-poilus/images/sources/', $fn)"/>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+  <xsl:template match="tei:graphic[matches(@url, '^https?://')]" priority="10">
+    <xsl:variable name="id"><xsl:call-template name="id"/></xsl:variable>
+    <a id="{$id}" href="#{$id}">
+      <img src="{@url}" alt="{normalize-space(string-join((parent::tei:figure/tei:figDesc, .), ' '))}">
+        <xsl:if test="@rend"><xsl:attribute name="align" select="@rend"/></xsl:if>
+        <xsl:if test="@corresp"><xsl:attribute name="data-manifest" select="@corresp"/></xsl:if>
+      </img>
+    </a>
   </xsl:template>
   <xsl:template name="tp-facs-nom">
     <xsl:choose>
