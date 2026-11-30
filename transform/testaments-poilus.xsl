@@ -152,7 +152,6 @@
   <xsl:template match="*[local-name() = 'wrapper']/tei:text[@xml:id]" name="tp-testament" priority="30">
     <xsl:param name="avec-nav" select="true()"/>
     <article id="{@xml:id}" class="testament sans-sommaire-bas">
-      <xsl:call-template name="tp-bande"/>
       <xsl:if test="$avec-nav"><xsl:call-template name="tp-will-nav"/></xsl:if>
       <xsl:call-template name="tp-mode-bar"/>
       <xsl:apply-templates/>
@@ -459,15 +458,12 @@
     <a class="externalLink" href="{@target}" target="_blank" style="color:#5f004d"><xsl:apply-templates mode="tp-inline"/></a>
   </xsl:template>
   <xsl:template match="tei:title" mode="tp-inline"><span style="font-style:italic"><xsl:apply-templates mode="tp-inline"/></span></xsl:template>
-  <!-- 2026-11-26 (Maxime : « arrêter cette séparation entre texte et image » ; les images seront publiées sur Nakala, manifestes
-       sur GitLab) : texte en pleine largeur ; au repère [Nième page], une petite vignette de la page, qui ouvre l'image en grand. -->
+  <!-- Les liens a.pb sont convertis par dots-vue en vignettes qui ouvrent le bon canvas dans Mirador. -->
   <xsl:template match="tei:pb" priority="10">
     <xsl:choose>
-      <xsl:when test="@facs">
-        <xsl:variable name="ref" select="normalize-space(ancestor::tei:text[@xml:id][1]/tei:front/tei:div[@type = 'reference'])"/>
+      <xsl:when test="@facs and @corresp">
         <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
-        <!-- 2026-11-27 (Maxime : « vignette => bande ») : plus de vignette ici ; l'image est dans la bande du testament
-             (modèle tei:text ci-dessous) ; le repère garde son libellé et un identifiant que la bande suit. -->
+        <a class="pb" href="{@facs}" data-manifest="{@corresp}" aria-label="Ouvrir l’image dans Mirador"/>
         <span class="tp-pb tp-pb-facs" id="{tp:pb-id(.)}">
           <span class="tp-pb-lib"><xsl:value-of select="$lib"/></span>
         </span>
@@ -477,30 +473,11 @@
     <xsl:call-template name="tp-page-comment"/>
   </xsl:template>
   <xsl:template match="tei:pb[ancestor::tei:div[@subtype = 'edited-from-notary-transcription']]" priority="12"/>
-  <!-- 2026-11-27 (Maxime : « vignette => bande, prev next zoom navigation, clique on met en plein écran ») : en tête d'un
-       testament (une page de dots-vue), la bande de ses pages (figure.elec-bande, bloc 8 de elec.customJs.js), image en grand
-       pour le plein écran, reliée au repère de sa page. -->
   <xsl:function name="tp:pb-id" as="xs:string">
     <xsl:param name="pb" as="element()"/>
     <xsl:variable name="t" select="$pb/ancestor::tei:text[@xml:id][1]"/>
     <xsl:sequence select="concat($t/@xml:id, '-page', count($t//tei:pb[@facs][. &lt;&lt; $pb]) + 1)"/>
   </xsl:function>
-  <xsl:template name="tp-bande">
-    <xsl:variable name="pbs" select=".//tei:pb[@facs][not(ancestor::tei:div[@subtype = 'edited-from-notary-transcription'])]"/>
-    <xsl:if test="$pbs">
-      <figure class="elec-bande" data-cote="droite">
-        <xsl:for-each select="$pbs">
-          <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
-          <img data-cible="{tp:pb-id(.)}" alt="{normalize-space(translate($lib, '[]', ''))}">
-            <xsl:attribute name="src"><xsl:call-template name="tp-facs-src-full"/></xsl:attribute>
-            <xsl:if test="@corresp">
-              <xsl:attribute name="data-manifest" select="@corresp"/>
-            </xsl:if>
-          </img>
-        </xsl:for-each>
-      </figure>
-    </xsl:if>
-  </xsl:template>
   <xsl:template name="tp-page-comment">
     <xsl:variable name="t" select="normalize-space(@type)"/>
     <xsl:variable name="txt">
@@ -553,13 +530,17 @@
     </xsl:choose>
   </xsl:template>
   <xsl:template match="tei:graphic[matches(@url, '^https?://')]" priority="10">
-    <xsl:variable name="id"><xsl:call-template name="id"/></xsl:variable>
-    <a id="{$id}" href="#{$id}">
-      <img src="{@url}" alt="{normalize-space(string-join((parent::tei:figure/tei:figDesc, .), ' '))}">
-        <xsl:if test="@rend"><xsl:attribute name="align" select="@rend"/></xsl:if>
-        <xsl:if test="@corresp"><xsl:attribute name="data-manifest" select="@corresp"/></xsl:if>
-      </img>
-    </a>
+    <xsl:choose>
+      <xsl:when test="@corresp"><a class="pb" href="{@url}" data-manifest="{@corresp}" aria-label="Ouvrir l’image dans Mirador"/></xsl:when>
+      <xsl:otherwise>
+        <xsl:variable name="id"><xsl:call-template name="id"/></xsl:variable>
+        <a id="{$id}" href="#{$id}">
+          <img src="{@url}" alt="{normalize-space(string-join((parent::tei:figure/tei:figDesc, .), ' '))}">
+            <xsl:if test="@rend"><xsl:attribute name="align" select="@rend"/></xsl:if>
+          </img>
+        </a>
+      </xsl:otherwise>
+    </xsl:choose>
   </xsl:template>
   <xsl:template name="tp-facs-nom">
     <xsl:choose>
