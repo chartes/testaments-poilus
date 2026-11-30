@@ -322,7 +322,7 @@
       <!-- 2026-10-19 : page « Les testaments » : son titre, puis le sommaire de DoTS (années), sans la barre
            d'années ni la liste refaites à la main (décision de Maxime) -->
       <xsl:when test="$seul and $lbl = 'Les testaments'">
-        <h1 class="head">Les testaments</h1>
+        <h1 class="head sans-image">Les testaments</h1>
       </xsl:when>
       <xsl:otherwise>
         <xsl:apply-imports/>
@@ -349,7 +349,8 @@
                            or ($niveau = 'annee' and @y = $y)
                            or ($niveau = 'mois' and @y = $y and @m = $m)
                            or ($niveau = 'jour' and @when = $when)]"/>
-    <section class="tp-groupe" id="{$cour}">
+    <!-- 2026-11-30 : pages année/mois sans fac-similé → classe sans-image (le JS commun y masque Mirador et le bouton image) -->
+    <section class="tp-groupe{if ($niveau = ('annee', 'mois', 'portail')) then ' sans-image' else ''}" id="{$cour}">
       <!-- navigation année/mois/jour retirée (sommaire de dots-vue) -->
       <!-- niveau jour : la page du jour affiche le premier testament du jour (pas de page de jour vide) -->
       <xsl:if test="$niveau = 'jour' and $dedans[1]">
