@@ -461,6 +461,7 @@
   <xsl:template match="tei:title" mode="tp-inline"><span style="font-style:italic"><xsl:apply-templates mode="tp-inline"/></span></xsl:template>
   <!-- Les liens a.pb sont convertis par dots-vue en vignettes qui ouvrent le bon canvas dans Mirador. -->
   <xsl:template match="tei:pb" priority="10">
+    <xsl:if test="@break = 'no'"><span class="tp-pb-hyph">-</span></xsl:if>
     <xsl:choose>
       <xsl:when test="@facs and @corresp">
         <xsl:variable name="lib"><xsl:call-template name="tp-page-label"/></xsl:variable>
@@ -473,7 +474,16 @@
     </xsl:choose>
     <xsl:call-template name="tp-page-comment"/>
   </xsl:template>
-  <xsl:template match="tei:pb[ancestor::tei:div[@subtype = 'edited-from-notary-transcription']]" priority="12"/>
+  <!-- 2026-12-03 (parité ÉLEC) : testament illisible, édité d'après la copie du notaire (testament 18).
+       Transcription : rien du testament (l'enveloppe reste), une note ; Édition : une note, puis le texte de la copie
+       avec ses pages. Les deux notes sont celles de l'ancien site. -->
+  <xsl:template match="tei:div[@subtype = 'edited-from-notary-transcription']" priority="30">
+    <p class="tp-tr editorialComment tp-note-notariale">Note des auteurs de l’édition : nous ne fournissons pas de transcription du testament qui est illisible.</p>
+    <div class="tp-ed tp-notariale">
+      <p class="editorialComment tp-note-notariale">Note des auteurs de l’édition : le testament est illisible ; sauf pour ce qui concerne l’enveloppe, l’édition ci-dessous est donnée à partir de la transcription notariale.</p>
+      <xsl:next-match/>
+    </div>
+  </xsl:template>
   <xsl:function name="tp:pb-id" as="xs:string">
     <xsl:param name="pb" as="element()"/>
     <xsl:variable name="t" select="$pb/ancestor::tei:text[@xml:id][1]"/>
@@ -556,6 +566,26 @@
     <span class="tp-tr tp-var"><xsl:apply-templates select="tei:orig/node() | tei:abbr/node() | tei:sic/node()"/></span>
     <span class="tp-ed tp-var"><xsl:apply-templates select="tei:reg/node() | tei:expan/node() | tei:corr/node()"/></span>
   </xsl:template>
+  <!-- 2026-12-03 (parité ÉLEC) : sic et corr hors choice : sic en Transcription, corr en Édition. -->
+  <xsl:template match="tei:sic[not(parent::tei:choice)]" priority="30">
+    <span class="tp-tr tp-var"><xsl:apply-templates/></span>
+  </xsl:template>
+  <xsl:template match="tei:corr[not(parent::tei:choice)]" priority="30">
+    <span class="tp-ed tp-var"><xsl:apply-templates/></span>
+  </xsl:template>
+  <!-- 2026-12-03 (parité ÉLEC) : ligne de points (testament 123) et post-scriptum en marge (testament 126) : mentions de
+       l'ancien site en Transcription ; la ligne de points n'est pas reproduite en Édition. -->
+  <xsl:template match="tei:seg[@type = 'pointsLine_inline']" priority="30">
+    <span class="tp-tr editorialComment">(ligne de points)</span>
+  </xsl:template>
+  <xsl:template match="tei:postscript[@rend = 'margin-left']" priority="30">
+    <span class="tp-tr editorialComment">(En marge de gauche)</span>
+    <xsl:next-match/>
+  </xsl:template>
+  <!-- 2026-12-03 (parité ÉLEC) : mot écrit en trop, entre chevrons (CSS). -->
+  <xsl:template match="tei:surplus" priority="20">
+    <span class="surplus"><xsl:apply-templates/></span>
+  </xsl:template>
   <xsl:template match="tei:ex" priority="20">
     <span class="tp-ex"><xsl:apply-templates/></span>
   </xsl:template>
@@ -589,7 +619,12 @@
     <span class="{local-name()}"><xsl:apply-templates/></span>
   </xsl:template>
   <xsl:template match="tei:subst" priority="20">
-    <span class="subst"><xsl:apply-templates select="*"/></span>
+    <span class="subst">
+      <xsl:for-each select="*">
+        <xsl:if test="position() > 1"><span class="tp-tr tp-sp"/></xsl:if>
+        <xsl:apply-templates select="."/>
+      </xsl:for-each>
+    </span>
   </xsl:template>
   <xsl:template match="tei:del" priority="20">
     <del class="tp-tr tp-del"><xsl:apply-templates/></del>
@@ -608,6 +643,10 @@
   </xsl:template>
   <!-- figure dont la légende (figDesc) répète le titre (head) : seul le titre s'affiche -->
   <xsl:template match="tei:figure/tei:figDesc[normalize-space(.) != '' and normalize-space(.) = normalize-space(../tei:head)]" priority="30"/>
+  <xsl:template match="tei:front/tei:docDate/tei:placeName[preceding-sibling::tei:date][not(contains(string-join(preceding-sibling::text(), ''), '.'))]" priority="20">
+    <xsl:text>. </xsl:text>
+    <xsl:next-match/>
+  </xsl:template>
   <xsl:template match="tei:front/tei:docDate" priority="20">
     <xsl:variable name="id" select="string(ancestor::tei:text[@xml:id][1]/@xml:id)"/>
     <xsl:variable name="n" select="number(substring-after($id, 'will-'))"/>
@@ -627,10 +666,23 @@
       <xsl:apply-templates/>
     </p>
   </xsl:template>
-  <xsl:template match="tei:front//tei:persName[@ref[starts-with(., '#')]] | tei:front//tei:placeName[@ref[starts-with(., '#')]]" priority="25">
+  <xsl:template match="tei:front//tei:persName[@ref[starts-with(., '#')]]
+      | tei:front//tei:placeName[@ref[starts-with(., '#')]]
+      | tei:body//tei:persName[@rend = 'index-link'][starts-with(@ref, '#')]" priority="25">
+    <xsl:variable name="edition-only" select="exists(ancestor::tei:body)"/>
+    <xsl:variable name="content">
+      <xsl:choose>
+        <xsl:when test="$edition-only"><xsl:next-match/></xsl:when>
+        <xsl:otherwise><xsl:apply-templates/></xsl:otherwise>
+      </xsl:choose>
+    </xsl:variable>
+    <xsl:if test="$edition-only">
+      <span class="tp-tr"><xsl:sequence select="$content"/></span>
+    </xsl:if>
     <a>
       <xsl:attribute name="class">
-        <xsl:value-of select="concat('tp-linkToIndex linkToIndex ', local-name(), '-linked')"/>
+        <xsl:value-of select="concat('tp-linkToIndex linkToIndex ', local-name(), '-linked',
+          if ($edition-only) then ' tp-ed tp-index-occurrence' else '')"/>
       </xsl:attribute>
       <xsl:variable name="unite" select="substring-after(normalize-space(@ref), '#')"/>
       <xsl:attribute name="href">
@@ -645,7 +697,7 @@
           <xsl:otherwise>Consulter la notice de ce lieu dans l’index des lieux de décès</xsl:otherwise>
         </xsl:choose>
       </xsl:attribute>
-      <xsl:apply-templates/>
+      <xsl:sequence select="$content"/>
     </a>
   </xsl:template>
   <xsl:template match="tei:handShift">

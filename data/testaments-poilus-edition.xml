@@ -1882,7 +1882,7 @@
                         <reg>.</reg>
                         <orig> : </orig>
                      </choice></head>
-                  <p>Je soussigné <persName corresp="testateurs-G" ref="#EAGorand">Émile Gorand</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-G" ref="#EAGorand">Émile Gorand</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/> né le 4 <choice>
@@ -2148,7 +2148,7 @@
                <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.b4af7899/8e55bf16857e12ff3b54460d3618970f506e992f/full/max/0/default.jpg" type="envelope" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-005.json"/>
                <div type="envelope">
                   <p><hi rend="doubleUnderlined">À n’ouvrir qu’après ma mort</hi>
-                     <seg rend="right"><persName ref="#EDriancourt" corresp="testateurs-D"><surname>Driancourt</surname></persName></seg>
+                     <seg rend="right"><persName rend="index-link" ref="#EDriancourt" corresp="testateurs-D"><surname>Driancourt</surname></persName></seg>
                   </p>
                   <p>
                      <address><addrLine><choice><reg>À</reg><orig>à</orig></choice> Monsieur A. Ploix<choice><reg>,</reg><orig/></choice> </addrLine>
@@ -2161,7 +2161,7 @@
                      <cb/>
                      <seg rend="left"><seg type="signature"><persName ref="#EDriancourt" corresp="testateurs-D"><surname>Driancourt</surname></persName></seg><!--<choice><reg>,</reg><orig/></choice>--><lb/>
                      le 1<hi rend="supUnderlined">er</hi> août 1914</seg> <cb/>
-                     <seg rend="right"><persName ref="#EDriancourt" corresp="testateurs-D">Etienne
+                     <seg rend="right"><persName rend="index-link" ref="#EDriancourt" corresp="testateurs-D">Etienne
                         <surname>Driancourt</surname></persName><choice><reg>,</reg><orig/></choice><lb/> caporal au 51<hi rend="supUnderlined">e</hi> d’Infanterie<lb/> 3<hi rend="supUnderlined">e</hi> C<hi rend="supUnderlined">ie</hi> à Beauvais (Oise)</seg> </p>
                      <!--NP: ajouter la photo du verso de l'enveloppe <pb/>
                      suivi de quatre signatures de Driancourt 
@@ -2215,7 +2215,7 @@
                         <orig>Août </orig>
                      </choice>1914</dateline>
                   <space dim="vertical" quantity="4" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#JBernel">Joseph
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#JBernel">Joseph
                         <surname>Bernel</surname></persName><lb/> déclare donner tout ce que je<lb/>
                      possède à ma femme Madame<lb/> Marguerite Bernel<choice><orig/><reg>,</reg></choice> en ce qui<lb/> concerne l’<choice>
                         <reg>argent,</reg>
@@ -2364,7 +2364,7 @@
             <body>
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.c105u35p/bdcb25328f33457adcae04f544f36fb875049ad6/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-009.json"/>
-                  <p>Je soussigné <persName corresp="testateurs-D" ref="#MDumont">Marcel Dumont</persName><choice><reg>,</reg><orig/></choice> sain de<lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-D" ref="#MDumont">Marcel Dumont</persName><choice><reg>,</reg><orig/></choice> sain de<lb/>
                      corps et d’esprit<choice><reg>,</reg><orig/></choice> déclare constituer ma<lb/> femme Marguerite Bossoreil mon
                      héritière<lb/> pour toute la quotité disponible que me<lb/> permettent la loi
                      et mon contrat de<lb/> mariage<choice><reg>,</reg><orig/></choice> et l’institue usufruitière sa vie<lb/> durant
@@ -2714,7 +2714,7 @@
                         <expan> M<ex>onsieur</ex></expan>
                         <abbr type="obsolete"> M<hi rend="supUnderlined">r</hi></abbr>
                      </choice>
-                     <persName corresp="testateurs-G" ref="#EGrandjean">
+                     <persName rend="index-link" corresp="testateurs-G" ref="#EGrandjean">
                         Emile Jean Léon <lb/>
                         Grandjean</persName><choice><reg>,</reg><orig/></choice><lb/> 7 <choice>
                         <abbr>B<hi rend="supUnderlined">d</hi></abbr>
@@ -2752,7 +2752,7 @@
                   <p>Acte de <choice>
                         <sic>donnation</sic>
                         <corr>donation</corr>
-                     </choice><lb/> entre <persName corresp="testateurs-L" ref="#PALacroix">Auguste Lacroix</persName> et
+                     </choice><lb/> entre <persName rend="index-link" corresp="testateurs-L" ref="#PALacroix">Auguste Lacroix</persName> et
                      Sophie<lb/> Pradatié son épouse. </p>
                   <space dim="vertical" quantity="1" unit="lines"/>
                   <p>Je soussigné déclare faire<lb/> donation à ma femme de la<lb/> 
@@ -3018,7 +3018,7 @@
                               <surname>Heppe</surname></persName></seg></signed>
                   <space dim="vertical" quantity="1" unit="lines"/>
                   <postscript>
-                     <p><persName corresp="testateurs-H" ref="#CHeppe">Camille <surname>Heppe</surname></persName><choice><reg>,</reg><orig/></choice><lb/> 30
+                     <p><persName rend="index-link" corresp="testateurs-H" ref="#CHeppe">Camille <surname>Heppe</surname></persName><choice><reg>,</reg><orig/></choice><lb/> 30
                         avenue Marceau<choice><reg>.</reg><orig/></choice></p>
                   </postscript>
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.b1b7o8yr/e27b64337d5563721e1292626982af8b8173dd55/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-015.json"/>
@@ -3034,7 +3034,7 @@
                   <p>Ceci est mon testament<lb/>
                      <seg type="signature" rend="centred"><persName corresp="testateurs-H" ref="#CHeppe">C. <surname>Heppe</surname></persName></seg></p>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p rend="right"><persName corresp="testateurs-H" ref="#CHeppe">Camille
+                  <p rend="right"><persName rend="index-link" corresp="testateurs-H" ref="#CHeppe">Camille
                         <surname>Heppe</surname></persName></p>
                   <p>
                      <address><addrLine><choice><orig>à</orig><reg>À</reg></choice> remettre à Maître Ploix<choice><reg>,</reg><orig/></choice></addrLine><lb/>
@@ -3158,7 +3158,7 @@
                      </choice></dateline>
                   <signed rend="right"><seg type="signature"><persName corresp="testateurs-D" ref="#EDubois"><forename>E.</forename> <surname>Dubois</surname></persName></seg></signed>
                   <postscript rend="right">
-                     <p><persName corresp="testateurs-D" ref="#EDubois">Emile 
+                     <p><persName rend="index-link" corresp="testateurs-D" ref="#EDubois">Emile
                         Dubois</persName><choice><reg>,</reg><orig/></choice><lb/> 47 <choice>
                            <abbr>B<hi rend="sup">d</hi></abbr>
                            <expan>b<ex>oulevar</ex>d</expan>
@@ -3206,7 +3206,7 @@
                         <sic>Avril</sic>
                      </choice> 1914</dateline>
                   <p>Je soussigné
-                     <persName corresp="testateurs-B" ref="#JBaumont">Jules Baumont</persName><choice>
+                     <persName rend="index-link" corresp="testateurs-B" ref="#JBaumont">Jules Baumont</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice> demeurant à Paris<lb/>
@@ -3497,7 +3497,7 @@
                   <p><seg type="title" rend="centred">Testament</seg></p>
                   <space dim="vertical" quantity="1" unit="lines"/>
                   <p>Aujourd’hui <!--<supplied resp="#editors">le</supplied>--> 2 août 1914<choice><reg>,</reg><orig/></choice><lb/> moi,
-                     <persName corresp="testateurs-G" ref="#MGoigoux">Marcel Maurice Goigoux</persName><choice><reg>,</reg><orig/></choice><lb/> sain de
+                     <persName rend="index-link" corresp="testateurs-G" ref="#MGoigoux">Marcel Maurice Goigoux</persName><choice><reg>,</reg><orig/></choice><lb/> sain de
                      corps et d’esprit<choice><reg>,</reg><orig/></choice><lb/>
                      <choice>
                         <reg>je</reg>
@@ -3574,7 +3574,7 @@
                         <reg>août</reg>
                         <orig>Août</orig>
                      </choice> 1914</dateline>
-                  <p>Moi <persName corresp="testateurs-G" ref="#FGonthier">François Gonthier</persName><choice>
+                  <p>Moi <persName rend="index-link" corresp="testateurs-G" ref="#FGonthier">François Gonthier</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/> avant de partir rejoindre mon<lb/> corps pour prendre part à
@@ -3710,7 +3710,7 @@
                <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.fb0fz54n/37591c697745d0c34d2100daa39dce5c2b2c4f94/full/max/0/default.jpg" type="envelope" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-022.json"/>
                <div type="envelope">
                   <p>Testament à <lb/>
-                     <persName corresp="testateurs-H" ref="#CHerpin">C. <surname>Herpin</surname></persName><choice>
+                     <persName rend="index-link" corresp="testateurs-H" ref="#CHerpin">C. <surname>Herpin</surname></persName><choice>
                         <reg>. </reg>
                         <orig/></choice><lb/>
                      <choice>
@@ -3816,7 +3816,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.dba7d24m/cbff274bdebdf42a15170601d75f618b8bc2d9b9/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-024.json"/>
                   <head>Ceci est mon testament</head>
-                  <p>Je déclare, moi <persName corresp="testateurs-P" ref="#LFPegorier">Pégorier<lb/> Léon
+                  <p>Je déclare, moi <persName rend="index-link" corresp="testateurs-P" ref="#LFPegorier">Pégorier<lb/> Léon
                         François</persName>, léguer tout ce que<lb/> je possède à ma femme<lb/>
                      Jeanne <choice>
                         <orig>Emilie</orig>
@@ -3908,7 +3908,7 @@
                   <signed><seg type="signature"><persName corresp="testateurs-P" ref="#APoy">A.
                            <surname>Poy</surname></persName></seg></signed>
                   <postscript>
-                     <p><persName corresp="testateurs-P" ref="#APoy">Alphonse Poy</persName>, 7 <choice>
+                     <p><persName rend="index-link" corresp="testateurs-P" ref="#APoy">Alphonse Poy</persName>, 7 <choice>
                            <reg>passage</reg>
                            <orig>Passage</orig>
                         </choice> Thiéré<choice><reg>,</reg><orig/></choice><lb/> Paris.</p>
@@ -4121,7 +4121,7 @@
                      <reg>, </reg>
                      <orig> </orig>
                      </choice>
-                     <persName corresp="testateurs-T" ref="#JSTardy">Joseph<lb/> Tardy</persName><lb/> demeurant au n°42 <choice>
+                     <persName rend="index-link" corresp="testateurs-T" ref="#JSTardy">Joseph<lb/> Tardy</persName><lb/> demeurant au n°42 <choice>
                         <expan>f<ex>aubour</ex>g </expan>
                         <abbr>fg </abbr>
                      </choice>
@@ -4149,7 +4149,7 @@
                      </choice><lb/> un livret n°75-1826.094 délivré<lb/> dans le département de la Seine<lb/> au nom de <choice>
                         <reg>M.</reg>
                         <orig>M<hi rend="sup">r</hi></orig>
-                     </choice> <persName corresp="testateurs-T" ref="#JSTardy">Tardy Joseph Séraphin</persName>. </p>
+                     </choice> <persName rend="index-link" corresp="testateurs-T" ref="#JSTardy">Tardy Joseph Séraphin</persName>. </p>
                   <p rend="right">Fait à Paris, le 2 <choice>
                         <reg>août</reg>
                         <orig>Août</orig>
@@ -4161,7 +4161,7 @@
                         <orig/>
                      </choice>-->
                   </signed>
-                  <postscript><p>Monsieur <persName corresp="testateurs-T" ref="#JSTardy">Joseph Séraphin Tardy</persName><choice><reg>,</reg><orig/></choice><lb/> né à Curienne le 16 mai
+                  <postscript><p>Monsieur <persName rend="index-link" corresp="testateurs-T" ref="#JSTardy">Joseph Séraphin Tardy</persName><choice><reg>,</reg><orig/></choice><lb/> né à Curienne le 16 mai
                      1880<choice><reg>,</reg><orig/></choice><lb/> à Curienne, Savoie, fils de <lb/> Louis Tardy et de Billard Jacqueline<choice>
                         <reg>.</reg>
                         <orig/>
@@ -4350,7 +4350,7 @@
                      <reg>, </reg>
                      <orig> </orig>
                      </choice>
-                     <persName corresp="testateurs-M" ref="#MMathelin">Maurice Victor<lb/> Mathelin</persName><choice><orig/><reg>,</reg></choice> demeurant au
+                     <persName rend="index-link" corresp="testateurs-M" ref="#MMathelin">Maurice Victor<lb/> Mathelin</persName><choice><orig/><reg>,</reg></choice> demeurant au
                      17 <choice>
                         <reg>avenue</reg>
                         <orig>Avenue</orig>
@@ -4423,7 +4423,7 @@
             <body>
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.c0daz9qi/0f3769b46d5cfb27d44e853bf8913dfc4c898579/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-032.json"/>
-                  <p>Je soussigné <persName corresp="testateurs-D" ref="#HDelepine">H. Delépine</persName>, sain de<lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-D" ref="#HDelepine">H. Delépine</persName>, sain de<lb/>
                      corps et d’esprit, déclare <choice>
                         <sic>légué</sic>
                         <corr>léguer</corr>
@@ -4852,7 +4852,7 @@
                      </choice> soussigné<choice>
                         <reg/>
                         <orig>,</orig>
-                     </choice> <persName corresp="testateurs-C" ref="#ECheiney">Edouard<lb/> Louis Cheiney</persName>, demeurant<lb/> à Paris <app>
+                     </choice> <persName rend="index-link" corresp="testateurs-C" ref="#ECheiney">Edouard<lb/> Louis Cheiney</persName>, demeurant<lb/> à Paris <app>
                         <lem>6</lem>
                         <note type="comment">La minute indique pour sa part 62 rue Dorian.</note>
                      </app> rue Dorian<choice><reg>,</reg><orig/></choice><lb/> déclare instituer pour mon<lb/> légataire universel
@@ -4911,7 +4911,7 @@
                   <p>Je soussigné<choice>
                         <reg>,</reg>
                         <orig/>
-                     </choice> moi <persName corresp="testateurs-C" ref="#AChemin">Ange Pierre Joseph<lb/>
+                     </choice> moi <persName rend="index-link" corresp="testateurs-C" ref="#AChemin">Ange Pierre Joseph<lb/>
                         Chemin</persName><choice>
                         <reg>,</reg>
                         <orig/>
@@ -4987,7 +4987,7 @@
                         <orig/> 
                      </choice></head>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Moi <persName corresp="testateurs-C" ref="#AMCornillault">Armand Marcel Corni<lb break="no"/>llault</persName>
+                  <p>Moi <persName rend="index-link" corresp="testateurs-C" ref="#AMCornillault">Armand Marcel Corni<lb break="no"/>llault</persName>
                      <choice><orig/><reg>,</reg></choice> sain de corps et<lb/> d’esprit, <damage agent="dirt">je</damage> donne et
                      lègue<lb/> à ma <damage agent="dirt">fem</damage>me<choice><orig/><reg>,</reg></choice> Lucienne Yvonne<lb/>
                      Cornillau<damage agent="dirt">lt</damage> née Contrel<choice><orig/><reg>,</reg></choice> d’une<lb/> façon
@@ -5027,7 +5027,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.aeed6m23/ef2d9eee94ff258be36c6f9d8330abe5976741a7/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-041.json"/>
                   <!--FC cctobre 2016 <space dim="vertical" quantity="5"/>-->
-                  <p>Je soussigné <persName corresp="testateurs-D" ref="#PMDumesny">Dumesny Paul<lb/> Marcel</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-D" ref="#PMDumesny">Dumesny Paul<lb/> Marcel</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice> par ce présent papier<choice><reg>,</reg><orig/></choice><lb/>
@@ -5233,12 +5233,12 @@
                   <pb type="envelope" facs="https://api.nakala.fr/iiif/10.34847/nkl.fa7cu62i/4663a9d80ee3e2e62504cc64a4820cefda1026b8/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-043.json"/>
                   <!--<p><supplied resp="#editors">Enveloppe recto :</supplied></p>-->
                   <p><hi rend="underlined">Testament</hi></p>
-                  <p><persName corresp="testateurs-L" ref="#CRLaederich">M. Laederich</persName></p>
+                  <p><persName rend="index-link" corresp="testateurs-L" ref="#CRLaederich">M. Laederich</persName></p>
                </div>
                <div type="envelope-verso">
                   <pb type="envelope-verso" facs="https://api.nakala.fr/iiif/10.34847/nkl.fa7cu62i/bcde14723ef7c6dfd34837c3fba5470919d2ac55/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-043.json"/>
                   <p><!--FC <supplied resp="#editors">Enveloppe verso :</supplied>-->Paris, ce 4 août 1914</p>
-                  <p><persName corresp="testateurs-L" ref="#CRLaederich">R. <surname>Laederich</surname></persName></p>
+                  <p><persName rend="index-link" corresp="testateurs-L" ref="#CRLaederich">R. <surname>Laederich</surname></persName></p>
                </div>
             </body>
          </text><text xml:id="will-044">
@@ -5267,7 +5267,7 @@
                   <p>Je soussigné<choice>
                         <reg>,</reg>
                         <orig/>
-                     </choice> <persName corresp="testateurs-L" ref="#ALapraz">Lapraz Albert</persName><choice>
+                     </choice> <persName rend="index-link" corresp="testateurs-L" ref="#ALapraz">Lapraz Albert</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/> déclare <choice><sic>donné</sic><corr>donner</corr></choice> à mon<lb/> épouse<choice><reg>,</reg><orig/></choice> 
@@ -5481,7 +5481,7 @@
                         <orig/> 
                      </choice></dateline>
                   <space dim="vertical" quantity="3" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-T" ref="#AVTitard">Titard Alexandre Victor</persName><choice><reg>,</reg><orig/></choice><lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-T" ref="#AVTitard">Titard Alexandre Victor</persName><choice><reg>,</reg><orig/></choice><lb/>
                      demeurant à <choice>
                         <reg>Saint-Fargeau</reg>
                         <orig>Saint Fargeau</orig>
@@ -5592,7 +5592,7 @@
                   <!-- FC nov. 2016 corrigé images -->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.4a2afm48/5fcd72c878d9b0e1409215513a2688df2d398c9c/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-048.json"/>
                   <head>Ceci est mon testament</head>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#VNBoch">Boch Nicolas</persName> de<lb/> 
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#VNBoch">Boch Nicolas</persName> de<lb/>
                      <choice><orig>Val d’Isère</orig><reg>Val-d’Isère</reg></choice> <choice>
                         <reg>(Savoie)</reg>
                         <orig>savoie</orig>
@@ -5636,7 +5636,7 @@
                <div type="falseEnvelope">
                   <p><address>
                        <addrLine>Madame<lb/>
-                      <persName corresp="testateurs-B" ref="#VNBoch">Boch Nicolas</persName></addrLine>
+                      <persName rend="index-link" corresp="testateurs-B" ref="#VNBoch">Boch Nicolas</persName></addrLine>
                      <addrLine><choice><orig>Val d’Isère</orig><reg>Val-d’Isère</reg></choice><choice><reg>, </reg><orig/></choice><supplied resp="#editors">La</supplied> Daille<lb/>
                     (Savoie)</addrLine></address>
                   </p>
@@ -5708,7 +5708,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.c4bb05ma/4335d1e954a8732777607ed9949f59f5803cef72/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-050.json"/>
                   <head>Ceci est mon testament</head>
-                  <p>Je soussigné <persName corresp="testateurs-C" ref="#JECoureau">Jules Eugène<lb/> Coureau</persName><choice><reg>,</reg><orig/></choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-C" ref="#JECoureau">Jules Eugène<lb/> Coureau</persName><choice><reg>,</reg><orig/></choice>
                      demeurant à<lb/> Paris 42 rue Vitruve<choice>
                         <reg>,</reg>
                         <orig/>
@@ -5780,7 +5780,7 @@
             <body>
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.fe74pfkj/8daa165ef8c2c725a489ba73903b19476fb06a10/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-051.json"/>
-                  <p>Je soussigné <persName corresp="testateurs-L" ref="#JELaforet">Jules Laforêt</persName>, 14 <choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-L" ref="#JELaforet">Jules Laforêt</persName>, 14 <choice>
                         <reg>rue</reg>
                         <orig>Rue</orig>
                      <!-- FC nov. 2016 -->
@@ -5844,7 +5844,7 @@
                   <!-- FC nov. 2016 modifié images -->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.ea7bk14m/65bb85b69ca607169f030f44e3d4aea29b069bc1/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-052.json"/>
                   <head>Ceci est mon testament.</head>
-                  <p>Je soussigné, <persName corresp="testateurs-M" ref="#PCVMartin">Martin, Pierre, Charles<lb/>
+                  <p>Je soussigné, <persName rend="index-link" corresp="testateurs-M" ref="#PCVMartin">Martin, Pierre, Charles<lb/>
                         Victor</persName>, comptable, sur le point de partir<lb/> pour rejoindre
                      l’armée et désirant donner<lb/> à Mademoiselle Arhel, Emilie, demeurant<lb/>
                      avec moi au 57 de la rue Sedaine à Paris,<lb/> un témoignage de mon affection
@@ -5895,7 +5895,7 @@
             <body>
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.2fdd2z9y/43ff1aa2ab7315f9610c45ddbffe37f57f0be55d/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-053.json"/>
-                  <p>Je soussigné <persName corresp="testateurs-C" ref="#LAPCanivenq">Louis Albert Paulin
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-C" ref="#LAPCanivenq">Louis Albert Paulin
                         Canivenq</persName><choice><reg>,</reg><orig/></choice><lb/>
                      <choice>
                         <abbr>prop<hi rend="sup">re</hi></abbr>
@@ -6076,7 +6076,7 @@
                   <p>Je lègue à mon <choice>
                         <reg>frère</reg>
                         <orig>Frère</orig>
-                  </choice> <persName corresp="testateurs-B" ref="#MBrivois">Maurice</persName> <!--<ref xml:id="will-056-001" target="#will-056-footnote001" type="note"/>--> ou<choice><reg>,</reg><orig/></choice>
+                  </choice> <persName rend="index-link" corresp="testateurs-B" ref="#MBrivois">Maurice</persName> <!--<ref xml:id="will-056-001" target="#will-056-footnote001" type="note"/>--> ou<choice><reg>,</reg><orig/></choice>
                      au<lb/> cas où il viendrait lui-même à mourir<lb/> pour la Patrie<choice><reg>,</reg><orig/></choice> à ma petite <choice>
                         <reg>nièce</reg>
                         <orig>Nièce</orig>
@@ -6202,7 +6202,7 @@
                         <orig>Août</orig>
                      </choice> 1914</dateline>
                   <space dim="vertical" quantity="7" unit="lines"/>
-                  <p>Je soussigné, <persName corresp="testateurs-B" ref="#FBoudeau">Boudeau François Jean <lb/> 
+                  <p>Je soussigné, <persName rend="index-link" corresp="testateurs-B" ref="#FBoudeau">Boudeau François Jean <lb/>
                         Étienne</persName>, lieutenant au 46<hi rend="sup">e</hi> d’Infanterie, à
                      Paris,<lb/> règle, avant mon départ pour la guerre, mon<lb/> testament de la
                      façon suivante<choice>
@@ -6265,7 +6265,7 @@
                         <orig> : </orig>
                      </choice></head>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Je soussigné, <persName corresp="testateurs-R" ref="#PCReyt">Pierre Charles Reyt</persName><lb/>
+                  <p>Je soussigné, <persName rend="index-link" corresp="testateurs-R" ref="#PCReyt">Pierre Charles Reyt</persName><lb/>
                      demeurant à Paris, 46 rue Servan<choice><orig>. Prévoyant</orig><reg>, prévoyant</reg></choice><lb/> le cas où je viendrais à
                      décéder avant la<lb/> majorité ou le mariage de Marie Alice<lb/> Germaine Reyt
                      ma fille, issue de mon <lb/>
@@ -6323,7 +6323,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.444d6yxe/e72e84fceea84608a2463c247ef33c7498e82116/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-059.json"/>
                   <dateline rend="right">Paris, le 8 août 1914</dateline>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-G" ref="#FGaillard">Gaillard François</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-G" ref="#FGaillard">Gaillard François</persName><choice>
                         <reg/>
                         <orig>,</orig>
                      </choice><lb/> institue par la présente comme<lb/> légataire universelle mon
@@ -6368,7 +6368,7 @@
                   <p>Ceci est mon testament, écrit en<lb/> toute sérénité, la veille de mon<lb/>
                      départ pour la guerre contre l’Allemagne.</p>
                   <metamark rend="horizontalLine" function="separating"/>
-                  <p>Je soussigné<choice><orig>,</orig><reg/></choice> <persName corresp="testateurs-D" ref="#LDebain">Debain Lucien Pierre<lb/>
+                  <p>Je soussigné<choice><orig>,</orig><reg/></choice> <persName rend="index-link" corresp="testateurs-D" ref="#LDebain">Debain Lucien Pierre<lb/>
                         Armand</persName> laisse à ma femme<choice><reg>,</reg><orig/></choice> née <choice>
                         <sic>Helene</sic>
                         <corr>Hélène</corr>
@@ -6438,7 +6438,7 @@
                      </choice> 1914</dateline>
                   <space dim="vertical" quantity="3" unit="lines"/>
                   <p><seg rend="centred">Je soussigné</seg><lb/>
-                     <persName corresp="testateurs-C" ref="#RACellier">Raymond Alexandre Cellier</persName><choice>
+                     <persName rend="index-link" corresp="testateurs-C" ref="#RACellier">Raymond Alexandre Cellier</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/>
@@ -6520,7 +6520,7 @@
                         <orig>Août</orig>
                      </choice> 1914</dateline>
                   <space dim="vertical" quantity="5" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-G" ref="#JGodard">Godard Jules</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-G" ref="#JGodard">Godard Jules</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/> demeurant 8, <choice>
@@ -6720,7 +6720,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.dafaxri1/4e345023e87fab5898b067df0fe6f9e6fd06cc7e/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-065.json"/>
                   <dateline>Ceci est mon testament</dateline>
-                  <p>Je soussigné <persName corresp="testateurs-S" ref="#MStarck">Marcel Starck</persName><choice><reg>,</reg><orig/></choice><lb/> demeurant à
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-S" ref="#MStarck">Marcel Starck</persName><choice><reg>,</reg><orig/></choice><lb/> demeurant à
                      Paris, 57 <choice>
                         <abbr>Boul<hi rend="sup">d</hi></abbr>
                         <expan>boul<ex>evar</ex>d</expan>
@@ -6982,7 +6982,7 @@
                         <orig/>
                      </choice> le 12 octobre 1914</dateline>
                   <space dim="vertical" quantity="6" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-G" ref="#FMGuevel">François Guével</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-G" ref="#FMGuevel">François Guével</persName><choice>
                         <reg>,</reg>
                         <orig/> 
                      </choice><lb/>
@@ -7040,7 +7040,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.8f49146r/5f4ef96ea2a96feb3ffaded0c3bce9108a630c26/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-071.json"/>
                   <dateline>Ce mercredi 21 octobre 1914</dateline>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-P" ref="#LPain">Ernest Pain</persName><lb/> demeurant à
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-P" ref="#LPain">Ernest Pain</persName><lb/> demeurant à
                      Paris, 10 rue Auber<choice>
                         <orig/> 
                         <reg>,</reg>
@@ -7516,7 +7516,7 @@
                      <orig/>
                      <reg>,</reg>
                   </choice> 
-                     <persName corresp="testateurs-M" ref="#JPMetayer">Jules <choice>
+                     <persName rend="index-link" corresp="testateurs-M" ref="#JPMetayer">Jules <choice>
                            <reg>Métayer</reg>
                            <orig>Metayer</orig>
                         </choice></persName>
@@ -7650,7 +7650,7 @@
                            </choice></lem>
                         <note>Soussgné écrit pour soussigné.</note>
                      </app>-->
-                     <persName corresp="testateurs-A" ref="#PAlric">Alric Pierre Calixte</persName><choice><reg>,</reg><orig/></choice><lb/>
+                     <persName rend="index-link" corresp="testateurs-A" ref="#PAlric">Alric Pierre Calixte</persName><choice><reg>,</reg><orig/></choice><lb/>
                      <space dim="vertical" quantity="1" unit="lines"/><lb/> 
                      Hôtel 74 rue de Tolbiac<lb/>
                      <choice><reg> - </reg><orig/></choice> 1 rue Sthrau Paris 13<choice><reg><hi rend="sup">e</hi></reg><orig><hi rend="sup">me</hi></orig></choice> <choice>
@@ -7728,7 +7728,7 @@
                         <reg>, </reg>
                      <orig>  </orig>
                      </choice>
-                     <persName corresp="testateurs-D" ref="#HDriard">Driard Henri Victor</persName><lb/> demeurant à Paris,
+                     <persName rend="index-link" corresp="testateurs-D" ref="#HDriard">Driard Henri Victor</persName><lb/> demeurant à Paris,
                      12 bis <choice>
                         <reg>rue</reg>
                         <orig>Rue</orig>
@@ -7796,7 +7796,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.d38715p9/cdd6066758d9603b3dace21fc83cd9d4e3e9bd4c/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-082.json"/> 
                  <!-- <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.d38715p9/cfa91039529af9a0d2f1f869b1bf9937fdfc6c4b/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-082.json"/>-->
                   <head>Ceci est mon testament (olographe)</head>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#HBondeux">Bondeux (Hippolyte)</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#HBondeux">Bondeux (Hippolyte)</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice> né le<lb/> 26 novembre 1881 <choice>
@@ -7933,7 +7933,7 @@
                         <reg>, </reg>
                      <orig>  </orig>
                      </choice>
-                     <persName corresp="testateurs-S" ref="#SocquetClerc">Georges Socquet-Clerc</persName>,<lb/> donne et
+                     <persName rend="index-link" corresp="testateurs-S" ref="#SocquetClerc">Georges Socquet-Clerc</persName>,<lb/> donne et
                      lègue <choice>
                         <reg>à : </reg>
                         <orig>a </orig></choice>
@@ -8075,7 +8075,7 @@
                            <del>4</del>
                      <add place="inline">5</add>
                         </subst></hi><lb/>
-                     <persName corresp="testateurs-S" ref="#SocquetClerc"><surname><choice>
+                     <persName rend="index-link" corresp="testateurs-S" ref="#SocquetClerc"><surname><choice>
                               <reg>Socquet-Clerc</reg>
                               <orig>Socquet Clerc</orig>
                            </choice></surname><choice>
@@ -8095,7 +8095,7 @@
                      </choice> je<lb/> <choice><sic>décéderait</sic><corr>décèderais</corr></choice> </p>
                 <!--  <pb facs="../images/FRAN_0045_00425.jpg"/>-->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.6593689f/a899bf6f960c4351450d3f93c3ad70dd51519490/full/max/0/default.jpg" type="envelope-verso" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-083.json"/>
-                  <p><persName corresp="testateurs-S" ref="#SocquetClerc"><surname><choice>
+                  <p><persName rend="index-link" corresp="testateurs-S" ref="#SocquetClerc"><surname><choice>
                               <reg>Socquet-Clerc</reg>
                               <orig>Socquet Clerc</orig>
                            </choice></surname><choice>
@@ -8160,7 +8160,7 @@
                      <reg>Je</reg>
                      <orig>- Je</orig>
                   </choice> 
-                     <persName corresp="testateurs-W" ref="#LWaguet">Léon Waguet</persName><choice><reg>,</reg><orig/></choice> 18 rue Gay<lb/> Lussac à Paris<choice><reg>,</reg><orig/></choice><lb/>
+                     <persName rend="index-link" corresp="testateurs-W" ref="#LWaguet">Léon Waguet</persName><choice><reg>,</reg><orig/></choice> 18 rue Gay<lb/> Lussac à Paris<choice><reg>,</reg><orig/></choice><lb/>
                      <choice>
                         <reg>désire</reg>
                         <orig>- Désire</orig>
@@ -8222,7 +8222,7 @@
                         <reg/>
                         <orig> :</orig>
                      </choice></head>
-                  <p>Je soussigné <persName corresp="testateurs-F" ref="#RFources">Fourcès René Maximilien</persName><choice><reg>,</reg><orig/></choice><lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-F" ref="#RFources">Fourcès René Maximilien</persName><choice><reg>,</reg><orig/></choice><lb/>
                      demeurant à Paris 7 rue Antoine Vollon<choice>
                         <reg>,</reg>
                         <orig/>
@@ -8535,7 +8535,7 @@
                   <space dim="vertical" quantity="2" unit="lines"/>
                   <head>Ceci est mon testament</head>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-S" ref="#HSimonnot">Henri Etienne Simonnot</persName><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-S" ref="#HSimonnot">Henri Etienne Simonnot</persName><choice>
                         <reg>,</reg>
                         <orig/>
                      </choice><lb/> bijoutier demeurant <subst>
@@ -8691,7 +8691,7 @@
                   <space dim="vertical" quantity="5" unit="lines"/>
                   <head>Ceci est mon testament.</head>
                   <space dim="vertical" quantity="3" unit="lines"/>
-                  <p>Je <choice><sic>sousigné</sic><corr>soussigné</corr></choice> <persName ref="#JMurat" corresp="testateurs-M">Jules <surname>Murat</surname></persName><choice><reg>,</reg><orig/></choice>
+                  <p>Je <choice><sic>sousigné</sic><corr>soussigné</corr></choice> <persName rend="index-link" ref="#JMurat" corresp="testateurs-M">Jules <surname>Murat</surname></persName><choice><reg>,</reg><orig/></choice>
                      demeurant<lb/> à Paris 9 rue Trousseau<choice><reg>,</reg><orig/></choice> donne<lb/> et lègue à <choice>
                         <abbr>Mademois -</abbr>
                         <expan>Mademois<ex>elle</ex></expan>
@@ -8732,7 +8732,7 @@
             <body>
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.cc8es08v/62e9557355a0b53a38ef5da9d0a89680a1704656/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-093.json"/>
-                  <p>Je soussigné <persName corresp="testateurs-F" ref="#AFoudriat"><surname>Foudriat</surname> Albert<lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-F" ref="#AFoudriat"><surname>Foudriat</surname> Albert<lb/>
                         Alexandre</persName><choice><reg>,</reg><orig/></choice> demeurant à Paris<lb/> cours de Vincennes n° 98,
                      institue<lb/> pour ma légataire universelle<lb/> Madame Foudriat, née Evain
                      Jeanne<choice><reg>,</reg><orig/></choice><lb/> mon épouse<choice><orig> ; en</orig><reg>. En</reg></choice> conséquence<choice><reg>,</reg><orig/></choice> elle<lb/> disposera en pleine propriété<choice><reg>,</reg><orig/></choice>
@@ -8821,7 +8821,7 @@
                         <orig> :</orig>
                      </choice></head>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Je soussigné <persName ref="#MDescombes" corresp="testateurs-D"><choice>
+                  <p>Je soussigné <persName rend="index-link" ref="#MDescombes" corresp="testateurs-D"><choice>
                            <reg>Marcelin</reg>
                            <orig>Marcellin</orig>
                   </choice> <surname>Descom<handShift medium="fadeInk"/>bes</surname></persName><lb/>
@@ -9009,7 +9009,7 @@
                   <!-- FC déc. 2016 corrigé images -->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.5e639033/e57cf761c93fc5043bd1c9089af76f9777f2e920/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-098.json"/>
                   <head>Ceci est mon testament.</head>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#HBattmann">Henri
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#HBattmann">Henri
                         <surname>Battmann</surname></persName>, demeurant<lb/> à Courbevoie (Seine),
                      4 rue de Cronstadt, <choice>
                         <reg>sain</reg>
@@ -9187,7 +9187,7 @@
                   <p>Je<choice>
                         <reg/>
                         <orig>,</orig>
-                     </choice> soussigné <persName corresp="testateurs-L" ref="#ELaborde">Enrique
+                     </choice> soussigné <persName rend="index-link" corresp="testateurs-L" ref="#ELaborde">Enrique
                         <surname>Laborde</surname></persName><choice><reg>,</reg><orig/></choice> sain de<lb/> corps et d’esprit,
                      actuellement soldat à la 86<hi rend="sup">e</hi> compagnie<choice>
                         <reg/>
@@ -9546,7 +9546,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.0edb723d/e50aec224c0abe6a88c64ae198c6cbe3468b6172/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-107.json"/>
                   <dateline>Dreux, le 29 septembre 1915</dateline>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Volontés testamentaires<lb/> du sieur <persName corresp="testateurs-B" ref="#LBaudu">Louis
+                  <p>Volontés testamentaires<lb/> du sieur <persName rend="index-link" corresp="testateurs-B" ref="#LBaudu">Louis
                         Baudu</persName>, <choice>
                         <orig>Imprimeur</orig>
                         <reg>imprimeur</reg>
@@ -9554,7 +9554,7 @@
                      <choice><orig>(10<hi rend="sup">me</hi> arr<hi rend="sup">t</hi>.)</orig>
                         <reg>(10<hi rend="sup">e</hi> arrondissement)</reg></choice></p>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Moi, <persName corresp="testateurs-B" ref="#LBaudu">Louis Baudu</persName>, demeurant<lb/> à Paris<choice><orig>,</orig><reg/></choice> 54
+                  <p>Moi, <persName rend="index-link" corresp="testateurs-B" ref="#LBaudu">Louis Baudu</persName>, demeurant<lb/> à Paris<choice><orig>,</orig><reg/></choice> 54
                      bis rue de Lancry, actuellement<lb/> sous les drapeaux<choice><orig>,</orig><reg/></choice> au 67<choice>
                         <orig><hi rend="sup">me</hi></orig>
                         <reg><hi rend="sup">e</hi></reg>
@@ -9619,7 +9619,7 @@
                         <orig> :</orig>
                      </choice></head>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#LBocquet">Louis
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#LBocquet">Louis
                         <surname>Bocquet</surname></persName><choice><reg>,</reg><orig/></choice><lb/> vérificateur au <choice>
                         <reg>ministère</reg>
                         <orig>Ministère</orig>
@@ -9670,7 +9670,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.4fdc51qy/685e79393a0ac724958e085d65384de4d867682a/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-109.json"/>
                   <dateline>Paris<choice><reg>,</reg><orig/></choice> le 20 décembre 1915</dateline>
                   <space dim="vertical" quantity="5" unit="lines"/>
-                  <p>Moi soussigné <persName corresp="testateurs-L" ref="#ALeroy">Auguste<lb/> Victor
+                  <p>Moi soussigné <persName rend="index-link" corresp="testateurs-L" ref="#ALeroy">Auguste<lb/> Victor
                            <surname>Leroy</surname></persName>, <choice>
                         <reg>entrepreneur</reg>
                         <orig>Entrepreneur</orig>
@@ -9760,7 +9760,7 @@
                   <p>Partant au <choice>
                         <reg>front</reg>
                         <orig>Front</orig>
-                     </choice> en possession de<lb/> toutes mes facultés, moi, <persName corresp="testateurs-M" ref="#MMartin"><surname>Martin</surname> Maurice<lb/> Louis
+                     </choice> en possession de<lb/> toutes mes facultés, moi, <persName rend="index-link" corresp="testateurs-M" ref="#MMartin"><surname>Martin</surname> Maurice<lb/> Louis
                         Joseph</persName>, soussigné, déclare qu’en cas de<lb/> décès survenu aux
                      Armées<choice><reg>,</reg><orig/></choice> ou à la suite de<lb/> blessure ou de maladie amenant le décès<lb/>
                      pendant la période de mobilisation, déclare<lb/> que ma <choice>
@@ -9834,7 +9834,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.9127wi7m/e7f83a8edcd30a700f2bc7bba42e10a40e54c859/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-112.json"/>
                  <!--FC <space dim="vertical" quantity="4" unit="lines"/>-->
-                  <p>Je soussigné <persName corresp="testateurs-F" ref="#PFeugere">Paul Louis
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-F" ref="#PFeugere">Paul Louis
                         <surname>Feugère</surname></persName><choice><reg>,</reg><orig/></choice><lb/> soldat au 150<hi rend="sup">e</hi> régiment <choice>
                         <reg>d’infanterie</reg>
                         <orig>d’Infanterie</orig>
@@ -10134,7 +10134,7 @@
                  <!--FC <space dim="vertical" quantity="3" unit="lines"/>-->
                   <head>Ceci est mon testament.</head>
                   <space dim="vertical" quantity="2" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-Q" ref="#EQuainon">Emile
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-Q" ref="#EQuainon">Emile
                         <surname>Quainon</surname></persName><lb/> institue ma chère <choice>
                         <reg> femme</reg>
                         <orig> Femme</orig>
@@ -10282,7 +10282,7 @@
                   <p>Je donne toute ma fortune,<lb/> héritage de ma chère <choice>
                         <reg>maman</reg>
                         <orig>Maman</orig>
-                  </choice><lb/> et de mon pauvre frère <persName corresp="testateurs-R" ref="#MRogue">Maurice</persName><ref xml:id="will-120-001" target="#will-120-footnote001" type="note"/>
+                  </choice><lb/> et de mon pauvre frère <persName rend="index-link" corresp="testateurs-R" ref="#MRogue">Maurice</persName><ref xml:id="will-120-001" target="#will-120-footnote001" type="note"/>
                      <!--<ref xml:id="linkFromWill-120" target="#will-026">mon pauvre frère 
                         <persName ref="#MRogue">Maurice</persName></ref>--><lb/> tué à l’ennemi, à mon frère
                      Louis<lb/> Rogue<choice><reg>,</reg><orig/></choice> 73 rue de Paris à Bagnolet.</p>
@@ -10434,7 +10434,7 @@
                         <orig> :</orig>
                      </choice></head>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-D" ref="#MDevouge">Marcel
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-D" ref="#MDevouge">Marcel
                         <surname>Devouge</surname></persName><choice><reg>,</reg><orig/></choice><lb/> demeurant à Paris, 120 <choice>
                         <reg>boulevard <lb/>Richard-Lenoir</reg>
                            <orig>Boulevard <lb/>Richard-Lenoir</orig>
@@ -10501,7 +10501,7 @@
                         <reg/>
                         <orig>: </orig>
                      </choice>
-                     <persName corresp="testateurs-J" ref="#MJacquat">Marcelin<lb/> Adolphe
+                     <persName rend="index-link" corresp="testateurs-J" ref="#MJacquat">Marcelin<lb/> Adolphe
                         <surname>Jacquat</surname></persName><choice><reg>,</reg><orig/></choice> né le huit <choice>
                         <reg>janvier</reg>
                         <orig>Janvier</orig>
@@ -10594,7 +10594,7 @@
                      (Somme)<choice><reg>,</reg><orig/></choice><lb/> le douze décembre de l’année <choice><orig>dix neuf</orig><reg>dix-neuf</reg></choice> cent seize.</dateline>
                   <metamark rend="horizontalLine" function="separating"/>
                   <space dim="vertical" quantity="1" unit="lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-N" ref="#GNicolon">Georges, François, Marie, Auguste <hi rend="underlined">Nicolon</hi></persName><choice><reg>,</reg><orig/></choice><lb/> sous-lieutenant au 107<hi rend="sup">e</hi> <choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-N" ref="#GNicolon">Georges, François, Marie, Auguste <hi rend="underlined">Nicolon</hi></persName><choice><reg>,</reg><orig/></choice><lb/> sous-lieutenant au 107<hi rend="sup">e</hi> <choice>
                         <orig>Régiment</orig>
                         <reg>régiment</reg>
                      </choice> d’artillerie lourde<choice><reg>,</reg><orig/></choice><lb/> déclare instituer comme mon légataire
@@ -10620,7 +10620,7 @@
                </div>
                <div type="envelope-1">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.1dce73o7/79dfe08bd1c156564b2f0492f2b5af7cad2c7858/full/max/0/default.jpg" type="envelope" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-124.json"/> 
-                  <p>Dernières volontés<lb/>de <persName corresp="testateurs-N" ref="#GNicolon">Georges
+                  <p>Dernières volontés<lb/>de <persName rend="index-link" corresp="testateurs-N" ref="#GNicolon">Georges
                      Nicolon</persName></p>
                   <metamark rend="horizontalLine" function="separating"/>
                   <space dim="vertical" quantity="1" unit="lines"/>
@@ -10662,7 +10662,7 @@
                   <!-- FC déc. 2016 ajouté images -->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.51731sh4/2895afa7e3ac3c322f552eae6e14973448df5931/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-125.json"/>
                   <head>Ceci est mon testament.</head>
-                  <p>Je soussigné <persName corresp="testateurs-L" ref="#LeConte">Louis Charles Eugène Le Conte</persName>, capi<lb break="no"/>taine au 2<hi rend="sup">e</hi> Hussards<choice><reg>,</reg><orig/></choice> donne et lègue à Marie<lb/>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-L" ref="#LeConte">Louis Charles Eugène Le Conte</persName>, capi<lb break="no"/>taine au 2<hi rend="sup">e</hi> Hussards<choice><reg>,</reg><orig/></choice> donne et lègue à Marie<lb/>
                      Germaine Chrestien de Poly, mon épouse<choice><reg>,</reg><orig/></choice> demeu<lb break="no"/>rant avec moi 5 rue de Magdebourg à Paris,<lb/>
                      l’usufruit de l’universalité des biens meubles et im<lb break="no"/>meubles, qui composeront ma succession<choice><reg/><orig>,</orig></choice> au jour de<lb/>
                      mon décès<choice><reg>,</reg><orig/></choice> sans aucune exception ni réserve, pour en<lb/>
@@ -10821,7 +10821,7 @@
                <div type="will">
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.6c011922/f49c1e76c01a1bab1a44250ff73b83ad1e9a65fc/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-127.json"/>
                   <!--FC <space dim="vertical" quantity="2" unit="lines" rend="horizontal-lines"/>-->
-                  <p>Je soussigné <persName corresp="testateurs-V" ref="#FLVexiau">Fernand
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-V" ref="#FLVexiau">Fernand
                         <surname>Vexiau</surname></persName><choice><reg>,</reg><orig/></choice><lb/> employé de commerce<choice>
                         <reg>,</reg>
                         <orig/>
@@ -10877,7 +10877,7 @@
                         <orig/>
                      </choice></head>
                   <space dim="vertical" quantity="1" unit="lines" rend="horizontal-lines"/>
-                  <p>Je soussigné <persName corresp="testateurs-B" ref="#JBregeras"><surname>Brégeras</surname><lb/> Jean
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-B" ref="#JBregeras"><surname>Brégeras</surname><lb/> Jean
                         Henri Jules Auguste</persName>,<lb/> représentant de commerce<lb/> demeurant à Paris, 4<lb/>
                      <choice>
                         <reg>rue</reg>
@@ -10998,7 +10998,7 @@
                   <head>Testament.</head>
                   <space dim="vertical" quantity="1" unit="lines" rend="horizontal-lines"/>
                   <p>Ceci est mon testament.</p>
-                  <p>Je soussigné <persName corresp="testateurs-W" ref="#LWidhalm"><choice>
+                  <p>Je soussigné <persName rend="index-link" corresp="testateurs-W" ref="#LWidhalm"><choice>
                            <reg>Léopold</reg>
                            <orig>Leopold</orig>
                   </choice> 
