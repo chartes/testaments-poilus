@@ -541,17 +541,14 @@
     </xsl:choose>
   </xsl:template>
   <xsl:template match="tei:graphic[matches(@url, '^https?://')]" priority="10">
-    <xsl:choose>
-      <xsl:when test="@corresp"><a class="pb" href="{@url}" data-manifest="{@corresp}" aria-label="Ouvrir l’image dans Mirador"/></xsl:when>
-      <xsl:otherwise>
-        <xsl:variable name="id"><xsl:call-template name="id"/></xsl:variable>
-        <a id="{$id}" href="#{$id}">
-          <img src="{@url}" alt="{normalize-space(string-join((parent::tei:figure/tei:figDesc, .), ' '))}">
-            <xsl:if test="@rend"><xsl:attribute name="align" select="@rend"/></xsl:if>
-          </img>
-        </a>
-      </xsl:otherwise>
-    </xsl:choose>
+    <xsl:variable name="id"><xsl:call-template name="id"/></xsl:variable>
+    <a id="{$id}" href="#{$id}">
+      <figure>
+        <img src="{@url}" alt="{normalize-space(string-join((parent::tei:figure/tei:figDesc, .), ' '))}" loading="lazy">
+          <xsl:if test="@rend"><xsl:attribute name="align" select="@rend"/></xsl:if>
+        </img>
+      </figure>
+    </a>
   </xsl:template>
   <xsl:template name="tp-facs-nom">
     <xsl:choose>

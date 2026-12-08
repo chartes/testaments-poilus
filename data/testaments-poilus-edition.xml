@@ -42,7 +42,31 @@
             <p>Index de l’édition « Testaments de guerre de Poilus parisiens (1914-1918) » : index des 128 testateurs (identité, domicile, état matrimonial, grade, circonstances du décès, sources) et index des 104 lieux de décès, identifiés et géolocalisés.</p>
             <p>Paratextes de l’édition « Testaments de guerre de Poilus parisiens (1914-1918) » : accueil, présentation du projet, introduction historique en six parties par Christine Nougaret, contact, crédits et mentions légales.</p>
          </projectDesc>
-         <refsDecl><!-- 2026-10-02 : un seul document pour tout le corpus. Trois parties dans le même <text>/<group> : les paratextes (premier <text>), les testaments (<group xml:id="les-testaments">), l'index (dernier <text>). Les chemins partent de la racine pour qu'une déclaration ne puisse désigner que sa partie : `//text/group` aurait aussi pris le <group> englobant. Les deux <text> des parties n'ont pas de @xml:id, pour ne pas tomber sous les règles des testaments (text[@xml:id]) de la feuille. --><!-- 2026-12-04 : Accueil et Le projet retirés du sommaire (passés dans « À propos » de dots-vue, comme Crédits et Mentions légales). --><citeStructure unit="Introduction" match="/TEI/text/group/text/body/div[@xml:id = 'introduction']" use="@xml:id"><citeData property="dct:title" use="'Introduction'"/><citeStructure unit="partie" match="div[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(string((head)[1]))"/><citeStructure unit="sous-partie" match="div[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(string((head)[1]))"/></citeStructure></citeStructure></citeStructure><!-- 2026-11-26 (Maxime) : Crédits et Mentions légales retirés du sommaire (ils sont dans « Le projet ») ; les testaments s'intitulent « Édition ». --><citeStructure unit="testaments" match="/TEI/text/group/group[@xml:id = 'les-testaments']" use="@xml:id"><citeData property="dct:title" use="'Édition'"/><citeStructure unit="année" match="group[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(head[1])"/><citeStructure unit="mois" match="group[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(head[1])"/><citeStructure unit="jour" match="group[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(head[1])"/><citeStructure unit="testament" match="text[@xml:id]" use="@xml:id"><citeData property="dct:title" use="normalize-space(string(front/div[@type='summary']))"/></citeStructure></citeStructure></citeStructure></citeStructure></citeStructure><citeStructure unit="index" match="/TEI/text/group/text/body/div/listPerson[@xml:id = 'index-testateurs']" use="@xml:id"><citeData property="dct:title" use="'Index des testateurs'"/></citeStructure><citeStructure unit="index" match="/TEI/text/group/text/body/div/listPlace[@xml:id = 'index-lieux']" use="@xml:id"><citeData property="dct:title" use="'Index des lieux de décès'"/></citeStructure></refsDecl>
+         <refsDecl>
+           <citeStructure unit="introduction" match="/TEI/text/front/div[@xml:id = 'introduction']" use="@xml:id">
+             <citeData property="dct:title" use="head"/>
+             <citeStructure unit="partie" match="div[@xml:id]" use="@xml:id">
+               <citeData property="dct:title" use="normalize-space(string((head)[1]))"/>
+               <citeStructure unit="sous-partie" match="div[@xml:id]" use="@xml:id">
+                 <citeData property="dct:title" use="normalize-space(string((head)[1]))"/>
+               </citeStructure>
+             </citeStructure>
+           </citeStructure>
+           <citeStructure unit="testaments" match="/TEI/text/group" use="@xml:id">
+             <citeData property="dct:title" use="head"/>
+             <citeStructure unit="année" match="group[@xml:id]" use="@xml:id">
+               <citeData property="dct:title" use="normalize-space(head[1])"/>
+               <citeStructure unit="testament" match="text[@xml:id]" use="@xml:id">
+                 <citeData property="dct:title" use="normalize-space(string(front/div[@type='summary']))"/>
+                 <citeData use="normalize-space(front/docDate/date/@when)" property="dct:date"/>
+                 <citeData use="front//persName[1]" property="dct:creator"/>
+               </citeStructure>
+             </citeStructure>
+           </citeStructure>
+           <citeStructure unit="index" match="/TEI/text/back/div/node()[@xml:id]" use="@xml:id">
+             <citeData property="dct:title" use="head"/>
+           </citeStructure>
+         </refsDecl>
       </encodingDesc>
       <profileDesc>
          <creation>
@@ -85,9 +109,7 @@
       </revisionDesc>
    </teiHeader>
    <text>
-      <group>
-      <text>
-         <body>
+      <front>
             <head>Introduction et parties liminaires</head>
             <div xml:id="homePageAbstract"><head>Accueil</head>
                <figure>
@@ -215,7 +237,8 @@
                   <!-- <p>Pour consulter ce site web, il est recommandé d’utiliser un navigateur web récent et un écran de définition au moins égale à 1280 pixels en largeur.</p>-->
                </div>
             </div>
-            <div xml:id="introduction"><head>Introduction</head>
+            <div xml:id="introduction">
+              <head>Introduction</head>
                <div xml:id="introduction-partie-1">
                   <head>Origine et nature du projet</head>
                   <byline><docAuthor>par Christine Nougaret</docAuthor> <date>(juin 2016)</date></byline>
@@ -1558,7 +1581,8 @@
                               morts de la Grande Guerre Ville de Paris</title>. En ligne : <ref target="http://memorial14-18.paris.fr/memorial/">http://memorial14-18.paris.fr/memorial/</ref></bibl>
                   </listBibl>
                </div>
-            </div>
+            </div>
+
             <div xml:id="credits"><head>Crédits</head>
 
                <list>
@@ -1699,9 +1723,12 @@
                </div>
 
             </div>
-         </body>
-      </text>
-      <group xml:id="les-testaments"><head>Les testaments</head><group type="year" xml:id="annee-1914" n="1914"><head>1914</head><group type="month" xml:id="mois-1914-07" n="1914-07"><head>juillet 1914</head><group type="day" xml:id="jour-1914-07-31" n="1914-07-31"><head>31 juillet 1914</head><text xml:id="will-001">
+      </front>
+      <group xml:id="les-testaments">
+        <head>Les testaments</head>
+        <group type="year" xml:id="annee-1914" n="1914">
+          <head>1914</head>
+          <text xml:id="will-001">
             <front>
                <docDate><date when="1914-07-31">1914, 31 juillet</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -2004,7 +2031,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1914-08" n="1914-08"><head>août 1914</head><group type="day" xml:id="jour-1914-08-01" n="1914-08-01"><head>1er août 1914</head><text xml:id="will-004">
+         </text><text xml:id="will-004">
             <front>
                <docDate><date when="1914-08-01">1914, 1<hi rend="sup">er</hi> août</date>.
                      <placeName>Bagnolet (Seine)</placeName>.</docDate>
@@ -2977,7 +3004,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.2ddc65ys/6acd901695e4cc3f178dc971491b64bc623de183/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-014.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-02" n="1914-08-02"><head>2 août 1914</head><text xml:id="will-015">
+         </text><text xml:id="will-015">
             <front>
                <docDate><date when="1914-08-02">1914, 2 août</date>. <placeName>Courbevoie
                      (Seine)</placeName>.</docDate>
@@ -4594,7 +4621,7 @@
                   <metamark rend="horizontalLine" function="accentuating"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-03" n="1914-08-03"><head>3 août 1914</head><text xml:id="will-034">
+         </text><text xml:id="will-034">
             <front>
                <docDate><date when="1914-08-03">1914, 3 août</date>. <placeName>Champrond (commune
                      de Saint-Hilaire, Seine-et-Oise)</placeName>.</docDate>
@@ -5569,7 +5596,7 @@
                </div>-->
                <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.3f0fxh42/4b36956bde108fec802239f6eede44dae604bd7b/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-047.json"/>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-04" n="1914-08-04"><head>4 août 1914</head><text xml:id="will-048">
+         </text><text xml:id="will-048">
             <front>
                <docDate><date when="1914-08-04">1914, 4 août</date>. <placeName>Moûtiers
                      (Savoie)</placeName>.</docDate>
@@ -5929,7 +5956,7 @@
                  <!-- FC nov. 2016 modifié image --> <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-05" n="1914-08-05"><head>5 août 1914</head><text xml:id="will-054">
+         </text><text xml:id="will-054">
             <front>
                <docDate><date when="1914-08-05">1914, 5 août</date>. <placeName>Montélimar
                      (Drôme)</placeName>.</docDate>
@@ -6044,7 +6071,7 @@
                   <p>     </p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-07" n="1914-08-07"><head>7 août 1914</head><text xml:id="will-056">
+         </text><text xml:id="will-056">
             <front>
                <docDate><date when="1914-08-07">1914, 7 août</date>. <placeName>Falaise
                      (Calvados)</placeName>.</docDate>
@@ -6299,7 +6326,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.c166x0sm/a173168cceec585fab0e61269596114d38d99ce2/full/max/0/default.jpg" type="pageWithExtraNotes" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-058.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-08" n="1914-08-08"><head>8 août 1914</head><text xml:id="will-059">
+         </text><text xml:id="will-059">
             <front>
                <docDate><date when="1914-08-08">1914, 8 août</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -6338,7 +6365,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.444d6yxe/d91c341daa15b1c027c392a70a1badcfa8328ce5/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-059.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-12" n="1914-08-12"><head>12 août 1914</head><text xml:id="will-060">
+         </text><text xml:id="will-060">
             <!-- édition par F. Clavaud -->
             <front>
                <docDate><date when="1914-08-12">1914, 12 août</date>
@@ -6600,7 +6627,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-14" n="1914-08-14"><head>14 août 1914</head><text xml:id="will-063">
+         </text><text xml:id="will-063">
             <front>
                <docDate><date when="1914-08-14">1914, 14 août</date>. <placeName>Villemomble
                      (Seine)</placeName>.</docDate>
@@ -6622,7 +6649,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-15" n="1914-08-15"><head>15 août 1914</head><text xml:id="will-064">
+         </text><text xml:id="will-064">
             <front>
                <docDate><date when="1914-08-15">1914, 15 août</date>. <placeName>Toul
                      (Meurthe-et-Moselle)</placeName>.</docDate>
@@ -6697,7 +6724,7 @@
                   </p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-18" n="1914-08-18"><head>18 août 1914</head><text xml:id="will-065">
+         </text><text xml:id="will-065">
             <front>
                <docDate><date when="1914-08-18">1914, 18 août</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -6780,7 +6807,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.dafaxri1/ce6648b84aaad62925074e9a14fab659b7d78f0d/full/max/0/default.jpg" type="envelope-verso_extraNotes" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-065.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-08-26" n="1914-08-26"><head>26 août 1914</head><text xml:id="will-066">
+         </text><text xml:id="will-066">
             <front>
                <docDate><date when="1914-08-26">1914, 26 août</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -6817,7 +6844,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.67a5en3c/313ecbecc14dddcc09bf85ced1feaa6e8f81c71d/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-066.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1914-09" n="1914-09"><head>septembre 1914</head><group type="day" xml:id="jour-1914-09-05" n="1914-09-05"><head>5 septembre 1914</head><text xml:id="will-067">
+         </text><text xml:id="will-067">
             <front>
                <docDate><date when="1914-09-05">1914, 5 septembre</date>. <placeName>Rennes
                      (Ille-et-Vilaine)</placeName>.</docDate>
@@ -6872,7 +6899,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.08b1gwm1/dd6b170ce718c5464dc51fdd8a548da81d51d79d/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-067.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-09-08" n="1914-09-08"><head>8 septembre 1914</head><text xml:id="will-068">
+         </text><text xml:id="will-068">
             <front>
                <docDate><date when="1914-09-08">1914, 8 septembre</date>. S.l.</docDate>
                <!--<docAuthor><persName><forename>Bernard</forename><surname>Labrin</surname></persName></docAuthor>-->
@@ -6912,7 +6939,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.6c6b03l9/2165f9179d66e014148f3ffc3f57bdad760f2ecc/full/max/0/default.jpg" type="pageWithExtraNotes" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-068.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1914-10" n="1914-10"><head>octobre 1914</head><group type="day" xml:id="jour-1914-10-06" n="1914-10-06"><head>6 octobre 1914</head><text xml:id="will-069">
+         </text><text xml:id="will-069">
             <front>
                <docDate><date when="1914-10-06">1914, 6 octobre</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -6957,7 +6984,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-10-12" n="1914-10-12"><head>12 octobre 1914</head><text xml:id="will-070">
+         </text><text xml:id="will-070">
             <front>
                <docDate><date when="1914-10-12">1914, 12 octobre</date>. <placeName>Montargis
                      (Loiret)</placeName>.</docDate>
@@ -7017,7 +7044,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-10-21" n="1914-10-21"><head>21 octobre 1914</head><text xml:id="will-071">
+         </text><text xml:id="will-071">
             <front>
                <docDate><date when="1914-10-21">1914, 21 octobre</date>. <placeName>Millery
                      (Meurthe-et-Moselle)</placeName>.</docDate>
@@ -7073,7 +7100,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-10-25" n="1914-10-25"><head>25 octobre 1914</head><text xml:id="will-072">
+         </text><text xml:id="will-072">
             <front>
                <docDate><date when="1914-10-25">1914, 25 octobre</date>.
                      <placeName>Pierre-la-Treiche (Meurthe-et-Moselle)</placeName>.</docDate>
@@ -7158,7 +7185,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1914-11" n="1914-11"><head>novembre 1914</head><group type="day" xml:id="jour-1914-11-08" n="1914-11-08"><head>8 novembre 1914</head><text xml:id="will-073">
+         </text><text xml:id="will-073">
             <front>
                <docDate><date when="1914-11-08">1914, 8 novembre</date>.
                      <placeName>Boulogne-sur-Seine (Seine)</placeName>.</docDate>
@@ -7210,7 +7237,7 @@
                   <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-11-16" n="1914-11-16"><head>16 novembre 1914</head><text xml:id="will-074">
+         </text><text xml:id="will-074">
             <front>
                <docDate><date when="1914-11-16">1914, 16 novembre</date>. <placeName>Dieppe
                      (Seine-Maritime)</placeName>.</docDate>
@@ -7280,7 +7307,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.3aeedwr6/94faf03630af2b86b34a7e508de68944963e03cb/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-074.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-11-21" n="1914-11-21"><head>21 novembre 1914</head><text xml:id="will-075">
+         </text><text xml:id="will-075">
             <front>
                <docDate><date when="1914-11-21">1914, 21 novembre</date>. <placeName>Manheulles
                      (Meuse)</placeName>.</docDate>
@@ -7378,7 +7405,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-11-29" n="1914-11-29"><head>29 novembre 1914</head><text xml:id="will-077">
+         </text><text xml:id="will-077">
             <front>
                <docDate><date when="1914-11-29">1914, 29 novembre</date>. S.l.</docDate>
                <div type="summary">
@@ -7483,7 +7510,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.67aal646/0dc7fa473bd131b7f344797604341b29ce62f8a2/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-077.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1914-12" n="1914-12"><head>décembre 1914</head><group type="day" xml:id="jour-1914-12-10" n="1914-12-10"><head>10 décembre 1914</head><text xml:id="will-078">
+         </text><text xml:id="will-078">
             <front>
                <docDate><date when="1914-12-10">1914, 10 décembre</date>.
                      <placeName>Rouvroy-en-Santerre (Somme)</placeName>.</docDate>
@@ -7607,7 +7634,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.e8440x2t/ff6576329d1f8d971e3c5d6f503ca1c83b5e2412/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-078.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1914-12-22" n="1914-12-22"><head>22 décembre 1914</head><text xml:id="will-079">
+         </text><text xml:id="will-079">
             <!-- édition par F. Clavaud -->
             <front>
                <docDate><date when="1914-12-22">1914, 22 décembre</date>. <placeName>Rodez
@@ -7702,7 +7729,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group></group><group type="year" xml:id="annee-1915" n="1915"><head>1915</head><group type="month" xml:id="mois-1915-01" n="1915-01"><head>janvier 1915</head><group type="day" xml:id="jour-1915-01-10" n="1915-01-10"><head>10 janvier 1915</head><text xml:id="will-080">
+         </text></group><group type="year" xml:id="annee-1915" n="1915"><head>1915</head><text xml:id="will-080">
             <front>
                <docDate><date when="1915-01-10">1915, 10 janvier</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -7751,7 +7778,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.b5df6111/e20d5836f8c750e2c3e003cb70f31c34a2fef206/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-080.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-01-14" n="1915-01-14"><head>14 janvier 1915</head><text xml:id="will-081">
+         </text><text xml:id="will-081">
             <front>
                <docDate><date when="1915-01-14">1915, 14 janvier</date>. <placeName>Angeot
                      (Haut-Rhin)</placeName>.</docDate>
@@ -7773,7 +7800,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-02" n="1915-02"><head>février 1915</head><group type="day" xml:id="jour-1915-02-16" n="1915-02-16"><head>16 février 1915</head><text xml:id="will-082">
+         </text><text xml:id="will-082">
             <front>
                <docDate><date when="1915-02-16">1915, 16 février</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -7903,7 +7930,7 @@
                         Hippolyte</persName></seg></signed>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-02-21" n="1915-02-21"><head>21 février 1915</head><text xml:id="will-083">
+         </text><text xml:id="will-083">
             <front>
                <docDate><date when="1915-02-21">1915, 21 février</date>. <placeName>Garnay
                      (Eure-et-Loir)</placeName>.</docDate>
@@ -8125,7 +8152,7 @@
                   <note xml:id="will-083-footnote001" target="#will-083-001">Écrit pour emprunt à 3,5 %.</note>
                </div>
             </back>
-         </text></group><group type="day" xml:id="jour-1915-02-27" n="1915-02-27"><head>27 février 1915</head><text xml:id="will-084">
+         </text><text xml:id="will-084">
             <front>
                <docDate><date when="1915-02-27">1915, 27 février</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -8196,7 +8223,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-02-28" n="1915-02-28"><head>28 février 1915</head><text xml:id="will-085">
+         </text><text xml:id="will-085">
             <front>
                <docDate><date when="1915-02-28">1915, 28 février</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -8256,7 +8283,7 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.ca7f17rt/5593b8aeb6ddf99b793837a58053681fec00da47/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-085.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-03" n="1915-03"><head>mars 1915</head><group type="day" xml:id="jour-1915-03-03" n="1915-03-03"><head>3 mars 1915</head><text xml:id="will-086">
+         </text><text xml:id="will-086">
             <front>
                <docDate><date when="1915-03-03">1915, 3 mars</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8352,7 +8379,7 @@
                   <p>Photo manque, voir l'original</p>
                </div>-->
             </body>
-         </text></group><group type="day" xml:id="jour-1915-03-15" n="1915-03-15"><head>15 mars 1915</head><text xml:id="will-087">
+         </text><text xml:id="will-087">
             <front>
                <docDate><date when="1915-03-15">1915, 15 mars</date>. S.l.</docDate>
                <div type="summary">
@@ -8377,7 +8404,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-03-18" n="1915-03-18"><head>18 mars 1915</head><text xml:id="will-088">
+         </text><text xml:id="will-088">
             <front>
                <docDate><date when="1915-03-18">1915, 18 mars</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8463,7 +8490,7 @@
                      <surname>Jolly</surname></persName></seg></signed>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-03-26" n="1915-03-26"><head>26 mars 1915</head><text xml:id="will-089">
+         </text><text xml:id="will-089">
             <front>
                <docDate><date when="1915-03-26">1915, 26 mars</date>. <placeName>Chalon-sur-Saône
                      (Saône-et-Loire)</placeName>.</docDate>
@@ -8505,7 +8532,7 @@
                <!-- FC déc. 2016 corrigé image -->
                <pb type="whitePage_notDigitized"><!--ATTENTION ! pas d'image correspondant à cet élément pb--></pb>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-04" n="1915-04"><head>avril 1915</head><group type="day" xml:id="jour-1915-04-17" n="1915-04-17"><head>17 avril 1915</head><text xml:id="will-090">
+         </text><text xml:id="will-090">
             <front>
                <docDate><date when="1915-04-17">1915, 17 avril</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8578,7 +8605,7 @@
                </div>
                <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.efd56vag/a2fc99812e8cbdbef87cc8e0c78d425d86be0ff9/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-090.json"/>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-04-19" n="1915-04-19"><head>19 avril 1915</head><text xml:id="will-091">
+         </text><text xml:id="will-091">
             <front>
                <docDate><date when="1915-04-19">1915, 19 avril</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8660,7 +8687,7 @@
                </div>
                <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.eed1sjdg/9a345336bf992416d42d53a69bdb33425c6550f7/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-091.json"/>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-04-30" n="1915-04-30"><head>30 avril 1915</head><text xml:id="will-092">
+         </text><text xml:id="will-092">
             <front>
                <docDate><date when="1915-04-30">1915, 30 avril</date>. Aux Armées.</docDate>
                <div type="summary">
@@ -8712,7 +8739,7 @@
                </div>
                <pb type="whitePage_notDigitized"/>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-05" n="1915-05"><head>mai 1915</head><group type="day" xml:id="jour-1915-05-25" n="1915-05-25"><head>25 mai 1915</head><text xml:id="will-093">
+         </text><text xml:id="will-093">
             <front>
                <docDate><date when="1915-05-25">1915, 25 mai</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8752,7 +8779,7 @@
                <!-- FC déc. 2016 corrigé images -->
                <pb type="whitePage_notDigitized"/>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-06" n="1915-06"><head>juin 1915</head><group type="day" xml:id="jour-1915-06-11" n="1915-06-11"><head>11 juin 1915</head><text xml:id="will-094">
+         </text><text xml:id="will-094">
             <front>
                <docDate><date when="1915-06-11">1915, 11 juin</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -8791,7 +8818,7 @@
                </div>
                <pb type="whitePage_notDigitized"/>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-06-22" n="1915-06-22"><head>22 juin 1915</head><text xml:id="will-095">
+         </text><text xml:id="will-095">
             <front>
                <docDate><date when="1915-06-22">1915, 22 juin</date>.
                      <placeName>Beaucourt-sur-L’Hallue (Somme)</placeName>.</docDate>
@@ -8853,7 +8880,7 @@
                </div>
                <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.f9759878/5faf34898a712e2ec2565c48163f9b66afa6290d/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-095.json"/>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-06-25" n="1915-06-25"><head>25 juin 1915</head><text xml:id="will-096">
+         </text><text xml:id="will-096">
             <front>
                <docDate><date when="1915-06-25">1915, 25 juin</date>. <placeName>Chartres
                      (Eure-et-Loir)</placeName>.</docDate>
@@ -8913,7 +8940,7 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.6af41iqa/92673d14fc3ae6c1d00ab8959672152eebb09073/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-096.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-07" n="1915-07"><head>juillet 1915</head><group type="day" xml:id="jour-1915-07-28" n="1915-07-28"><head>28 juillet 1915</head><text xml:id="will-097">
+         </text><text xml:id="will-097">
             <front>
                <docDate><date when="1915-07-28">1915, 28 juillet</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -8981,7 +9008,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-07-30" n="1915-07-30"><head>30 juillet 1915</head><text xml:id="will-098">
+         </text><text xml:id="will-098">
             <front>
                <docDate><date when="1915-07-30">1915, 30 juillet</date>. <placeName>Courbevoie
                      (Seine)</placeName>.</docDate>
@@ -9044,7 +9071,7 @@
                   <pb type="envelope-verso_extraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.5e639033/8ce3e71f7f4c6be6508820b79b7c4dc1c3dcc2dd/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-098.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-08" n="1915-08"><head>août 1915</head><group type="day" xml:id="jour-1915-08-11" n="1915-08-11"><head>11 août 1915</head><text xml:id="will-099">
+         </text><text xml:id="will-099">
             <front>
                <docDate><date when="1915-08-11">1915, 11 août</date>. <supplied rend="#editors">Au
                      front</supplied>.</docDate>
@@ -9072,7 +9099,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-08-14" n="1915-08-14"><head>14 août 1915</head><text xml:id="will-100">
+         </text><text xml:id="will-100">
             <front>
                <docDate><date when="1915-08-14">1915, 14 août</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -9158,7 +9185,7 @@
                               <surname>Gerber</surname></persName></seg></signed>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-08-29" n="1915-08-29"><head>29 août 1915</head><text xml:id="will-101">
+         </text><text xml:id="will-101">
             <front>
                <docDate><date when="1915-08-29">1915, 29 août</date>.
                      <placeName>Bordeaux</placeName>.</docDate>
@@ -9250,7 +9277,7 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.c7dc1t0v/864a7ed7fffe161f6adc1e7dff5dbe4ccc417d39/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-101.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-09" n="1915-09"><head>septembre 1915</head><group type="day" xml:id="jour-1915-09-10" n="1915-09-10"><head>10 septembre 1915</head><text xml:id="will-102">
+         </text><text xml:id="will-102">
             <front>
                <docDate><date when="1915-09-10">1915, 10 septembre</date>. <placeName>Aux
                      Armées</placeName>.</docDate>
@@ -9370,7 +9397,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-09-15" n="1915-09-15"><head>15 septembre 1915</head><text xml:id="will-104">
+         </text><text xml:id="will-104">
             <front>
                <docDate><date when="1915-09-15">1915, 15 septembre</date>.
                      <placeName>Boulogne-sur-Seine (Seine)</placeName>.</docDate>
@@ -9419,7 +9446,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.94db0bxg/1e4987b77c218dca0fd1444575355a0cfad50bdf/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-104.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-09-18" n="1915-09-18"><head>18 septembre 1915</head><text xml:id="will-105">
+         </text><text xml:id="will-105">
             <front>
                <docDate><date when="1915-09-18">1915, 18 septembre</date>. <!--<supplied rend="#editors"
                      >Au front</supplied>-->.</docDate>
@@ -9499,7 +9526,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-09-22" n="1915-09-22"><head>22 septembre 1915</head><text xml:id="will-106">
+         </text><text xml:id="will-106">
             <front>
                <docDate><date when="1915-09-22">1915, 22 septembre</date>. Aux Armées.</docDate>
                <div type="summary">
@@ -9520,7 +9547,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-09-29" n="1915-09-29"><head>29 septembre 1915</head><text xml:id="will-107">
+         </text><text xml:id="will-107">
             <!-- édition par Florence Clavaud -->
             <front>
                <docDate><date when="1915-09-29">1915, 29 septembre</date>. <placeName>Dreux
@@ -9593,7 +9620,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.0edb723d/55e6a1ccea18f33f60989f0a749faab4233068f5/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-107.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-11" n="1915-11"><head>novembre 1915</head><group type="day" xml:id="jour-1915-11-04" n="1915-11-04"><head>4 novembre 1915</head><text xml:id="will-108">
+         </text><text xml:id="will-108">
             <front>
                <docDate><date when="1915-11-04">1915, 4 novembre</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -9649,7 +9676,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1915-12" n="1915-12"><head>décembre 1915</head><group type="day" xml:id="jour-1915-12-20" n="1915-12-20"><head>20 décembre 1915</head><text xml:id="will-109">
+         </text><text xml:id="will-109">
             <front>
                <docDate><date when="1915-12-20">1915, 20 décembre</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -9707,7 +9734,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.4fdc51qy/73cae1440b60de65803f9274a3772520b70a9ef4/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-109.json"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1915-12-26" n="1915-12-26"><head>26 décembre 1915</head><text xml:id="will-110">
+         </text><text xml:id="will-110">
             <front>
                <docDate><date when="1915-12-26">1915, 26 décembre</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -9732,7 +9759,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group></group></group><group type="year" xml:id="annee-1916" n="1916"><head>1916</head><group type="month" xml:id="mois-1916-01" n="1916-01"><head>janvier 1916</head><group type="day" xml:id="jour-1916-01-05" n="1916-01-05"><head>5 janvier 1916</head><text xml:id="will-111">
+         </text></group><group type="year" xml:id="annee-1916" n="1916"><head>1916</head><text xml:id="will-111">
             <front>
                <docDate><date when="1916-01-05">1916, 5 janvier</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -9814,7 +9841,7 @@
                      crée un régiment de réserve dont le numéro est le sien majoré de 200.</note>
                </div>
             </back>
-         </text></group><group type="day" xml:id="jour-1916-01-08" n="1916-01-08"><head>8 janvier 1916</head><text xml:id="will-112">
+         </text><text xml:id="will-112">
             <front>
                <docDate><date when="1916-01-08">1916, 8 janvier</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -9860,7 +9887,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1916-01-10" n="1916-01-10"><head>10 janvier 1916</head><text xml:id="will-113">
+         </text><text xml:id="will-113">
             <front>
                <docDate><date when="1916-01-10">1916, 10 janvier</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -9994,7 +10021,7 @@
                      Trieste, auj. Generali.</note>
                </div>
             </back>
-         </text></group></group><group type="month" xml:id="mois-1916-03" n="1916-03"><head>mars 1916</head><group type="day" xml:id="jour-1916-03-05" n="1916-03-05"><head>5 mars 1916</head><text xml:id="will-114">
+         </text><text xml:id="will-114">
             <front>
                <docDate><date when="1916-03-05">1916, 5 mars</date>. Aux Armées.</docDate>
                <div type="summary">
@@ -10049,7 +10076,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1916-03-24" n="1916-03-24"><head>24 mars 1916</head><text xml:id="will-115">
+         </text><text xml:id="will-115">
             <front>
                <docDate><date when="1916-03-24">1916, 24 mars</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -10088,7 +10115,7 @@
                  <!-- <pb type="whitePage" facs="https://api.nakala.fr/iiif/10.34847/nkl.cc24c326/e4562ceb938b3a8fd1f4182dfce6fa0e1678fe32/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-115.json"/>-->
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-04" n="1916-04"><head>avril 1916</head><group type="day" xml:id="jour-1916-04-09" n="1916-04-09"><head>9 avril 1916</head><text xml:id="will-116">
+         </text><text xml:id="will-116">
             <front>
                <docDate><date when="1916-04-09">1916, 9 avril</date>. <placeName>Saint-Sauveur de
                      Montagut (Ardèche)</placeName>.</docDate>
@@ -10112,7 +10139,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-05" n="1916-05"><head>mai 1916</head><group type="day" xml:id="jour-1916-05-28" n="1916-05-28"><head>28 mai 1916</head><text xml:id="will-117">
+         </text><text xml:id="will-117">
             <front>
                <docDate><date when="1916-05-28">1916, 28 mai</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -10159,7 +10186,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-07" n="1916-07"><head>juillet 1916</head><group type="day" xml:id="jour-1916-07-02" n="1916-07-02"><head>2 juillet 1916</head><text xml:id="will-118">
+         </text><text xml:id="will-118">
             <front>
                <docDate><date when="1916-07-02">1916, 2 juillet</date>. S.l.</docDate>
                <div type="summary">
@@ -10179,7 +10206,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1916-07-14" n="1916-07-14"><head>14 juillet 1916</head><text xml:id="will-119">
+         </text><text xml:id="will-119">
             <front>
                <docDate><date when="1916-07-14">1916, 14 juillet</date>. Aux Armées.</docDate>
                <div type="summary">
@@ -10252,7 +10279,7 @@
                   <note xml:id="will-119-footnote001" target="#will-119-001">Ce testament n’est pas édité car sortant de notre champ d’étude.</note>
                </div>
             </back>
-         </text></group><group type="day" xml:id="jour-1916-07-18" n="1916-07-18"><head>18 juillet 1916</head><text xml:id="will-120">
+         </text><text xml:id="will-120">
             <front>
                <docDate><date when="1916-07-18">1916, 18 juillet</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -10316,7 +10343,7 @@
                   <head>Notes</head>
                   <note xml:id="will-120-footnote001" target="#will-120-001"><ref target="#will-026">Voir le testament de Maurice Rogue</ref>.</note>
                </div></back>
-         </text></group></group><group type="month" xml:id="mois-1916-08" n="1916-08"><head>août 1916</head><group type="day" xml:id="jour-1916-08-25" n="1916-08-25"><head>25 août 1916</head><text xml:id="will-121">
+         </text><text xml:id="will-121">
             <front>
                <docDate><date when="1916-08-25">1916, 25 août</date>. Aux Armées.</docDate>
                <div type="summary">
@@ -10408,7 +10435,7 @@
                   <pb type="envelope-verso_extraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.152dv3b3/27d8c6a150af20b3953d1180643f71a73afc345c/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-121.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-09" n="1916-09"><head>septembre 1916</head><group type="day" xml:id="jour-1916-09-17" n="1916-09-17"><head>17 septembre 1916</head><text xml:id="will-122">
+         </text><text xml:id="will-122">
             <front>
                <docDate><date when="1916-09-17">1916, 17 septembre</date>.
                      <placeName>Paris</placeName>.</docDate>
@@ -10473,7 +10500,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.5ebdig1w/8b8d37352ac8856a38dcaf782589d03d35f91ad2/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-122.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-10" n="1916-10"><head>octobre 1916</head><group type="day" xml:id="jour-1916-10-29" n="1916-10-29"><head>29 octobre 1916</head><text xml:id="will-123">
+         </text><text xml:id="will-123">
             <front>
                <docDate><date when="1916-10-29">1916, 29 octobre</date>. <placeName>Nîmes
                      (Gard)</placeName>.</docDate>
@@ -10564,7 +10591,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.31713fxl/a6c9331079e640da7cd3c97b6d0bff73edc3d0cd/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-123.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1916-12" n="1916-12"><head>décembre 1916</head><group type="day" xml:id="jour-1916-12-12" n="1916-12-12"><head>12 décembre 1916</head><text xml:id="will-124">
+         </text><text xml:id="will-124">
             <!-- édition par F. Clavaud -->
             <front>
                <docDate><date when="1916-12-12">1916, 12
@@ -10636,7 +10663,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.1dce73o7/968124138176def34bbf718dbb12cedc089af24f/full/max/0/default.jpg" type="envelope-verso_seals" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-124.json"/> 
                </div>
             </body>
-         </text></group></group></group><group type="year" xml:id="annee-1917" n="1917"><head>1917</head><group type="month" xml:id="mois-1917-03" n="1917-03"><head>mars 1917</head><group type="day" xml:id="jour-1917-03-01" n="1917-03-01"><head>1er mars 1917</head><text xml:id="will-125">
+         </text></group><group type="year" xml:id="annee-1917" n="1917"><head>1917</head><text xml:id="will-125">
             <front>
                <!-- FC nov. 2016 correction  @when-->
                <docDate><date when="1917-03-01">1917, 1<hi rend="sup">er</hi> mars</date>. <placeName>Épernay (Marne)</placeName>.</docDate>
@@ -10705,7 +10732,7 @@
                   
                </div>
             </body>
-         </text></group><group type="day" xml:id="jour-1917-03-17" n="1917-03-17"><head>17 mars 1917</head><text xml:id="will-126">
+         </text><text xml:id="will-126">
             <!-- édition par Florence Clavaud -->
             <front>
                <docDate><date when="1917-03-17">1917, 17 mars</date>
@@ -10801,7 +10828,7 @@
                   <note xml:id="will-126-footnote001" target="#will-126-001">S.P. = secteur postal.</note>
                </div>
             </back>
-         </text></group></group><group type="month" xml:id="mois-1917-06" n="1917-06"><head>juin 1917</head><group type="day" xml:id="jour-1917-06-29" n="1917-06-29"><head>29 juin 1917</head><text xml:id="will-127">
+         </text><text xml:id="will-127">
             <front>
                <docDate><date when="1917-06-29">1917, 29 juin</date>. En campagne.</docDate>
                <div type="summary">
@@ -10849,7 +10876,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.6c011922/3c9f8389b5ffcd448e78cd1b40067c325ddf4813/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-127.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1917-07" n="1917-07"><head>juillet 1917</head><group type="day" xml:id="jour-1917-07-20" n="1917-07-20"><head>20 juillet 1917</head><text xml:id="will-128">
+         </text><text xml:id="will-128">
             <front>
               <!-- <docDate><date when="1917-07-29">1917, 29 juin</date>.-->
                <!-- FC correction de la date sur remarque de Melisa Locatelli, 15 février 2017 -->
@@ -10917,7 +10944,7 @@
                               <surname>Brégeras</surname></persName></seg></signed>
                </div>
             </body>
-         </text></group></group></group><group type="year" xml:id="annee-1918" n="1918"><head>1918</head><group type="month" xml:id="mois-1918-01" n="1918-01"><head>janvier 1918</head><group type="day" xml:id="jour-1918-01-07" n="1918-01-07"><head>7 janvier 1918</head><text xml:id="will-129">
+         </text></group><group type="year" xml:id="annee-1918" n="1918"><head>1918</head><text xml:id="will-129">
             <front>
                <docDate><date when="1918-01-07">1918, 7 janvier</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -10975,7 +11002,7 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1918-03" n="1918-03"><head>mars 1918</head><group type="day" xml:id="jour-1918-03-07" n="1918-03-07"><head>7 mars 1918</head><text xml:id="will-130">
+         </text><text xml:id="will-130">
             <front>
                <docDate><date when="1918-03-07">1918, 7 mars</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -11061,7 +11088,7 @@
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.bf00x77c/e6f45395eab69c1dc863904a907de198bcafb542/full/max/0/default.jpg" type="pageWithExtraNotes" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-130.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1918-04" n="1918-04"><head>avril 1918</head><group type="day" xml:id="jour-1918-04-13" n="1918-04-13"><head>13 avril 1918</head><text xml:id="will-131">
+         </text><text xml:id="will-131">
             <front>
                <docDate><date when="1918-04-13">1918, 13 avril</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -11115,7 +11142,7 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.1907lio3/d15eb4deec148e2ed169664a139080fb96f3cb8c/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-131.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1918-06" n="1918-06"><head>juin 1918</head><group type="day" xml:id="jour-1918-06-06" n="1918-06-06"><head>6 juin 1918</head><text xml:id="will-132">
+         </text><text xml:id="will-132">
             <front>
                <docDate><date when="1918-06-06">1918, 6 juin</date>.
                   <placeName>Paris</placeName>.</docDate>
@@ -11185,7 +11212,7 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.2ff5me4v/ad62df5b5d829e43ec6b871733454bd94479110d/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-132.json"/>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1918-07" n="1918-07"><head>juillet 1918</head><group type="day" xml:id="jour-1918-07-01" n="1918-07-01"><head>1er juillet 1918</head><text xml:id="will-133">
+         </text><text xml:id="will-133">
             <front>
                <docDate><date when="1918-07-01"><!--FC <supplied resp="#editors">1918</supplied>-->[1918], 1<hi rend="sup">er</hi> juillet</date>. S.l.</docDate>
                <div type="summary">
@@ -11207,7 +11234,7 @@
                   <p>Pas d’édition pour le moment.</p>
                </div>
             </body>
-         </text></group></group><group type="month" xml:id="mois-1918-09" n="1918-09"><head>septembre 1918</head><group type="day" xml:id="jour-1918-09-02" n="1918-09-02"><head>2 septembre 1918</head><text xml:id="will-134">
+         </text><text xml:id="will-134">
             <front>
                <docDate><date when="1918-09-02">1918, 2 septembre</date>.
                      <placeName>Neuilly-Plaisance (Seine-et-Oise)</placeName>.</docDate>
@@ -11246,9 +11273,9 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-         </text></group></group></group></group>
-      <text>
-      <body><!-- ajout de l'index par F. Clavaud le 4 août 2015 --><!-- FC 9 mars 2016<div type="index">-->
+         </text></group></group>
+      <back>
+      <!-- ajout de l'index par F. Clavaud le 4 août 2015 --><!-- FC 9 mars 2016<div type="index">-->
          <div>
             <listPerson xml:id="index-testateurs"><head>Index des testateurs</head>
                <listPerson xml:id="testateurs-A">
@@ -16818,8 +16845,6 @@
                </listPlace>
          </listPlace>
          </div>
-      </body>
-      </text>
-      </group>
+      </back>
    </text>
 </TEI>
