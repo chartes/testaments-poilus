@@ -912,7 +912,7 @@
                         <div>
                            <head>Quantité et nature du patrimoine</head>
                            <p>Du fait de leur âge et de leur catégorie sociale, la plupart des
-                              testateurs ont peu de patrimoine (Voir <ref target="#introduction-partie-2-1" type="linkToIntro">Les testateurs
+                              testateurs ont peu de patrimoine (Voir <ref target="#introduction-partie-2-1" type="linkToIntro" corresp="introduction-partie-2">Les testateurs
                                  en quelques chiffres</ref>). Pour les plus pauvres, leur actif se
                               limite au mobilier de leur chambre à coucher et à leurs effets
                               personnels (<!--<ref target="#CHerpin" type="linkToPersonsIndex">-->Herpin<!--</ref>-->, <ref target="#will-022" type="linkToEdition" corresp="testaments-poilus-edition" n="Consulter l'édition du testament">testament n° 22</ref> ). Assez significativement, le terme « fortune »
@@ -1213,7 +1213,7 @@
                               </cit></item>
                         </list></p>
                      <p>Le dispositif est succinct (legs universel à la compagne ou la mère), d’une
-                        ligne à une page <!-- FC juin 2016-->(voir <ref target="#introduction-partie-2-3" type="linkToIntro">Les dispositions
+                        ligne à une page <!-- FC juin 2016-->(voir <ref target="#introduction-partie-2-3" type="linkToIntro" corresp="introduction-partie-2">Les dispositions
                            testamentaires</ref>). Les héritiers y sont toujours désignés à la 3<hi rend="sup">e</hi> personne. Une formule d’adieu explicite peut clore le
                         dispositif.</p>
                      <p>Pressés par les événements et confrontés à un inconnu terrifiant, les
@@ -2549,7 +2549,7 @@
                               <item>1 <choice>
                                  <expan>act<ex>ion</ex></expan>
                                  <abbr>act</abbr>
-                              </choice> <foreign xml:lang="eng">deferred</foreign><ref xml:id="will-010-001" target="#will-010-footnote001" type="note"/><!--FC octobre 2016<app>
+                              </choice> <foreign xml:lang="eng">deferred</foreign><note xml:id="will-010-footnote001">Trad. : action différée.</note><!--FC octobre 2016<app>
                                     <lem xml:lang="eng">deferred</lem>
                                     <note type="translation">Action différée</note>
                                  </app>-->
@@ -2749,12 +2749,6 @@
                      </choice> Morland<choice><reg>,</reg><orig/></choice><lb/> Paris (4<hi rend="supUnderlined">e</hi>) </p>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-010">
-                  <head>Notes</head>
-                  <note xml:id="will-010-footnote001" target="#will-010-001">Trad. : action différée.</note>
-               </div>
-            </back>
          </text><text xml:id="will-011">
             <front>
                <docDate><date when="1914-08-01">1914, 1<hi rend="sup">er</hi> août</date>.
@@ -3982,7 +3976,7 @@
                   <p>Je désire que ce que <choice>
                         <sic>j’appartiens</sic>
                         <corr>je possède</corr>
-                  </choice><lb/> revienne à mes deux frères<ref xml:id="will-026-001" target="#will-026-footnote001" type="note"/>
+                  </choice><lb/> revienne à mes deux frères<note xml:id="will-026-footnote001">Les deux frères sont <persName corresp="testateurs-C" ref="#ACharquillon">André Charquillon</persName> et Louis Rogue. Voir <ref target="#will-120">le testament d’André Charquillon (n° 120)</ref>.</note>
                      <!--<ref xml:id="linkFromWill-026" target="#will-120">mes deux frères</ref>-->
                          par parts égales.</p>
                   <p>Je <del>donne</del> désire que M. Lucien Rotgès,<lb/> demeurant à Orléans, 244<choice>
@@ -4033,12 +4027,6 @@
                   <p rend="centered">N’ouvrir qu’après avoir eu connaissance<lb/> de mon décès</p>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-026">
-                  <head>Notes</head>
-                  <note xml:id="will-026-footnote001" target="#will-026-001">Les deux frères sont <persName corresp="testateurs-C" ref="#ACharquillon">André Charquillon</persName> et Louis Rogue. 
-                     Voir <ref target="#will-120">le testament d’André Charquillon (n° 120)</ref>.</note>
-               </div></back>
          </text><text xml:id="will-027">
             <!-- édition par F. Clavaud -->
             <front>
@@ -5385,9 +5373,9 @@
                      guerre, soldat au 169<hi rend="sup">e</hi> de<lb/>
                      ligne, 3<hi rend="sup">e</hi> C<hi rend="sup">ie</hi>, à Toul<choice><reg>,</reg><orig/></choice> et<lb/>
                      qu’on lui remette ce paquet<!--FC nov. 2016<choice><reg>,</reg><orig/></choice>--><lb/>
-                     <hi rend="underlined">à lui directement</hi><ref xml:id="will-045-001" target="#will-045-footnote001" type="note"/>.</p>
+                     <hi rend="underlined">à lui directement</hi><note xml:id="will-045-footnote001">Selon l’ordonnance du juge il s’agit d’une chemise cartonnée, fermée par une sangle, contenant diverses valeurs de bourse au porteur ; cette chemise était conservée dans un coffre au Crédit lyonnais, ouvert après la mort de Rouvel.</note>.</p>
                   <p>Ses parents habitent 12 rue<lb/>
-                     Humblot, Paris <!--<app><lem>-->14<hi rend="sup">e</hi><ref xml:id="will-045-002" target="#will-045-footnote002" type="note"/><!--</lem><note type="comment">15<hi rend="sup">e</hi> arrondissement en réalité.</note></app>-->.
+                     Humblot, Paris <!--<app><lem>-->14<hi rend="sup">e</hi><note xml:id="will-045-footnote002">15<hi rend="sup">e</hi> arrondissement en réalité.</note><!--</lem><note type="comment">15<hi rend="sup">e</hi> arrondissement en réalité.</note></app>-->.
                   </p>
                   <p><hi rend="doubleUnderlined">Seulement</hi> <hi rend="underlined">s’il est mort</hi><lb/>
                      <hi rend="underlined">lui-même</hi>, ce paquet pourra<lb/>
@@ -5413,12 +5401,6 @@
                </div>
                </div>
             </body>
-            <back>
-               <div>
-                  <note xml:id="will-045-footnote001" target="#will-045-001">Selon l’ordonnance du juge il s’agit d’une chemise cartonnée, fermée par une sangle, contenant diverses valeurs de bourse au porteur ; cette chemise était conservée dans un coffre au Crédit lyonnais, ouvert après la mort de Rouvel.</note>
-                  <note xml:id="will-045-footnote002" target="#will-045-002">15<hi rend="sup">e</hi> arrondissement en réalité.</note>
-               </div>
-            </back>
          </text><text xml:id="will-046">
             <front>
                <docDate><date when="1914-08-03">1914, 3 août</date>.
@@ -8029,7 +8011,7 @@
                         <reg>Socquet-Clerc</reg>
                         <orig>Socquet Clerc</orig>
                      </choice><lb/> 1 <choice>
-                        <reg>foncière 1913 3 1/2 %<ref type="note" target="#will-083-footnote001" xml:id="will-083-001"/>
+                        <reg>foncière 1913 3 1/2 %<note xml:id="will-083-footnote001">Écrit pour emprunt à 3,5 %.</note>
                         n° 681.908 ;</reg>
                         <orig>Foncière 1913. 3% ½ n° 681,908</orig>
                      </choice></item>
@@ -8146,12 +8128,6 @@
                </div>
             </body>
            
-            <back>
-               <div type="footnotes-will-083">
-                  <head>Notes</head>
-                  <note xml:id="will-083-footnote001" target="#will-083-001">Écrit pour emprunt à 3,5 %.</note>
-               </div>
-            </back>
          </text><text xml:id="will-084">
             <front>
                <docDate><date when="1915-02-27">1915, 27 février</date>.
@@ -9301,7 +9277,7 @@
                   <metamark rend="shortHorizontalLine" function="separating"/>
                   <p>J’institue pour ma légataire<lb/> universelle en toute propriété Madame<lb/>
                      Etiennette Bonjour, ma femme, qui<lb/> par suite aura droit à la totalité
-                     de<lb/> ma succession, sauf à la quantité<ref type="note" target="#will-102-footnote001" xml:id="will-102-001"/> disponible<lb/> au cas où mes père et
+                     de<lb/> ma succession, sauf à la quantité<note xml:id="will-102-footnote001">Comprendre « quotité ».</note> disponible<lb/> au cas où mes père et
                      mère ou l’un<lb/> d’eux existeraient à mon décès. </p>
                   <dateline rend="centered">Fait en entier de ma main,<lb/> <choice><orig>Aux</orig><reg>aux</reg></choice> Armées, le dix septembre mille<choice>
                         <reg/>
@@ -9316,12 +9292,6 @@
                   <pb type="whitePage_notDigitized"/>
                </div>
             </body>
-            <back>
-               <div type="notes">
-                  <head>Notes</head>
-                  <note xml:id="will-102-footnote001" target="#will-102-001">Comprendre « quotité ».</note>
-               </div>
-            </back>
          </text><text xml:id="will-103">
             <front>
                <docDate><date when="1915-09-10">1915, 10 septembre</date>. <placeName>Estaing
@@ -9828,19 +9798,11 @@
                         <abbr>d’Inf<hi rend="sup">ie</hi></abbr>
                         <expan>d’Inf<ex>anter</ex>ie</expan>
                      </choice>
-                     <ref xml:id="will-111-001" target="#will-111-footnote001" type="note"/>
+                     <note xml:id="will-111-footnote001">Le 328<hi rend="sup">e</hi> régiment d’infanterie a été constitué en 1914 ; il est issu du 128<hi rend="sup">e</hi> RI : à la mobilisation, chaque régiment d’active crée un régiment de réserve dont le numéro est le sien majoré de 200.</note>
                   </signed>
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.90dd471w/159c46302563833673f7c92968e6815fb5a55ac2/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-111.json"/>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-111">
-                  
-                  <note xml:id="will-111-footnote001" target="#will-111-001">Le 328<hi rend="sup">e</hi> régiment d’infanterie a été constitué en 1914 ; il est issu du
-                        128<hi rend="sup">e</hi> RI : à la mobilisation, chaque régiment d’active
-                     crée un régiment de réserve dont le numéro est le sien majoré de 200.</note>
-               </div>
-            </back>
          </text><text xml:id="will-112">
             <front>
                <docDate><date when="1916-01-08">1916, 8 janvier</date>.
@@ -9961,7 +9923,7 @@
                            </choice> Ma police d’assurance sur la vie à<lb/> la <choice>
                               <expan>C<ex>ompagn</ex>ie</expan>
                               <abbr>C<hi rend="sup">ie</hi>.</abbr>
-                           </choice> la Trieste<ref xml:id="will-113-001" target="#will-113-footnote001" type="note"/>
+                           </choice> la Trieste<note xml:id="will-113-footnote001">Assurances Générales de Trieste, auj. Generali.</note>
                            <choice>
                               <reg/>
                               <orig>,</orig>
@@ -10014,13 +9976,6 @@
                   </postscript>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-113">
-                  <head>Notes</head>
-                  <note xml:id="will-113-footnote001" target="#will-113-001">Assurances Générales de
-                     Trieste, auj. Generali.</note>
-               </div>
-            </back>
          </text><text xml:id="will-114">
             <front>
                <docDate><date when="1916-03-05">1916, 5 mars</date>. Aux Armées.</docDate>
@@ -10226,7 +10181,7 @@
                   <!-- FC déc. 2016 corrigé images -->
                 <!--  <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.7dc048h0/2ea8c117eb75f9bdba259cb96367afea6e6786f9/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-119.json"/>-->
                   <pb facs="https://api.nakala.fr/iiif/10.34847/nkl.7dc048h0/98416d5a92100807ed80acd4f04e09dc2bd3e506/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-119.json"/>
-                  <head>Codicille à mon testament<ref type="note" target="#will-119-footnote001" xml:id="will-119-001"/></head>
+                  <head>Codicille à mon testament<note xml:id="will-119-footnote001">Ce testament n’est pas édité car sortant de notre champ d’étude.</note></head>
                   <space dim="vertical" quantity="1" unit="lines"/>
                   <p>En cas de mort et par modi<lb break="no"/>fication à mon testament<lb/> déposé chez
                      Maître Ploix<choice>
@@ -10273,12 +10228,6 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.7dc048h0/99434507bd7465f0883a9d55eadacef28662ecd9/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-119.json"/>
                </div>-->
             </body>
-            <back>
-               <div type="footnotes-will-119">
-                  <head>Notes</head>
-                  <note xml:id="will-119-footnote001" target="#will-119-001">Ce testament n’est pas édité car sortant de notre champ d’étude.</note>
-               </div>
-            </back>
          </text><text xml:id="will-120">
             <front>
                <docDate><date when="1916-07-18">1916, 18 juillet</date>.
@@ -10309,7 +10258,7 @@
                   <p>Je donne toute ma fortune,<lb/> héritage de ma chère <choice>
                         <reg>maman</reg>
                         <orig>Maman</orig>
-                  </choice><lb/> et de mon pauvre frère <persName rend="index-link" corresp="testateurs-R" ref="#MRogue">Maurice</persName><ref xml:id="will-120-001" target="#will-120-footnote001" type="note"/>
+                  </choice><lb/> et de mon pauvre frère <persName rend="index-link" corresp="testateurs-R" ref="#MRogue">Maurice</persName><note xml:id="will-120-footnote001"><ref target="#will-026">Voir le testament de Maurice Rogue</ref>.</note>
                      <!--<ref xml:id="linkFromWill-120" target="#will-026">mon pauvre frère 
                         <persName ref="#MRogue">Maurice</persName></ref>--><lb/> tué à l’ennemi, à mon frère
                      Louis<lb/> Rogue<choice><reg>,</reg><orig/></choice> 73 rue de Paris à Bagnolet.</p>
@@ -10338,11 +10287,6 @@
                   <pb type="envelope-verso_seals" facs="https://api.nakala.fr/iiif/10.34847/nkl.8d3cn4sf/ca94d0f00cf5e35c58776e2abfea1a60f984ebf6/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-120.json"/>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-120">
-                  <head>Notes</head>
-                  <note xml:id="will-120-footnote001" target="#will-120-001"><ref target="#will-026">Voir le testament de Maurice Rogue</ref>.</note>
-               </div></back>
          </text><text xml:id="will-121">
             <front>
                <docDate><date when="1916-08-25">1916, 25 août</date>. Aux Armées.</docDate>
@@ -10809,7 +10753,7 @@
                      </choice> d’<!--<expan><choice><orig>Inf</orig><reg>inf</reg></choice><ex>anter</ex><hi rend="sup">ie</hi></expan>--><choice>
                         <orig><abbr>Inf<hi rend="sup">ie</hi></abbr></orig>
                         <reg><expan>infanterie</expan></reg>
-                     </choice><lb/> S.P. 207<ref type="note" target="#will-126-footnote001" xml:id="will-126-001"/></signed>
+                     </choice><lb/> S.P. 207<note xml:id="will-126-footnote001">S.P. = secteur postal.</note></signed>
                   <postscript rend="margin-left">
                      <p>Somme totale<lb/> se trouvant chez<lb/>
                         <choice>
@@ -10822,12 +10766,6 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.66ca9875/1c1de5236a5a4f83227d7601d210b7e62a5535bb/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-126.json"/>
                </div>
             </body>
-            <back>
-               <div type="footnotes-will-126">
-                  <head>Notes</head>
-                  <note xml:id="will-126-footnote001" target="#will-126-001">S.P. = secteur postal.</note>
-               </div>
-            </back>
          </text><text xml:id="will-127">
             <front>
                <docDate><date when="1917-06-29">1917, 29 juin</date>. En campagne.</docDate>
@@ -11307,7 +11245,7 @@
                                 Aimé</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-121">121</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-121">121</ref> <date when="1916-08-25">25 août 1916</date></note>
                </person>
                <person xml:id="PAlric">
                   <persName>
@@ -11334,7 +11272,7 @@
                                     Alric</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-079">079</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-079">079</ref> <date when="1914-12-22">22 décembre 1914</date></note>
                </person>
                <person xml:id="APAndry">
                   <persName>
@@ -11360,7 +11298,7 @@
                                     Andry</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-072">072</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-072">072</ref> <date when="1914-10-25">25 octobre 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-B">
@@ -11389,7 +11327,7 @@
                                     Barbut</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-037">037</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-037">037</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="HBattmann">
                   <persName>
@@ -11413,7 +11351,7 @@
                                 Battmann</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-098">098</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-098">098</ref> <date when="1915-07-30">30 juillet 1915</date></note>
                </person>
                <person xml:id="LBaudu">
                   <persName>
@@ -11438,7 +11376,7 @@
                                 Baudu</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-107">107</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-107">107</ref> <date when="1915-09-29">29 septembre 1915</date></note>
                </person>
                <person xml:id="JBaumont">
                   <persName>
@@ -11464,7 +11402,7 @@
                                     Beaumont</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-018">018</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-018">018</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="LBeaumont">
                   <persName>
@@ -11491,7 +11429,7 @@
                                     Beaumont</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-019">019</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-019">019</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="GEBelgiovanni">
                   <persName>
@@ -11516,7 +11454,7 @@
                                     Belgiovanni</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-049">049</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-049">049</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                <person xml:id="JBernel">
                   <persName>
@@ -11542,7 +11480,7 @@
                                 Bernel</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-006">006</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-006">006</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="FABezy">
                   <persName>
@@ -11569,7 +11507,7 @@
                                     André Bezy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-075">075</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-075">075</ref> <date when="1914-11-21">21 novembre 1914</date></note>
                </person>
                <person xml:id="VNBoch">
                   <persName>
@@ -11595,7 +11533,7 @@
                                     Boch</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-048">048</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-048">048</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                <person xml:id="LBocquet">
                   <persName>
@@ -11620,7 +11558,7 @@
                                 Bocquet</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-108">108</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-108">108</ref> <date when="1915-11-04">4 novembre 1915</date></note>
                </person>
                <person xml:id="HBondeux">
                   <persName>
@@ -11647,7 +11585,7 @@
                                 Bondeux</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-082">082</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-082">082</ref> <date when="1915-02-16">16 février 1915</date></note>
                </person>
                <person xml:id="FBoudeau">
                   <persName>
@@ -11674,7 +11612,7 @@
                                     Boudeau</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-057">057</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-057">057</ref> <date when="1914-08-07">7 août 1914</date></note>
                </person>
                <person xml:id="FBoutin">
                   <persName>
@@ -11701,7 +11639,7 @@
                                     Boutin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-118">118</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-118">118</ref> <date when="1916-07-02">2 juillet 1916</date></note>
                </person>
                <person xml:id="JBregeras">
                   <persName>
@@ -11731,7 +11669,7 @@
                                     Bregeras</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-128">128</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-128">128</ref> <date when="1917-07-20">20 juillet 1917</date></note>
                </person>
                <person xml:id="LBrivois">
                   <persName>
@@ -11758,7 +11696,7 @@
                                     Brivois</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-056">056</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-056">056</ref> <date when="1914-08-07">7 août 1914</date></note>
                </person>
                <person xml:id="MBrivois">
                   <persName>
@@ -11786,7 +11724,7 @@
                                     Brivois</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-034">034</ref><ref type="linkToEdition" target="#will-035">035</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-034">034</ref> <date when="1914-08-03">3 août 1914</date><ref type="linkToEdition" target="#will-035">035</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="EBurgun">
                   <persName>
@@ -11810,7 +11748,7 @@
                                 Burgun</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-007">007</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-007">007</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="HEBurret">
                   <persName>
@@ -11836,7 +11774,7 @@
                                     Burret</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-063">063</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-063">063</ref> <date when="1914-08-14">14 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-C">
@@ -11865,7 +11803,7 @@
                                     Canivenq</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-053">053</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-053">053</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                <person xml:id="HACarrie">
                   <persName>
@@ -11891,7 +11829,7 @@
                                     Carrié</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-126">126</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-126">126</ref> <date when="1917-03-17">17 mars 1917</date></note>
                </person>
                <person xml:id="RACellier">
                   <persName>
@@ -11917,7 +11855,7 @@
                                     Cellier</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-061">061</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-061">061</ref> <date when="1914-08-12">12 août 1914</date></note>
                </person>
                
                <person xml:id="ACharquillon">
@@ -11942,7 +11880,7 @@
                                 Charquillon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-120">120</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-120">120</ref> <date when="1916-07-18">18 juillet 1916</date></note>
                </person>
                
                <person xml:id="ChateauneufRandonTournel">
@@ -11978,7 +11916,7 @@
                                     Honoré de Chateauneuf-Randon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-014">014</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-014">014</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="FLChatin">
                   <persName>
@@ -12007,7 +11945,7 @@
                                     Melchior Chatin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-001">001</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-001">001</ref> <date when="1914-07-31">31 juillet 1914</date></note>
                </person>
                <person xml:id="ECheiney">
                   <persName>
@@ -12033,7 +11971,7 @@
                                     Cheiney</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-038">038</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-038">038</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="AChemin">
                   <persName>
@@ -12060,7 +11998,7 @@
                                     Chemin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-039">039</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-039">039</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="FCohendy">
                   <persName>
@@ -12085,7 +12023,7 @@
                                 Cohendy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-081">081</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-081">081</ref> <date when="1915-01-14">14 janvier 1915</date></note>
                </person>
                <person xml:id="ECollmann">
                   <persName>
@@ -12112,7 +12050,7 @@
                                     Collmann</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-067">067</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-067">067</ref> <date when="1914-09-05">5 septembre 1914</date></note>
                </person>
                <person xml:id="AMCornillault">
                   <persName>
@@ -12139,7 +12077,7 @@
                                     Cornillault</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-040">040</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-040">040</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="JECoureau">
                   <persName>
@@ -12166,7 +12104,7 @@
                                     Coureau</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-050">050</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-050">050</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-D">
@@ -12197,7 +12135,7 @@
                                     Dardonville</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-133">133</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-133">133</ref> <date when="1918-07-01">1<hi rend="sup">er</hi> juillet 1918</date></note>
                </person>
                <person xml:id="JGDauriac">
                   <persName>
@@ -12225,7 +12163,7 @@
                                     Dauriac</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-113">113</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-113">113</ref> <date when="1916-01-10">10 janvier 1916</date></note>
                </person>
                <person xml:id="NDeToledo">
                   <persName>
@@ -12254,7 +12192,7 @@
                                 Toledo</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-131">131</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-131">131</ref> <date when="1918-04-13">13 avril 1918</date></note>
                </person>
                <person xml:id="LDebain">
                   <persName>
@@ -12283,7 +12221,7 @@
                                     Debain</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-060">060</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-060">060</ref> <date when="1914-08-12">12 août 1914</date></note>
                </person>
                <person xml:id="HDelepine">
                   <persName>
@@ -12309,7 +12247,7 @@
                                     Delépine</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-032">032</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-032">032</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="MDescombes">
                   <persName>
@@ -12333,7 +12271,7 @@
                                 Descombes</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-095">095</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-095">095</ref> <date when="1915-06-22">22 juin 1915</date></note>
                </person>
                <person xml:id="MDevouge">
                   <persName>
@@ -12358,7 +12296,7 @@
                                     Devouge</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-122">122</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-122">122</ref> <date when="1916-09-17">17 septembre 1916</date></note>
                </person>
                <person xml:id="ADondain">
                   <persName>
@@ -12384,7 +12322,7 @@
                                     Dondain</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-054">054</ref><ref type="linkToEdition" target="#will-087">087</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-054">054</ref> <date when="1914-08-05">5 août 1914</date><ref type="linkToEdition" target="#will-087">087</ref> <date when="1915-03-15">15 mars 1915</date></note>
                </person>
                <person xml:id="EDriancourt">
                   <persName>
@@ -12410,7 +12348,7 @@
                                     Driancourt</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-005">005</ref><ref type="linkToEdition" target="#will-094">094</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-005">005</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date><ref type="linkToEdition" target="#will-094">094</ref> <date when="1915-06-11">11 juin 1915</date></note>
                </person>
                <person xml:id="HDriard">
                   <persName>
@@ -12437,7 +12375,7 @@
                                     Driard</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-080">080</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-080">080</ref> <date when="1915-01-10">10 janvier 1915</date></note>
                </person>
                <person xml:id="EDubois">
                   <persName>
@@ -12464,7 +12402,7 @@
                                     Dubois</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-017">017</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-017">017</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="JDDuffourc">
                   <persName>
@@ -12504,7 +12442,7 @@
                                 départementales des Hautes-Pyrénées : voir la page <ref target="http://www.archivesenligne65.fr/ark:/64982/s0055277a17cd6e0/553f3b62c4093">http://www.archivesenligne65.fr/ark:/64982/s0055277a17cd6e0/553f3b62c4093</ref>
                      </note>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-055">055</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-055">055</ref> <date when="1914-08-05">5 août 1914</date></note>
                </person>
                <person xml:id="LDufriche">
                   <persName>
@@ -12532,7 +12470,7 @@
                                     Dufriche</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-008">008</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-008">008</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="PMDumesny">
                   <persName>
@@ -12560,7 +12498,7 @@
                         <!--Natalia Pashkeeva, le 8 janvier 2016 : le lien ne fonctionne pas -->
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-041">041</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-041">041</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="MDumont">
                   <persName>
@@ -12586,7 +12524,7 @@
                                     Dumont</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-009">009</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-009">009</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="JDupuis">
                   <persName>
@@ -12615,7 +12553,7 @@
                                     Dupuis</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-073">073</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-073">073</ref> <date when="1914-11-08">8 novembre 1914</date></note>
                </person>
                <person xml:id="DussolierGond">
                   <persName>
@@ -12650,7 +12588,7 @@
                                     Dussolier-Gond</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-077">077</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-077">077</ref> <date when="1914-11-29">29 novembre 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-E">
@@ -12679,7 +12617,7 @@
                                 Etienne</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-096">096</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-096">096</ref> <date when="1915-06-25">25 juin 1915</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-F">
@@ -12710,7 +12648,7 @@
                                 Favre</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-036">036</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-036">036</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="PFeugere">
                   <persName>
@@ -12736,7 +12674,7 @@
                                 Feugère</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-112">112</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-112">112</ref> <date when="1916-01-08">8 janvier 1916</date></note>
                </person>
                <person xml:id="JFeulard">
                   <persName>
@@ -12763,7 +12701,7 @@
                                     Feulard</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-119">119</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-119">119</ref> <date when="1916-07-14">14 juillet 1916</date></note>
                </person>
                <person xml:id="AFoudriat">
                   <persName>
@@ -12789,7 +12727,7 @@
                                     Foudriat</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-093">093</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-093">093</ref> <date when="1915-05-25">25 mai 1915</date></note>
                </person>
                <person xml:id="RFources">
                   <persName>
@@ -12817,7 +12755,7 @@
                                     Fourcès</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-085">085</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-085">085</ref> <date when="1915-02-28">28 février 1915</date></note>
                </person>
                <person xml:id="JFrager">
                   <persName>
@@ -12846,7 +12784,7 @@
                                     Frager</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-115">115</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-115">115</ref> <date when="1916-03-24">24 mars 1916</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-G">
@@ -12874,7 +12812,7 @@
                                 Gaillard</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-059">059</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-059">059</ref> <date when="1914-08-08">8 août 1914</date></note>
                </person>
                <person xml:id="LEGalustre">
                   <persName>
@@ -12901,7 +12839,7 @@
                                     Galustre</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-042">042</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-042">042</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="RMGalustre">
                   <persName>
@@ -12928,7 +12866,7 @@
                                     Galustre</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-064">064</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-064">064</ref> <date when="1914-08-15">15 août 1914</date></note>
                </person>
                <person xml:id="LGatbois">
                   <persName>
@@ -12961,7 +12899,7 @@
                                     Gatbois</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-104">104</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-104">104</ref> <date when="1915-09-15">15 septembre 1915</date></note>
                </person>
                <person xml:id="HGe">
                   <persName>
@@ -12986,7 +12924,7 @@
                             Gé</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-033">033</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-033">033</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="EGerber">
                   <persName>
@@ -13011,7 +12949,7 @@
                                     Gerber</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-100">100</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-100">100</ref> <date when="1915-08-14">14 août 1915</date></note>
                </person>
                <person xml:id="RGillon">
                   <persName>
@@ -13040,7 +12978,7 @@
                                     Gillon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-129">129</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-129">129</ref> <date when="1918-01-07">7 janvier 1918</date></note>
                </person>
                <person xml:id="JGodard">
                   <persName>
@@ -13065,7 +13003,7 @@
                                 Godard</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-062">062</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-062">062</ref> <date when="1914-08-12">12 août 1914</date></note>
                </person>
                <person xml:id="MGoigoux">
                   <persName>
@@ -13092,7 +13030,7 @@
                                 </ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-020">020</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-020">020</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="FGonthier">
                   <persName>
@@ -13118,7 +13056,7 @@
                                     Gonthier</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-021">021</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-021">021</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="EAGorand">
                   <persName>
@@ -13144,7 +13082,7 @@
                                 </ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-002">002</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-002">002</ref> <date when="1914-07-31">31 juillet 1914</date></note>
                </person>
                <person xml:id="EGrandjean">
                   <persName>
@@ -13171,7 +13109,7 @@
                                     Grandjean</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-010">010</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-010">010</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="EGranie">
                   <persName>
@@ -13195,7 +13133,7 @@
                                 Granié</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-097">097</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-097">097</ref> <date when="1915-07-28">28 juillet 1915</date></note>
                </person>
                <person xml:id="FMGuevel">
                   <persName>
@@ -13220,7 +13158,7 @@
                                     Guével</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-070">070</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-070">070</ref> <date when="1914-10-12">12 octobre 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-H">
@@ -13247,7 +13185,7 @@
                                 Hémy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-089">089</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-089">089</ref> <date when="1915-03-26">26 mars 1915</date></note>
                </person>
                <person xml:id="CHeppe">
                   <persName>
@@ -13275,7 +13213,7 @@
                                     Heppe</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-015">015</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-015">015</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="CHerpin">
                   <persName>
@@ -13301,7 +13239,7 @@
                                 Mémoire des hommes : notice relative à Céleste Camille Herpin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-022">022</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-022">022</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-J">
@@ -13329,7 +13267,7 @@
                                     Jacquat</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-123">123</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-123">123</ref> <date when="1916-10-29">29 octobre 1916</date></note>
                </person>
                <person xml:id="AJolly">
                   <persName>
@@ -13356,7 +13294,7 @@
                                     Jolly</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-088">088</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-088">088</ref> <date when="1915-03-18">18 mars 1915</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-L">
@@ -13386,7 +13324,7 @@
                                 Laborde</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-101">101</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-101">101</ref> <date when="1915-08-29">29 août 1915</date></note>
                </person>
                <person xml:id="BLabrin">
                   <persName>
@@ -13412,7 +13350,7 @@
                                 Labrin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-068">068</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-068">068</ref> <date when="1914-09-08">8 septembre 1914</date></note>
                </person>
                <person xml:id="PALacroix">
                   <persName>
@@ -13438,7 +13376,7 @@
                                     Lacroix</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-011">011</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-011">011</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="CRLaederich">
                   <persName>
@@ -13464,7 +13402,7 @@
                                     Laederich</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-043">043</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-043">043</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="JELaforet">
                   <persName>
@@ -13490,7 +13428,7 @@
                                     Laforêt</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-051">051</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-051">051</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                <person xml:id="JLagache">
                   <persName>
@@ -13515,7 +13453,7 @@
                                 Lagache</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-132">132</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-132">132</ref> <date when="1918-06-06">6 juin 1918</date></note>
                </person>
                <person xml:id="JHLagarde">
                   <persName>
@@ -13542,7 +13480,7 @@
                                     Lagarde</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-102">102</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-102">102</ref> <date when="1915-09-10">10 septembre 1915</date></note>
                </person>
                <person xml:id="LLaine">
                   <persName>
@@ -13570,7 +13508,7 @@
                                     Lainé</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-069">069</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-069">069</ref> <date when="1914-10-06">6 octobre 1914</date></note>
                </person>
                <person xml:id="ELandry">
                   <persName>
@@ -13596,7 +13534,7 @@
                                     Landry</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-023">023</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-023">023</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="ALapraz">
                   <persName>
@@ -13622,7 +13560,7 @@
                                 Lapraz</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-044">044</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-044">044</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="LeConte">
                   <persName>
@@ -13650,7 +13588,7 @@
                                     Conte</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-074">074</ref><ref type="linkToEdition" target="#will-125">125</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-074">074</ref> <date when="1914-11-16">16 novembre 1914</date><ref type="linkToEdition" target="#will-125">125</ref> <date when="1917-03-01">1<hi rend="sup">er</hi> mars 1917</date></note>
                </person>
                <person xml:id="AGLebaillif">
                   <persName>
@@ -13686,7 +13624,7 @@
                                     Lebaillif</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-004">004</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-004">004</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="JLefort">
                   <persName>
@@ -13715,7 +13653,7 @@
                                     Lefort</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-012">012</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-012">012</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="JLLegeay">
                   <persName>
@@ -13740,7 +13678,7 @@
                                 Legeay</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-016">016</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-016">016</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="ALeroy">
                   <persName>
@@ -13766,7 +13704,7 @@
                                     Leroy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-109">109</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-109">109</ref> <date when="1915-12-20">20 décembre 1915</date></note>
                </person>
                <person xml:id="PLibouton">
                   <persName>
@@ -13793,7 +13731,7 @@
                                     Libouton</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-134">134</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-134">134</ref> <date when="1918-09-02">2 septembre 1918</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-M">
@@ -13823,7 +13761,7 @@
                                     Marchal</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-013">013</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-013">013</ref> <date when="1914-08-01">1<hi rend="sup">er</hi> août 1914</date></note>
                </person>
                <person xml:id="MMartin">
                   <persName>
@@ -13849,7 +13787,7 @@
                                     Martin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-111">111</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-111">111</ref> <date when="1916-01-05">5 janvier 1916</date></note>
                </person>
                <person xml:id="PCVMartin">
                   <persName>
@@ -13876,7 +13814,7 @@
                                     Martin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-052">052</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-052">052</ref> <date when="1914-08-04">4 août 1914</date></note>
                </person>
                <person xml:id="MMathelin">
                   <persName>
@@ -13901,7 +13839,7 @@
                                     Mathelin</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-031">031</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-031">031</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="AMaurel">
                   <persName>
@@ -13930,7 +13868,7 @@
                                     Maurel</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-103">103</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-103">103</ref> <date when="1915-09-10">10 septembre 1915</date></note>
                </person>
                <person xml:id="GMazurier">
                   <persName>
@@ -13956,7 +13894,7 @@
                                     Mazurier</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-086">086</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-086">086</ref> <date when="1915-03-03">3 mars 1915</date></note>
                </person>
                <person xml:id="JMercier">
                   <persName>
@@ -13984,7 +13922,7 @@
                                     Mercier</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-110">110</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-110">110</ref> <date when="1915-12-26">26 décembre 1915</date></note>
                </person>
                <person xml:id="JPMetayer">
                   <persName>
@@ -14010,7 +13948,7 @@
                                     Métayer</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-078">078</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-078">078</ref> <date when="1914-12-10">10 décembre 1914</date></note>
                </person>
                <person xml:id="JMurat">
                   <persName>
@@ -14036,7 +13974,7 @@
                                 Murat</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-092">092</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-092">092</ref> <date when="1915-04-30">30 avril 1915</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-N">
@@ -14068,7 +14006,7 @@
                                     Auguste Nicolon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-124">124</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-124">124</ref> <date when="1916-12-12">12 décembre 1916</date></note>
                </person>
                <person xml:id="JNicouleau">
                   <persName>
@@ -14109,7 +14047,7 @@
                         départementales de la Dordogne : voir la page <ref target="http://archives-num.dordogne.fr/pleade330/ead.html?id=Etat-civil-canton-Riberac&amp;c=Etat-civil-canton-Riberac_e0015184">http://archives-num.dordogne.fr/pleade330/ead.html?id=Etat-civil-canton-Riberac&amp;c=Etat-civil-canton-Riberac_e0015184</ref>
                      </note>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-076">076</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-076">076</ref> <date when="1914-11-21">21 novembre 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-P">
@@ -14139,7 +14077,7 @@
                                     Pain</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-071">071</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-071">071</ref> <date when="1914-10-21">21 octobre 1914</date></note>
                </person>
                <person xml:id="MRPatey">
                   <persName>
@@ -14165,7 +14103,7 @@
                                 Patey</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-003">003</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-003">003</ref> <date when="1914-07-31">31 juillet 1914</date></note>
                </person>
                <person xml:id="LFPegorier">
                   <persName>
@@ -14192,7 +14130,7 @@
                                     Pégorier</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-024">024</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-024">024</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="APoy">
                   <persName>
@@ -14219,7 +14157,7 @@
                                 Poy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-025">025</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-025">025</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-Q">
@@ -14247,7 +14185,7 @@
                                 Quainon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-117">117</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-117">117</ref> <date when="1916-05-28">28 mai 1916</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-R">
@@ -14277,7 +14215,7 @@
                                     Ravignon</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-105">105</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-105">105</ref> <date when="1915-09-18">18 septembre 1915</date></note>
                </person>
                <person xml:id="PRetteler">
                   <persName>
@@ -14303,7 +14241,7 @@
                                 Retteler</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-091">091</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-091">091</ref> <date when="1915-04-19">19 avril 1915</date></note>
                </person>
                <person xml:id="PCReyt">
                   <persName>
@@ -14330,7 +14268,7 @@
                                     Reyt</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-058">058</ref><ref type="linkToEdition" target="#will-114">114</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-058">058</ref> <date when="1914-08-07">7 août 1914</date><ref type="linkToEdition" target="#will-114">114</ref> <date when="1916-03-05">5 mars 1916</date></note>
                </person>
                <person xml:id="MRogue">
                   <persName>
@@ -14357,7 +14295,7 @@
                                 Rogue</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-026">026</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-026">026</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="PVRouvel">
                   <persName>
@@ -14384,7 +14322,7 @@
                                     Rouvel</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-045">045</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-045">045</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="LVRouvrais">
                   <persName>
@@ -14410,7 +14348,7 @@
                                     Rouvrais</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-046">046</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-046">046</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="MRoux">
                   <persName>
@@ -14435,7 +14373,7 @@
                                 Roux</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-099">099</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-099">099</ref> <date when="1915-08-11">11 août 1915</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-S">
@@ -14464,7 +14402,7 @@
                                 Simonnet</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-027">027</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-027">027</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="HSimonnot">
                   <persName>
@@ -14491,7 +14429,7 @@
                                 Simonnot</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-090">090</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-090">090</ref> <date when="1915-04-17">17 avril 1915</date></note>
                </person>
                <person xml:id="SocquetClerc">
                   <persName>
@@ -14517,7 +14455,7 @@
                                     Socquet-Clerc</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-083">083</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-083">083</ref> <date when="1915-02-21">21 février 1915</date></note>
                </person>
                <person xml:id="MStarck">
                   <persName>
@@ -14543,7 +14481,7 @@
                                 Starck</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-065">065</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-065">065</ref> <date when="1914-08-18">18 août 1914</date></note>
                </person>
                <person xml:id="GStofft">
                   <persName>
@@ -14557,7 +14495,7 @@
                      <p>Domicilié à Paris (1<hi rend="sup">er</hi>), 21 boulevard de
                                 Sébastopol.</p>
                      <p>Célibataire.</p>
-                     <p>Sous-lieutenant observateur au 2e Groupe d’aviation.</p>
+                     <p>Sous-lieutenant observateur au 2<hi rend="sup">e</hi> Groupe d’aviation.</p>
                      <p>Mort pour la France à <placeName ref="#pl-023">Brieulles-Saint-Justin (Ardennes)</placeName>
                         <!--à voir si le lien vers la commune est juste -->, le 22
                                 octobre 1918, tué à l’ennemi (disparu).</p>
@@ -14571,7 +14509,7 @@
                                     Stofft</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-106">106</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-106">106</ref> <date when="1915-09-22">22 septembre 1915</date></note>
                </person>
                <person xml:id="SubletHeudicourtLenoncourt">
                   <persName>
@@ -14599,7 +14537,7 @@
                                     Sublet d’Heudicourt de Lenoncourt</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-066">066</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-066">066</ref> <date when="1914-08-26">26 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-T">
@@ -14629,7 +14567,7 @@
                                     Tardy</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-028">028</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-028">028</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="AVTitard">
                   <persName>
@@ -14654,7 +14592,7 @@
                                     Titard</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-047">047</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-047">047</ref> <date when="1914-08-03">3 août 1914</date></note>
                </person>
                <person xml:id="AFTourain">
                   <persName>
@@ -14680,7 +14618,7 @@
                                     Tourain</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-029">029</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-029">029</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-V">
@@ -14709,7 +14647,7 @@
                                     Vachette</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-030">030</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-030">030</ref> <date when="1914-08-02">2 août 1914</date></note>
                </person>
                <person xml:id="FLVexiau">
                   <persName>
@@ -14736,7 +14674,7 @@
                                     Vexiau</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-127">127</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-127">127</ref> <date when="1917-06-29">29 juin 1917</date></note>
                </person>
                </listPerson>
          <listPerson xml:id="testateurs-W">
@@ -14765,7 +14703,7 @@
                                     Waguet</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-084">084</ref><ref type="linkToEdition" target="#will-116">116</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-084">084</ref> <date when="1915-02-27">27 février 1915</date><ref type="linkToEdition" target="#will-116">116</ref> <date when="1916-04-09">9 avril 1916</date></note>
                </person>
                <person xml:id="LWidhalm">
                   <persName>
@@ -14793,7 +14731,7 @@
                                 Widhalm</ref>
                      </title>
                   </bibl>
-               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-130">130</ref></note>
+               <note type="linkToEdition" subtype="generated"><ref type="linkToEdition" target="#will-130">130</ref> <date when="1918-03-07">7 mars 1918</date></note>
                </person>
             </listPerson>
          </listPerson>
@@ -14832,10 +14770,10 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3038763/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HGe" corresp="testateurs-G">Gé, Henri (1883-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#PALacroix" corresp="testateurs-L">Lacroix, Pierre Auguste (1886-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#AGLebaillif" corresp="testateurs-L">Lebaillif, Albert Gabriel (1886-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#JMurat" corresp="testateurs-M">Murat, Jules (1884-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#HGe" corresp="testateurs-G">Gé, Henri (1883-1915)</ref> <ref type="linkToEdition" target="#will-033">033</ref>
+                  <ref type="linkToPersonsIndex" target="#PALacroix" corresp="testateurs-L">Lacroix, Pierre Auguste (1886-1915)</ref> <ref type="linkToEdition" target="#will-011">011</ref>
+                  <ref type="linkToPersonsIndex" target="#AGLebaillif" corresp="testateurs-L">Lebaillif, Albert Gabriel (1886-1915)</ref> <ref type="linkToEdition" target="#will-004">004</ref>
+                  <ref type="linkToPersonsIndex" target="#JMurat" corresp="testateurs-M">Murat, Jules (1884-1915)</ref> <ref type="linkToEdition" target="#will-092">092</ref>
                   </note>
                </place>
                <place xml:id="pl-002">
@@ -14852,7 +14790,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3037919/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ELaborde" corresp="testateurs-L">Laborde, Enrique (1883-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#ELaborde" corresp="testateurs-L">Laborde, Enrique (1883-1918)</ref> <ref type="linkToEdition" target="#will-101">101</ref>
                   </note>
                </place>
                <place xml:id="pl-003">
@@ -14869,7 +14807,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3037744/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#PCVMartin" corresp="testateurs-M">Martin, Pierre Charles Victor (1880-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#PCVMartin" corresp="testateurs-M">Martin, Pierre Charles Victor (1880-1914)</ref> <ref type="linkToEdition" target="#will-052">052</ref>
                   </note>
                </place>
                <place xml:id="pl-004">
@@ -14886,7 +14824,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3036398/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JLLegeay" corresp="testateurs-L">Legeay, Jules Louis (1882-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#JLLegeay" corresp="testateurs-L">Legeay, Jules Louis (1882-1915)</ref> <ref type="linkToEdition" target="#will-016">016</ref>
                   </note>
                </place>
                <place xml:id="pl-005">
@@ -14903,7 +14841,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3035843/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FMGuevel" corresp="testateurs-G">Guével, François Marie (1883-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#FMGuevel" corresp="testateurs-G">Guével, François Marie (1883-1917)</ref> <ref type="linkToEdition" target="#will-070">070</ref>
                   </note>
                </place>
                </listPlace>
@@ -14923,7 +14861,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3035498/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MGoigoux" corresp="testateurs-G">Goigoux, Marcel Maurice (1889-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#MGoigoux" corresp="testateurs-G">Goigoux, Marcel Maurice (1889-1914)</ref> <ref type="linkToEdition" target="#will-020">020</ref>
                   </note>
                </place>
                <place xml:id="pl-007">
@@ -14940,7 +14878,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3035408/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#AMaurel" corresp="testateurs-M">Maurel, Auguste Jules Alexandre (1883-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#AMaurel" corresp="testateurs-M">Maurel, Auguste Jules Alexandre (1883-1918)</ref> <ref type="linkToEdition" target="#will-103">103</ref>
                   </note>
                </place>
                <place xml:id="pl-008">
@@ -14963,7 +14901,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3035245/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MDescombes" corresp="testateurs-D">Descombes, Marcelin (1885-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#MDescombes" corresp="testateurs-D">Descombes, Marcelin (1885-1916)</ref> <ref type="linkToEdition" target="#will-095">095</ref>
                   </note>
                </place>
                <place xml:id="pl-009">
@@ -14983,7 +14921,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3034911/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HEBurret" corresp="testateurs-B">Burret, Henri Eugène (1873-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#HEBurret" corresp="testateurs-B">Burret, Henri Eugène (1873-1916)</ref> <ref type="linkToEdition" target="#will-063">063</ref>
                   </note>
                </place>
                <place xml:id="pl-010">
@@ -15000,7 +14938,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3034905/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FGonthier" corresp="testateurs-G">Gonthier, Joseph François (1881-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#FGonthier" corresp="testateurs-G">Gonthier, Joseph François (1881-1916)</ref> <ref type="linkToEdition" target="#will-021">021</ref>
                   </note>
                </place>
                <place xml:id="pl-012">
@@ -15022,7 +14960,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3033680/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FCohendy" corresp="testateurs-C">Cohendy, François (1872-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#FCohendy" corresp="testateurs-C">Cohendy, François (1872-1916)</ref> <ref type="linkToEdition" target="#will-081">081</ref>
                   </note>
                </place>
                <place xml:id="pl-011">
@@ -15042,7 +14980,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3033597/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MMartin" corresp="testateurs-M">Martin, Maurice Louis Joseph (1884-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#MMartin" corresp="testateurs-M">Martin, Maurice Louis Joseph (1884-1916)</ref> <ref type="linkToEdition" target="#will-111">111</ref>
                   </note>
                </place>
                <place xml:id="pl-013">
@@ -15059,7 +14997,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3033523/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LGatbois" corresp="testateurs-G">Gatbois, Lucien Auguste Constant (1898-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#LGatbois" corresp="testateurs-G">Gatbois, Lucien Auguste Constant (1898-1917)</ref> <ref type="linkToEdition" target="#will-104">104</ref>
                   </note>
                </place>
                <place xml:id="pl-014">
@@ -15079,7 +15017,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2990325/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JMercier" corresp="testateurs-M">Mercier, Jean Armand Eugène (1888-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#JMercier" corresp="testateurs-M">Mercier, Jean Armand Eugène (1888-1916)</ref> <ref type="linkToEdition" target="#will-110">110</ref>
                   </note>
                </place>
                <place xml:id="pl-015">
@@ -15102,7 +15040,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2986186/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LPain" corresp="testateurs-P">Pain, Louis Ernest Victor (1886-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#LPain" corresp="testateurs-P">Pain, Louis Ernest Victor (1886-1917)</ref> <ref type="linkToEdition" target="#will-071">071</ref>
                   </note>
                </place>
                <place xml:id="pl-016">
@@ -15122,7 +15060,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2983089/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MRoux" corresp="testateurs-R">Roux, Marcel Amédée (1887-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#MRoux" corresp="testateurs-R">Roux, Marcel Amédée (1887-1918)</ref> <ref type="linkToEdition" target="#will-099">099</ref>
                   </note>
                </place>
                <place xml:id="pl-017">
@@ -15145,7 +15083,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3037355/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LBeaumont" corresp="testateurs-B">Beaumont, Léon Henri (1888-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#LBeaumont" corresp="testateurs-B">Beaumont, Léon Henri (1888-1914)</ref> <ref type="linkToEdition" target="#will-019">019</ref>
                   </note>
                </place>
                <place xml:id="pl-018">
@@ -15165,8 +15103,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2992967/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EBurgun" corresp="testateurs-B">Burgun, Émile (1885-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#MDumont" corresp="testateurs-D">Dumont, Marcel Charles (1883-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#EBurgun" corresp="testateurs-B">Burgun, Émile (1885-1915)</ref> <ref type="linkToEdition" target="#will-007">007</ref>
+                  <ref type="linkToPersonsIndex" target="#MDumont" corresp="testateurs-D">Dumont, Marcel Charles (1883-1915)</ref> <ref type="linkToEdition" target="#will-009">009</ref>
                   </note>
                </place>
                <place xml:id="pl-019">
@@ -15186,7 +15124,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3031371/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LBaudu" corresp="testateurs-B">Baudu, Louis (1887-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#LBaudu" corresp="testateurs-B">Baudu, Louis (1887-1916)</ref> <ref type="linkToEdition" target="#will-107">107</ref>
                   </note>
                </place>
                <place xml:id="pl-020">
@@ -15203,7 +15141,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3031005/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ACharquillon" corresp="testateurs-C">Charquillon, André (1894-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#ACharquillon" corresp="testateurs-C">Charquillon, André (1894-1918)</ref> <ref type="linkToEdition" target="#will-120">120</ref>
                   </note>
                </place>
                <place xml:id="pl-021">
@@ -15223,8 +15161,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3030509/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#PAlric" corresp="testateurs-A">Alric, Pierre Calixte (1879-1916)</ref>
-                  <ref type="linkToPersonsIndex" target="#PCReyt" corresp="testateurs-R">Reyt, Pierre Charles (1878-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#PAlric" corresp="testateurs-A">Alric, Pierre Calixte (1879-1916)</ref> <ref type="linkToEdition" target="#will-079">079</ref>
+                  <ref type="linkToPersonsIndex" target="#PCReyt" corresp="testateurs-R">Reyt, Pierre Charles (1878-1916)</ref> <ref type="linkToEdition" target="#will-058">058</ref> <ref type="linkToEdition" target="#will-114">114</ref>
                   </note>
                </place>
                <place xml:id="pl-022">
@@ -15244,7 +15182,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3030490/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JGodard" corresp="testateurs-G">Godard, Jules (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#JGodard" corresp="testateurs-G">Godard, Jules (1881-1915)</ref> <ref type="linkToEdition" target="#will-062">062</ref>
                   </note>
                </place>
                <place xml:id="pl-023">
@@ -15261,7 +15199,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3030075/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#GStofft" corresp="testateurs-S">Stofft, Georges Louis Charles (1893-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#GStofft" corresp="testateurs-S">Stofft, Georges Louis Charles (1893-1918)</ref> <ref type="linkToEdition" target="#will-106">106</ref>
                   </note>
                </place>
                <place xml:id="pl-024">
@@ -15281,7 +15219,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3018575/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#PVRouvel" corresp="testateurs-R">Rouvel, Paul Valentin (1878-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#PVRouvel" corresp="testateurs-R">Rouvel, Paul Valentin (1878-1916)</ref> <ref type="linkToEdition" target="#will-045">045</ref>
                   </note>
                </place>
                </listPlace>
@@ -15301,7 +15239,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3029175/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#AVTitard" corresp="testateurs-T">Titard, Alexandre Victor (1888-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#AVTitard" corresp="testateurs-T">Titard, Alexandre Victor (1888-1914)</ref> <ref type="linkToEdition" target="#will-047">047</ref>
                   </note>
                </place>
                <place xml:id="pl-026">
@@ -15324,7 +15262,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3014739/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#AFTourain" corresp="testateurs-T">Tourain, Alcide Firmin (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#AFTourain" corresp="testateurs-T">Tourain, Alcide Firmin (1881-1915)</ref> <ref type="linkToEdition" target="#will-029">029</ref>
                   </note>
                </place>
                <place xml:id="pl-027">
@@ -15341,7 +15279,7 @@
                      <geo>50.37891 2.70439</geo>
                   </location>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#CHerpin" corresp="testateurs-H">Herpin, Céleste Camille (1889-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#CHerpin" corresp="testateurs-H">Herpin, Céleste Camille (1889-1914)</ref> <ref type="linkToEdition" target="#will-022">022</ref>
                   </note>
                </place>
                <place xml:id="pl-028">
@@ -15361,7 +15299,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3027869/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FBoutin" corresp="testateurs-B">Boutin, Francisque Léon (1882-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#FBoutin" corresp="testateurs-B">Boutin, Francisque Léon (1882-1916)</ref> <ref type="linkToEdition" target="#will-118">118</ref>
                   </note>
                </place>
                <place xml:id="pl-029">
@@ -15378,7 +15316,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3027835/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#SocquetClerc" corresp="testateurs-S">Socquet-Clerc, Georges Alfred (1895-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#SocquetClerc" corresp="testateurs-S">Socquet-Clerc, Georges Alfred (1895-1917)</ref> <ref type="linkToEdition" target="#will-083">083</ref>
                   </note>
                </place>
                <place xml:id="pl-030">
@@ -15398,7 +15336,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3027487/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JFrager" corresp="testateurs-F">Frager, Jean Alphonse Henri (1894-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#JFrager" corresp="testateurs-F">Frager, Jean Alphonse Henri (1894-1917)</ref> <ref type="linkToEdition" target="#will-115">115</ref>
                   </note>
                </place>
                <place xml:id="pl-031">
@@ -15415,7 +15353,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3024615/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ALeroy" corresp="testateurs-L">Leroy, Auguste Victor (1879-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#ALeroy" corresp="testateurs-L">Leroy, Auguste Victor (1879-1916)</ref> <ref type="linkToEdition" target="#will-109">109</ref>
                   </note>
                </place>
                <place xml:id="pl-032">
@@ -15433,7 +15371,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3024086/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EGranie" corresp="testateurs-G">Granié, Edmond (1875-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#EGranie" corresp="testateurs-G">Granié, Edmond (1875-1916)</ref> <ref type="linkToEdition" target="#will-097">097</ref>
                   </note>
                </place>
                <place xml:id="pl-033">
@@ -15450,7 +15388,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3022155/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JBaumont" corresp="testateurs-B">Baumont, Jules Joseph (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#JBaumont" corresp="testateurs-B">Baumont, Jules Joseph (1881-1915)</ref> <ref type="linkToEdition" target="#will-018">018</ref>
                   </note>
                </place>
                </listPlace>
@@ -15473,8 +15411,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3020710/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JDupuis" corresp="testateurs-D">Dupuis, Jules Emile Henri (1893-1916)</ref>
-                  <ref type="linkToPersonsIndex" target="#MEtienne" corresp="testateurs-E">Etienne, Marcel (1894-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#JDupuis" corresp="testateurs-D">Dupuis, Jules Emile Henri (1893-1916)</ref> <ref type="linkToEdition" target="#will-073">073</ref>
+                  <ref type="linkToPersonsIndex" target="#MEtienne" corresp="testateurs-E">Etienne, Marcel (1894-1916)</ref> <ref type="linkToEdition" target="#will-096">096</ref>
                   </note>
                </place>
                </listPlace>
@@ -15494,7 +15432,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3020062/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MBrivois" corresp="testateurs-B">Brivois, Maurice Paul Anthime (1886-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#MBrivois" corresp="testateurs-B">Brivois, Maurice Paul Anthime (1886-1918)</ref> <ref type="linkToEdition" target="#will-034">034</ref> <ref type="linkToEdition" target="#will-035">035</ref>
                   </note>
                </place>
                <place xml:id="pl-036">
@@ -15511,7 +15449,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3020035/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FGaillard" corresp="testateurs-G">Gaillard, François (1893-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#FGaillard" corresp="testateurs-G">Gaillard, François (1893-1914)</ref> <ref type="linkToEdition" target="#will-059">059</ref>
                   </note>
                </place>
                <place xml:id="pl-037">
@@ -15528,7 +15466,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3019504/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JPMetayer" corresp="testateurs-M">Métayer, Jules Pierre (1882-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#JPMetayer" corresp="testateurs-M">Métayer, Jules Pierre (1882-1916)</ref> <ref type="linkToEdition" target="#will-078">078</ref>
                   </note>
                </place>
                </listPlace>
@@ -15548,7 +15486,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3018498/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ELandry" corresp="testateurs-L">Landry, Eugène Louis (1883-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#ELandry" corresp="testateurs-L">Landry, Eugène Louis (1883-1917)</ref> <ref type="linkToEdition" target="#will-023">023</ref>
                   </note>
                </place>
                <place xml:id="pl-039">
@@ -15565,9 +15503,9 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/6619426/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EAime" corresp="testateurs-A">Aimé, Ernest Jean (1858-1916)</ref>
-                  <ref type="linkToPersonsIndex" target="#LAPCanivenq" corresp="testateurs-C">Canivenq, Louis Albert Paulin (1878-1916)</ref>
-                  <ref type="linkToPersonsIndex" target="#ECollmann" corresp="testateurs-C">Collmann, Emile Paul Alexandre (1881-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#EAime" corresp="testateurs-A">Aimé, Ernest Jean (1858-1916)</ref> <ref type="linkToEdition" target="#will-121">121</ref>
+                  <ref type="linkToPersonsIndex" target="#LAPCanivenq" corresp="testateurs-C">Canivenq, Louis Albert Paulin (1878-1916)</ref> <ref type="linkToEdition" target="#will-053">053</ref>
+                  <ref type="linkToPersonsIndex" target="#ECollmann" corresp="testateurs-C">Collmann, Emile Paul Alexandre (1881-1916)</ref> <ref type="linkToEdition" target="#will-067">067</ref>
                   </note>
                </place>
                <place xml:id="pl-040">
@@ -15583,8 +15521,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/736229/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MJacquat" corresp="testateurs-J">Jacquat, Marcellin Adolphe (1888-1917)</ref>
-                  <ref type="linkToPersonsIndex" target="#AJolly" corresp="testateurs-J">Jolly, Auguste Louis (1874-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#MJacquat" corresp="testateurs-J">Jacquat, Marcellin Adolphe (1888-1917)</ref> <ref type="linkToEdition" target="#will-123">123</ref>
+                  <ref type="linkToPersonsIndex" target="#AJolly" corresp="testateurs-J">Jolly, Auguste Louis (1874-1917)</ref> <ref type="linkToEdition" target="#will-088">088</ref>
                   </note>
                </place>
                <place xml:id="pl-041">
@@ -15601,7 +15539,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3017400/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ChateauneufRandonTournel" corresp="testateurs-C">Chateauneuf-Randon du Tournel, Roger Henri Charles Honoré (1888-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#ChateauneufRandonTournel" corresp="testateurs-C">Chateauneuf-Randon du Tournel, Roger Henri Charles Honoré (1888-1914)</ref> <ref type="linkToEdition" target="#will-014">014</ref>
                   </note>
                </place>
                </listPlace>
@@ -15620,7 +15558,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2548698/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LWidhalm" corresp="testateurs-W">Widhalm, Léopold (1877-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#LWidhalm" corresp="testateurs-W">Widhalm, Léopold (1877-1918)</ref> <ref type="linkToEdition" target="#will-130">130</ref>
                   </note>
                </place>
                <place xml:id="pl-043">
@@ -15637,7 +15575,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3015137/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JLefort" corresp="testateurs-L">Lefort, Jules Pierre Désiré (1879-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#JLefort" corresp="testateurs-L">Lefort, Jules Pierre Désiré (1879-1914)</ref> <ref type="linkToEdition" target="#will-012">012</ref>
                   </note>
                </place>
                <place xml:id="pl-044">
@@ -15656,8 +15594,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2969274/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#RACellier" corresp="testateurs-C">Cellier, Raymond Alexandre (1882-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#EAGorand" corresp="testateurs-G">Gorand, Emile Alexandre (1888-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#RACellier" corresp="testateurs-C">Cellier, Raymond Alexandre (1882-1915)</ref> <ref type="linkToEdition" target="#will-061">061</ref>
+                  <ref type="linkToPersonsIndex" target="#EAGorand" corresp="testateurs-G">Gorand, Emile Alexandre (1888-1914)</ref> <ref type="linkToEdition" target="#will-002">002</ref>
                   </note>
                </place>
                </listPlace>
@@ -15677,7 +15615,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3013918/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#APoy" corresp="testateurs-P">Poy, Alphonse René (1886-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#APoy" corresp="testateurs-P">Poy, Alphonse René (1886-1916)</ref> <ref type="linkToEdition" target="#will-025">025</ref>
                   </note>
                </place>
                <place xml:id="pl-046">
@@ -15697,7 +15635,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3010480/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LVRouvrais" corresp="testateurs-R">Rouvrais, Louis Victor (1883-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#LVRouvrais" corresp="testateurs-R">Rouvrais, Louis Victor (1883-1915)</ref> <ref type="linkToEdition" target="#will-046">046</ref>
                   </note>
                </place>
                <place xml:id="pl-047">
@@ -15719,7 +15657,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3013097/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LFavre" corresp="testateurs-F">Favre, Louis (1876-1919)</ref>
+                  <ref type="linkToPersonsIndex" target="#LFavre" corresp="testateurs-F">Favre, Louis (1876-1919)</ref> <ref type="linkToEdition" target="#will-036">036</ref>
                   </note>
                </place>
                </listPlace>
@@ -15739,7 +15677,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3012423/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#AMCornillault" corresp="testateurs-C">Cornillault, Armand Marcel (1886-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#AMCornillault" corresp="testateurs-C">Cornillault, Armand Marcel (1886-1918)</ref> <ref type="linkToEdition" target="#will-040">040</ref>
                   </note>
                </place>
                </listPlace>
@@ -15762,7 +15700,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3032146/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MDevouge" corresp="testateurs-D">Devouge, Marcel Jules (1885-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#MDevouge" corresp="testateurs-D">Devouge, Marcel Jules (1885-1918)</ref> <ref type="linkToEdition" target="#will-122">122</ref>
                   </note>
                </place>
                </listPlace>
@@ -15785,7 +15723,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2990526/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#VNBoch" corresp="testateurs-B">Boch, Victor Nicolas (1889-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#VNBoch" corresp="testateurs-B">Boch, Victor Nicolas (1889-1914)</ref> <ref type="linkToEdition" target="#will-048">048</ref>
                   </note>
                </place>
                <place xml:id="pl-053">
@@ -15805,7 +15743,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3025720/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JBregeras" corresp="testateurs-B">Bregeras, Jean Henri Jules Auguste (1890-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#JBregeras" corresp="testateurs-B">Bregeras, Jean Henri Jules Auguste (1890-1917)</ref> <ref type="linkToEdition" target="#will-128">128</ref>
                   </note>
                </place>
                <place xml:id="pl-050">
@@ -15822,7 +15760,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3032146/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HACarrie" corresp="testateurs-C">Carrié, Honoré Antoine (1891-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#HACarrie" corresp="testateurs-C">Carrié, Honoré Antoine (1891-1918)</ref> <ref type="linkToEdition" target="#will-126">126</ref>
                   </note>
                </place>
                <place xml:id="pl-051">
@@ -15842,7 +15780,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3007829/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LBrivois" corresp="testateurs-B">Brivois, Lucien Jean Baptiste (1883-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#LBrivois" corresp="testateurs-B">Brivois, Lucien Jean Baptiste (1883-1916)</ref> <ref type="linkToEdition" target="#will-056">056</ref>
                   </note>
                </place>
                <place xml:id="pl-067">
@@ -15862,7 +15800,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3023631/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EDriancourt" corresp="testateurs-D">Driancourt, Etienne Joseph (1893-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#EDriancourt" corresp="testateurs-D">Driancourt, Etienne Joseph (1893-1917)</ref> <ref type="linkToEdition" target="#will-005">005</ref> <ref type="linkToEdition" target="#will-094">094</ref>
                   </note>
                </place>
                <place xml:id="pl-074">
@@ -15882,7 +15820,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3010480/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HDriard" corresp="testateurs-D">Driard, Henri Victor (1880-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#HDriard" corresp="testateurs-D">Driard, Henri Victor (1880-1915)</ref> <ref type="linkToEdition" target="#will-080">080</ref>
                   </note>
                </place>
                <place xml:id="pl-073">
@@ -15902,7 +15840,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3000015/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#BLabrin" corresp="testateurs-L">Labrin, Bernard (1884-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#BLabrin" corresp="testateurs-L">Labrin, Bernard (1884-1914)</ref> <ref type="linkToEdition" target="#will-068">068</ref>
                   </note>
                </place>
                </listPlace>
@@ -15922,7 +15860,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2791795/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FLVexiau" corresp="testateurs-V">Vexiau, Fernand Louis (1888-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#FLVexiau" corresp="testateurs-V">Vexiau, Fernand Louis (1888-1917)</ref> <ref type="linkToEdition" target="#will-127">127</ref>
                   </note>
                </place>
                <place xml:id="pl-055">
@@ -15942,7 +15880,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2995995/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FABezy" corresp="testateurs-B">Bezy, Ferdinand Albert, dit André (1889-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#FABezy" corresp="testateurs-B">Bezy, Ferdinand Albert, dit André (1889-1915)</ref> <ref type="linkToEdition" target="#will-075">075</ref>
                   </note>
                </place>
                <place xml:id="pl-057">
@@ -15959,7 +15897,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2995770/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#AChemin" corresp="testateurs-C">Chemin, Ange Pierre Joseph (1884-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#AChemin" corresp="testateurs-C">Chemin, Ange Pierre Joseph (1884-1914)</ref> <ref type="linkToEdition" target="#will-039">039</ref>
                   </note>
                </place>
                <place xml:id="pl-058">
@@ -15976,7 +15914,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2995685/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LeConte" corresp="testateurs-L">Le Conte, Louis Charles Eugène (1875-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#LeConte" corresp="testateurs-L">Le Conte, Louis Charles Eugène (1875-1918)</ref> <ref type="linkToEdition" target="#will-074">074</ref> <ref type="linkToEdition" target="#will-125">125</ref>
                   </note>
                </place>
                <place xml:id="pl-056">
@@ -15993,7 +15931,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2995586/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FLChatin" corresp="testateurs-C">Chatin, Fernand Lucien Jules Melchior (1878-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#FLChatin" corresp="testateurs-C">Chatin, Fernand Lucien Jules Melchior (1878-1915)</ref> <ref type="linkToEdition" target="#will-001">001</ref>
                   </note>
                </place>
                <place xml:id="pl-059">
@@ -16010,8 +15948,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2995224/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#RFources" corresp="testateurs-F">Fourcès, René Maximilien (1884-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#LRavignon" corresp="testateurs-R">Ravignon, Louis Jean (1882-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#RFources" corresp="testateurs-F">Fourcès, René Maximilien (1884-1915)</ref> <ref type="linkToEdition" target="#will-085">085</ref>
+                  <ref type="linkToPersonsIndex" target="#LRavignon" corresp="testateurs-R">Ravignon, Louis Jean (1882-1915)</ref> <ref type="linkToEdition" target="#will-105">105</ref>
                   </note>
                </place>
                <place xml:id="pl-060">
@@ -16028,7 +15966,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2994798/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#PLibouton" corresp="testateurs-L">Libouton, Paul Louis (1883-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#PLibouton" corresp="testateurs-L">Libouton, Paul Louis (1883-1918)</ref> <ref type="linkToEdition" target="#will-134">134</ref>
                   </note>
                </place>
                <place xml:id="pl-061">
@@ -16050,7 +15988,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2994157/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#DussolierGond" corresp="testateurs-D">Dussolier-Gond, Auguste Émile Balthazard (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#DussolierGond" corresp="testateurs-D">Dussolier-Gond, Auguste Émile Balthazard (1881-1915)</ref> <ref type="linkToEdition" target="#will-077">077</ref>
                   </note>
                </place>
                <place xml:id="pl-062">
@@ -16073,7 +16011,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/792578/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LWaguet" corresp="testateurs-W">Waguet, Léon Auguste Camille (1878-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#LWaguet" corresp="testateurs-W">Waguet, Léon Auguste Camille (1878-1916)</ref> <ref type="linkToEdition" target="#will-084">084</ref> <ref type="linkToEdition" target="#will-116">116</ref>
                   </note>
                </place>
                <place xml:id="pl-063">
@@ -16090,7 +16028,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2992760/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EGrandjean" corresp="testateurs-G">Grandjean, Émile Jean Léon (1887-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#EGrandjean" corresp="testateurs-G">Grandjean, Émile Jean Léon (1887-1914)</ref> <ref type="linkToEdition" target="#will-010">010</ref>
                   </note>
                </place>
                <place xml:id="pl-064">
@@ -16107,7 +16045,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2992209/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#GMazurier" corresp="testateurs-M">Mazurier, Gustave Fernand (1871-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#GMazurier" corresp="testateurs-M">Mazurier, Gustave Fernand (1871-1918)</ref> <ref type="linkToEdition" target="#will-086">086</ref>
                   </note>
                </place>
                <place xml:id="pl-065">
@@ -16127,7 +16065,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2989733/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#NDeToledo" corresp="testateurs-D">De Toledo, Nissim (1886-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#NDeToledo" corresp="testateurs-D">De Toledo, Nissim (1886-1918)</ref> <ref type="linkToEdition" target="#will-131">131</ref>
                   </note>
                </place>
                <place xml:id="pl-066">
@@ -16144,7 +16082,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2991297/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EBarbut" corresp="testateurs-B">Barbut, Marie Barthélémy Emile (1875-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#EBarbut" corresp="testateurs-B">Barbut, Marie Barthélémy Emile (1875-1918)</ref> <ref type="linkToEdition" target="#will-037">037</ref>
                   </note>
                </place>
                </listPlace>
@@ -16164,7 +16102,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2990507/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MRogue" corresp="testateurs-R">Rogue, Maurice Charles Clément (1889-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#MRogue" corresp="testateurs-R">Rogue, Maurice Charles Clément (1889-1914)</ref> <ref type="linkToEdition" target="#will-026">026</ref>
                   </note>
                </place>
                <place xml:id="pl-069">
@@ -16181,7 +16119,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2990474/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FBoudeau" corresp="testateurs-B">Boudeau, François Jean Etienne (1876-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#FBoudeau" corresp="testateurs-B">Boudeau, François Jean Etienne (1876-1914)</ref> <ref type="linkToEdition" target="#will-057">057</ref>
                   </note>
                </place>
                </listPlace>
@@ -16201,7 +16139,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2988784/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#GNicolon" corresp="testateurs-N">Nicolon, Georges François Marie Auguste (1892-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#GNicolon" corresp="testateurs-N">Nicolon, Georges François Marie Auguste (1892-1917)</ref> <ref type="linkToEdition" target="#will-124">124</ref>
                   </note>
                </place>
                <place xml:id="pl-070">
@@ -16217,7 +16155,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2946821/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JECoureau" corresp="testateurs-C">Coureau, Jules Eugène (1875-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#JECoureau" corresp="testateurs-C">Coureau, Jules Eugène (1875-1915)</ref> <ref type="linkToEdition" target="#will-050">050</ref>
                   </note>
                </place>
                <place xml:id="pl-071">
@@ -16234,10 +16172,10 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2988507/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#EDardonville" corresp="testateurs-D">Dardonville, Edouard Louis Charles (1884-1918)</ref>
-                  <ref type="linkToPersonsIndex" target="#JGDauriac" corresp="testateurs-D">Dauriac, Joseph Gaston (1878-1919)</ref>
-                  <ref type="linkToPersonsIndex" target="#EGerber" corresp="testateurs-G">Gerber, Edouard Albert (1884-1918)</ref>
-                  <ref type="linkToPersonsIndex" target="#JSTardy" corresp="testateurs-T">Tardy, Joseph Séraphin (1880-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#EDardonville" corresp="testateurs-D">Dardonville, Edouard Louis Charles (1884-1918)</ref> <ref type="linkToEdition" target="#will-133">133</ref>
+                  <ref type="linkToPersonsIndex" target="#JGDauriac" corresp="testateurs-D">Dauriac, Joseph Gaston (1878-1919)</ref> <ref type="linkToEdition" target="#will-113">113</ref>
+                  <ref type="linkToPersonsIndex" target="#EGerber" corresp="testateurs-G">Gerber, Edouard Albert (1884-1918)</ref> <ref type="linkToEdition" target="#will-100">100</ref>
+                  <ref type="linkToPersonsIndex" target="#JSTardy" corresp="testateurs-T">Tardy, Joseph Séraphin (1880-1915)</ref> <ref type="linkToEdition" target="#will-028">028</ref>
                   </note>
                </place>
                <place xml:id="pl-072">
@@ -16257,7 +16195,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974147/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ADondain" corresp="testateurs-D">Dondain, Auguste Paul Crépin (1887-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#ADondain" corresp="testateurs-D">Dondain, Auguste Paul Crépin (1887-1915)</ref> <ref type="linkToEdition" target="#will-054">054</ref> <ref type="linkToEdition" target="#will-087">087</ref>
                   </note>
                </place>
                <place xml:id="pl-076">
@@ -16274,7 +16212,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2986284/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MRPatey" corresp="testateurs-P">Patey, Marie René (1879-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#MRPatey" corresp="testateurs-P">Patey, Marie René (1879-1916)</ref> <ref type="linkToEdition" target="#will-003">003</ref>
                   </note>
                </place>
                <place xml:id="pl-077">
@@ -16291,7 +16229,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2788726/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JELaforet" corresp="testateurs-L">Laforêt, Jules Emile (1884-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#JELaforet" corresp="testateurs-L">Laforêt, Jules Emile (1884-1914)</ref> <ref type="linkToEdition" target="#will-051">051</ref>
                   </note>
                </place>
                </listPlace>
@@ -16314,7 +16252,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2972107/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#FHemy" corresp="testateurs-H">Hémy, François (1885-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#FHemy" corresp="testateurs-H">Hémy, François (1885-1916)</ref> <ref type="linkToEdition" target="#will-089">089</ref>
                   </note>
                </place>
                </listPlace>
@@ -16334,7 +16272,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2979515/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HBondeux" corresp="testateurs-B">Bondeux, Hippolyte (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#HBondeux" corresp="testateurs-B">Bondeux, Hippolyte (1881-1915)</ref> <ref type="linkToEdition" target="#will-082">082</ref>
                   </note>
                </place>
                <place xml:id="pl-080">
@@ -16354,7 +16292,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2795100/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JEVachette" corresp="testateurs-V">Vachette, Joseph Emile (1873-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#JEVachette" corresp="testateurs-V">Vachette, Joseph Emile (1873-1914)</ref> <ref type="linkToEdition" target="#will-030">030</ref>
                   </note>
                </place>
                <place xml:id="pl-081">
@@ -16374,7 +16312,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3023631/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#PFeugere" corresp="testateurs-F">Feugère, Paul Louis (1891-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#PFeugere" corresp="testateurs-F">Feugère, Paul Louis (1891-1917)</ref> <ref type="linkToEdition" target="#will-112">112</ref>
                   </note>
                </place>
                <place xml:id="pl-082">
@@ -16394,7 +16332,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2976058/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#GEBelgiovanni" corresp="testateurs-B">Belgiovanni, Georges Esnest (1885-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#GEBelgiovanni" corresp="testateurs-B">Belgiovanni, Georges Esnest (1885-1914)</ref> <ref type="linkToEdition" target="#will-049">049</ref>
                   </note>
                </place>
                <place xml:id="pl-083">
@@ -16415,7 +16353,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/3033954/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MMathelin" corresp="testateurs-M">Mathelin, Maurice Victor (1886-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#MMathelin" corresp="testateurs-M">Mathelin, Maurice Victor (1886-1914)</ref> <ref type="linkToEdition" target="#will-031">031</ref>
                   </note>
                </place>
                <place xml:id="pl-084">
@@ -16432,7 +16370,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974361/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LLaine" corresp="testateurs-L">Lainé, Léon Charles Pascal (1874-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#LLaine" corresp="testateurs-L">Lainé, Léon Charles Pascal (1874-1916)</ref> <ref type="linkToEdition" target="#will-069">069</ref>
                   </note>
                </place>
                <place xml:id="pl-085">
@@ -16452,8 +16390,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974294/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JLagache" corresp="testateurs-L">Lagache, Jules (1892-1919)</ref>
-                  <ref type="linkToPersonsIndex" target="#EQuainon" corresp="testateurs-Q">Quainon, Emile (1883-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#JLagache" corresp="testateurs-L">Lagache, Jules (1892-1919)</ref> <ref type="linkToEdition" target="#will-132">132</ref>
+                  <ref type="linkToPersonsIndex" target="#EQuainon" corresp="testateurs-Q">Quainon, Emile (1883-1918)</ref> <ref type="linkToEdition" target="#will-117">117</ref>
                   </note>
                </place>
                <place xml:id="pl-086">
@@ -16473,8 +16411,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974147/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JHLagarde" corresp="testateurs-L">Lagarde, Joseph Henri (1887-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#PRetteler" corresp="testateurs-R">Retteler, Pierre (1878-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#JHLagarde" corresp="testateurs-L">Lagarde, Joseph Henri (1887-1915)</ref> <ref type="linkToEdition" target="#will-102">102</ref>
+                  <ref type="linkToPersonsIndex" target="#PRetteler" corresp="testateurs-R">Retteler, Pierre (1878-1918)</ref> <ref type="linkToEdition" target="#will-091">091</ref>
                   </note>
                </place>
                <place xml:id="pl-087">
@@ -16491,7 +16429,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974062/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LBocquet" corresp="testateurs-B">Bocquet, Louis (1875-1917)</ref>
+                  <ref type="linkToPersonsIndex" target="#LBocquet" corresp="testateurs-B">Bocquet, Louis (1875-1917)</ref> <ref type="linkToEdition" target="#will-108">108</ref>
                   </note>
                </place>
                <place xml:id="pl-088">
@@ -16508,8 +16446,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2973720/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LEGalustre" corresp="testateurs-G">Galustre, Lucien Emile (1888-1914)</ref>
-                  <ref type="linkToPersonsIndex" target="#ALapraz" corresp="testateurs-L">Lapraz, Albert (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#LEGalustre" corresp="testateurs-G">Galustre, Lucien Emile (1888-1914)</ref> <ref type="linkToEdition" target="#will-042">042</ref>
+                  <ref type="linkToPersonsIndex" target="#ALapraz" corresp="testateurs-L">Lapraz, Albert (1881-1915)</ref> <ref type="linkToEdition" target="#will-044">044</ref>
                   </note>
                </place>
                </listPlace>
@@ -16529,7 +16467,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2972350/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#RMGalustre" corresp="testateurs-G">Galustre, René Marcel (1892-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#RMGalustre" corresp="testateurs-G">Galustre, René Marcel (1892-1914)</ref> <ref type="linkToEdition" target="#will-064">064</ref>
                   </note>
                </place>
                <place xml:id="pl-090">
@@ -16546,7 +16484,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2972107/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#MStarck" corresp="testateurs-S">Starck, Marcel (1882-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#MStarck" corresp="testateurs-S">Starck, Marcel (1882-1915)</ref> <ref type="linkToEdition" target="#will-065">065</ref>
                   </note>
                </place>
                <place xml:id="pl-091">
@@ -16569,7 +16507,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2974147/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LFPegorier" corresp="testateurs-P">Pégorier, Léon François (1890-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#LFPegorier" corresp="testateurs-P">Pégorier, Léon François (1890-1915)</ref> <ref type="linkToEdition" target="#will-024">024</ref>
                   </note>
                </place>
                </listPlace>
@@ -16592,7 +16530,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2971169/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#SubletHeudicourtLenoncourt" corresp="testateurs-S">Sublet d’Heudicourt de Lenoncourt, René Jean Marie Octave (1878-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#SubletHeudicourtLenoncourt" corresp="testateurs-S">Sublet d’Heudicourt de Lenoncourt, René Jean Marie Octave (1878-1914)</ref> <ref type="linkToEdition" target="#will-066">066</ref>
                   </note>
                </place>
                <place xml:id="pl-093">
@@ -16609,7 +16547,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2970598/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#CHeppe" corresp="testateurs-H">Heppe, Joseph Camille Marcel (1888-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#CHeppe" corresp="testateurs-H">Heppe, Joseph Camille Marcel (1888-1918)</ref> <ref type="linkToEdition" target="#will-015">015</ref>
                   </note>
                </place>
                <place xml:id="pl-094">
@@ -16626,8 +16564,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2970436/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ECheiney" corresp="testateurs-C">Cheiney, Edouard Louis (1881-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#AFoudriat" corresp="testateurs-F">Foudriat, Albert Alexandre (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#ECheiney" corresp="testateurs-C">Cheiney, Edouard Louis (1881-1915)</ref> <ref type="linkToEdition" target="#will-038">038</ref>
+                  <ref type="linkToPersonsIndex" target="#AFoudriat" corresp="testateurs-F">Foudriat, Albert Alexandre (1881-1915)</ref> <ref type="linkToEdition" target="#will-093">093</ref>
                   </note>
                </place>
                <place xml:id="pl-095">
@@ -16647,7 +16585,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2970355/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HBattmann" corresp="testateurs-B">Battmann, Henri (1882-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#HBattmann" corresp="testateurs-B">Battmann, Henri (1882-1916)</ref> <ref type="linkToEdition" target="#will-098">098</ref>
                   </note>
                </place>
                <place xml:id="pl-096">
@@ -16667,11 +16605,11 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2969958/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#APAndry" corresp="testateurs-A">Andry, Albert Prudent (1879-1916)</ref>
-                  <ref type="linkToPersonsIndex" target="#JBernel" corresp="testateurs-B">Bernel, Joseph (1886-1917)</ref>
-                  <ref type="linkToPersonsIndex" target="#PMDumesny" corresp="testateurs-D">Dumesny, Paul Marcel (1889-1914)</ref>
-                  <ref type="linkToPersonsIndex" target="#JNicouleau" corresp="testateurs-N">Nicouleau, Jean (1881-1914)</ref>
-                  <ref type="linkToPersonsIndex" target="#HSimonnot" corresp="testateurs-S">Simonnot, Henri Etienne (1871-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#APAndry" corresp="testateurs-A">Andry, Albert Prudent (1879-1916)</ref> <ref type="linkToEdition" target="#will-072">072</ref>
+                  <ref type="linkToPersonsIndex" target="#JBernel" corresp="testateurs-B">Bernel, Joseph (1886-1917)</ref> <ref type="linkToEdition" target="#will-006">006</ref>
+                  <ref type="linkToPersonsIndex" target="#PMDumesny" corresp="testateurs-D">Dumesny, Paul Marcel (1889-1914)</ref> <ref type="linkToEdition" target="#will-041">041</ref>
+                  <ref type="linkToPersonsIndex" target="#JNicouleau" corresp="testateurs-N">Nicouleau, Jean (1881-1914)</ref> <ref type="linkToEdition" target="#will-076">076</ref>
+                  <ref type="linkToPersonsIndex" target="#HSimonnot" corresp="testateurs-S">Simonnot, Henri Etienne (1871-1916)</ref> <ref type="linkToEdition" target="#will-090">090</ref>
                   </note>
                </place>
                <place xml:id="pl-097">
@@ -16691,8 +16629,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2969274/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LDufriche" corresp="testateurs-D">Dufriche, Lucien Eléonor Victor (1884-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#EMarchal" corresp="testateurs-M">Marchal, Ernest André (1881-1915)</ref>
+                  <ref type="linkToPersonsIndex" target="#LDufriche" corresp="testateurs-D">Dufriche, Lucien Eléonor Victor (1884-1915)</ref> <ref type="linkToEdition" target="#will-008">008</ref>
+                  <ref type="linkToPersonsIndex" target="#EMarchal" corresp="testateurs-M">Marchal, Ernest André (1881-1915)</ref> <ref type="linkToEdition" target="#will-013">013</ref>
                   </note>
                </place>
                <place xml:id="pl-098">
@@ -16712,7 +16650,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2968471/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JFeulard" corresp="testateurs-F">Feulard, Jean Marie Henry (1888-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#JFeulard" corresp="testateurs-F">Feulard, Jean Marie Henry (1888-1918)</ref> <ref type="linkToEdition" target="#will-119">119</ref>
                   </note>
                </place>
                <place xml:id="pl-104">
@@ -16729,7 +16667,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2968373/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#HDelepine" corresp="testateurs-D">Delépine, Henri Louis (1889-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#HDelepine" corresp="testateurs-D">Delépine, Henri Louis (1889-1914)</ref> <ref type="linkToEdition" target="#will-032">032</ref>
                   </note>
                </place>
                
@@ -16753,7 +16691,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2989951/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#JDDuffourc" corresp="testateurs-D">Duffourc, Jules Dominique Zéphirin (1882-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#JDDuffourc" corresp="testateurs-D">Duffourc, Jules Dominique Zéphirin (1882-1914)</ref> <ref type="linkToEdition" target="#will-055">055</ref>
                   </note>
                </place>
                
@@ -16774,8 +16712,8 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2967856/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#LDebain" corresp="testateurs-D">Debain, Lucien Pierre Armand (1874-1915)</ref>
-                  <ref type="linkToPersonsIndex" target="#EDubois" corresp="testateurs-D">Dubois, Emile Charles (1881-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#LDebain" corresp="testateurs-D">Debain, Lucien Pierre Armand (1874-1915)</ref> <ref type="linkToEdition" target="#will-060">060</ref>
+                  <ref type="linkToPersonsIndex" target="#EDubois" corresp="testateurs-D">Dubois, Emile Charles (1881-1916)</ref> <ref type="linkToEdition" target="#will-017">017</ref>
                   </note>
                </place>
                
@@ -16799,7 +16737,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/734077/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#ESimonnet" corresp="testateurs-S">Simonnet, Emile (1890-1916)</ref>
+                  <ref type="linkToPersonsIndex" target="#ESimonnet" corresp="testateurs-S">Simonnet, Emile (1890-1916)</ref> <ref type="linkToEdition" target="#will-027">027</ref>
                   </note>
                </place>
                
@@ -16820,7 +16758,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2783222/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#CRLaederich" corresp="testateurs-L">Laederich, Charles Roger (1860-1914)</ref>
+                  <ref type="linkToPersonsIndex" target="#CRLaederich" corresp="testateurs-L">Laederich, Charles Roger (1860-1914)</ref> <ref type="linkToEdition" target="#will-043">043</ref>
                   </note>
                </place>
                
@@ -16838,7 +16776,7 @@
                   </location>
                   <idno type="geonamesURI">http://sws.geonames.org/2967110/</idno>
                <note type="linksToEdition" subtype="generated">
-                  <ref type="linkToPersonsIndex" target="#RGillon" corresp="testateurs-G">Gillon, Édouard Julien René (1895-1918)</ref>
+                  <ref type="linkToPersonsIndex" target="#RGillon" corresp="testateurs-G">Gillon, Édouard Julien René (1895-1918)</ref> <ref type="linkToEdition" target="#will-129">129</ref>
                   </note>
                </place>
                

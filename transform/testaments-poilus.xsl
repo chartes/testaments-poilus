@@ -1,114 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xsl:transform version="1.1" xmlns:ord="urn:ordinaux"
+<xsl:transform version="1.1"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   xmlns="http://www.w3.org/1999/xhtml"
   xmlns:tei="http://www.tei-c.org/ns/1.0"
   xmlns:tf="urn:elec:tableau-filtrable"
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   xmlns:tp="urn:testaments-poilus:xsl"
-  exclude-result-prefixes="tei tf xs tp ord">
+  exclude-result-prefixes="tei tf xs tp">
   <!-- Testaments de poilus : surcharge de hteiml, reconstruite le 13/10/2026 en partant du
        rendu hteiml nu. Tous les modèles de la version précédente sont repris tels quels
        (sortie identique) : barres de navigation année / mois / jour / testament, bascule
        Transcription / Édition (boutons radio), pages du fac-similé et agrandissement,
        en-tête, apparat, index des testateurs et des lieux par lettre, introduction, liens.
-       Le fichier compagnon testaments-poilus-edition.xml (lu par document()) et
-       ordinaux.xsl restent nécessaires. La mise en page du site historique (fac-similé à
+       08/12/2026 : plus de fichier compagnon (testaments-poilus-edition.xml lu par document()) : les
+       dates des testaments et les renvois vers les testaments sont écrits dans les index du TEI ;
+       ordinaux.xsl retiré (les ordinaux sont encodés dans le TEI : <hi rend="sup">). La mise en page du site historique (fac-similé à
        gauche, texte à droite) est portée par la CSS. -->
   <!-- ==== 0. DÉCLARATIONS : imports, sortie, paramètres, variables, clés, fonctions ==== -->
   <xsl:import href="../../renderers/hteiml/xsl/tei2html.xsl"/>
   <xsl:import href="tableau-filtrable.xsl"/>
   <xsl:import href="bibliographie.xsl"/><!-- bibliographies : module commun (2026-10-15) -->
-  <xsl:include href="ordinaux.xsl"/> 
   <xsl:variable name="elec-base" select="'/elec'"/>
   <xsl:param name="images" select="$elec-base"/>
   <xsl:output indent="no"/>
-  <xsl:variable name="tp-index-personnes-arbre">
-    <xsl:if test="doc-available($tp-uri-edition)">
-      <xsl:for-each select="document($tp-uri-edition)//tei:person[@xml:id]">
-        <xsl:element name="p" namespace="">
-          <xsl:attribute name="id"><xsl:value-of select="@xml:id"/></xsl:attribute>
-          <xsl:for-each select="tei:note[@type = 'linkToEdition']/tei:ref[starts-with(@target, '#will-')]">
-            <xsl:element name="w" namespace="">
-              <xsl:attribute name="id"><xsl:value-of select="substring-after(@target, '#')"/></xsl:attribute>
-              <xsl:value-of select="normalize-space(.)"/>
-            </xsl:element>
-          </xsl:for-each>
-        </xsl:element>
-      </xsl:for-each>
-    </xsl:if>
-  </xsl:variable>
-  <xsl:variable name="tp-index-personnes" select="$tp-index-personnes-arbre"/>
-  <xsl:variable name="tp-uri-edition" select="'testaments-poilus-edition.xml'"/>
-  <xsl:variable name="tp-mois"
-    select="'|01:janvier|02:février|03:mars|04:avril|05:mai|06:juin|07:juillet|08:août|09:septembre|10:octobre|11:novembre|12:décembre|'"/>
-  <xsl:variable name="tp-wills-arbre">
-    <xsl:if test="doc-available($tp-uri-edition)">
-      <xsl:for-each select="document($tp-uri-edition)//tei:text[starts-with(@xml:id, 'will-')]">
-        <xsl:variable name="when" select="string(tei:front/tei:docDate/tei:date/@when)"/>
-        <xsl:variable name="m" select="substring($when, 6, 2)"/>
-        <xsl:variable name="quantieme" select="substring($when, 9, 2)"/>
-        <xsl:variable name="mois" select="substring-before(substring-after($tp-mois, concat('|', $m, ':')), '|')"/>
-        <xsl:element name="will" namespace="">
-          <xsl:attribute name="id"><xsl:value-of select="@xml:id"/></xsl:attribute>
-          <xsl:attribute name="n"><xsl:value-of select="number(substring-after(@xml:id, 'will-'))"/></xsl:attribute>
-          <xsl:attribute name="when"><xsl:value-of select="$when"/></xsl:attribute>
-          <xsl:attribute name="y"><xsl:value-of select="substring($when, 1, 4)"/></xsl:attribute>
-          <xsl:attribute name="m"><xsl:value-of select="$m"/></xsl:attribute>
-          <xsl:attribute name="mois"><xsl:value-of select="$mois"/></xsl:attribute>
-          <xsl:attribute name="jour">
-            <xsl:choose>
-              <xsl:when test="$quantieme = '01'">1er</xsl:when>
-              <xsl:otherwise><xsl:value-of select="number($quantieme)"/></xsl:otherwise>
-            </xsl:choose>
-            <xsl:text> </xsl:text>
-            <xsl:value-of select="$mois"/>
-          </xsl:attribute>
-          <xsl:attribute name="nom">
-            <xsl:choose>
-              <xsl:when test="tei:front/tei:div[@type = 'summary']/tei:p/tei:persName">
-                <xsl:value-of select="normalize-space((tei:front/tei:div[@type = 'summary']/tei:p/tei:persName)[1])"/>
-              </xsl:when>
-              <xsl:otherwise>
-                <xsl:value-of select="normalize-space((tei:front//tei:persName)[1])"/>
-              </xsl:otherwise>
-            </xsl:choose>
-          </xsl:attribute>
-          <xsl:attribute name="fy">
-            <xsl:if test="generate-id(.) = generate-id((ancestor::tei:group[@type = 'year'][1]//tei:text[starts-with(@xml:id, 'will-')])[1])">1</xsl:if>
-          </xsl:attribute>
-          <xsl:attribute name="fm">
-            <xsl:if test="generate-id(.) = generate-id((ancestor::tei:group[@type = 'month'][1]//tei:text[starts-with(@xml:id, 'will-')])[1])">1</xsl:if>
-          </xsl:attribute>
-          <xsl:attribute name="fd">
-            <xsl:if test="generate-id(.) = generate-id((ancestor::tei:group[@type = 'day'][1]//tei:text[starts-with(@xml:id, 'will-')])[1])">1</xsl:if>
-          </xsl:attribute>
-        </xsl:element>
-      </xsl:for-each>
-    </xsl:if>
-  </xsl:variable>
-  <xsl:variable name="tp-wills" select="$tp-wills-arbre"/>
-  <xsl:variable name="tp-unites-arbre">
-    <xsl:if test="doc-available($tp-uri-edition)">
-      <xsl:for-each select="document($tp-uri-edition)//tei:listPerson[@xml:id]/tei:person[@xml:id]">
-        <xsl:element name="unite" namespace="">
-          <xsl:attribute name="id"><xsl:value-of select="@xml:id"/></xsl:attribute>
-          <xsl:attribute name="res">testaments-poilus-edition</xsl:attribute>
-          <xsl:attribute name="ouvrable"><xsl:value-of select="../@xml:id"/></xsl:attribute>
-        </xsl:element>
-      </xsl:for-each>
-    </xsl:if>
-    <xsl:if test="doc-available($tp-uri-edition)">
-      <xsl:for-each select="document($tp-uri-edition)//tei:div[@xml:id = 'introduction']/tei:div[@xml:id]/tei:div[@xml:id]">
-        <xsl:element name="unite" namespace="">
-          <xsl:attribute name="id"><xsl:value-of select="@xml:id"/></xsl:attribute>
-          <xsl:attribute name="res">testaments-poilus-edition</xsl:attribute>
-          <xsl:attribute name="ouvrable"><xsl:value-of select="../@xml:id"/></xsl:attribute>
-        </xsl:element>
-      </xsl:for-each>
-    </xsl:if>
-  </xsl:variable>
-  <xsl:variable name="tp-unites" select="$tp-unites-arbre"/>
   <xsl:variable name="tp-route" select="'testaments-poilus-edition?refId='"/>
 
   <!-- Clés du filtre Département ou pays : les départements, ou le pays hors de France. -->
@@ -155,22 +69,41 @@
       <xsl:if test="$avec-nav"><xsl:call-template name="tp-will-nav"/></xsl:if>
       <xsl:call-template name="tp-mode-bar"/>
       <xsl:apply-templates/>
-      <xsl:variable name="tp-apps" select=".//tei:app[not(@rend = 'table')]"/>
-      <xsl:variable name="tp-notes-app"
-                    select=".//tei:app[not(@rend = 'table')]//tei:note[not(parent::tei:app)]"/>
-      <xsl:if test="$tp-apps or $tp-notes-app">
-        <section class="footnotes tp-apparat">
+      <!-- 2026-12-08 : bas de page comme dans les autres éditions (hteiml) : apparat lettré
+           (a, b, c…) en Transcription seulement, notes numérotées en Édition seulement. -->
+      <xsl:variable name="tp-apps" select=".//tei:app[not(@rend = 'table')][tei:note[normalize-space()] or tei:rdg or tei:witDetail]"/>
+      <xsl:if test="$tp-apps">
+        <section class="footnotes tp-apparat tp-tr">
           <p class="apparatus">
-            <xsl:for-each select="$tp-notes-app">
-              <xsl:call-template name="note-inline"/>
-            </xsl:for-each>
             <xsl:for-each select="$tp-apps">
               <xsl:call-template name="note-inline"/>
             </xsl:for-each>
           </p>
         </section>
       </xsl:if>
+      <xsl:variable name="tp-notes" select=".//tei:note[not(parent::tei:app or parent::tei:add or ancestor::tei:back)]"/>
+      <xsl:if test="$tp-notes">
+        <section class="footnotes tp-ed">
+          <xsl:for-each select="$tp-notes">
+            <xsl:call-template name="note"/>
+          </xsl:for-each>
+        </section>
+      </xsl:if>
     </article>
+  </xsl:template>
+  <!-- appel d'une note des auteurs dans un testament (note inline depuis le 08/12/2026) : Édition seulement -->
+  <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]//tei:note[not(parent::tei:app or parent::tei:add or ancestor::tei:back)]" priority="30">
+    <xsl:call-template name="noteref"><xsl:with-param name="class">noteref tp-ed</xsl:with-param></xsl:call-template>
+  </xsl:template>
+  <!-- 2026-12-08 : notes restées dans <back> (appel en commentaire dans le TEI : will-001, will-056) : Édition seulement. -->
+  <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]/tei:back" priority="30">
+    <div class="tp-ed tp-notes"><xsl:next-match/></div>
+  </xsl:template>
+  <!-- 2026-12-08 : <note> d'une addition (mention marginale écrite sur le testament) : c'est du
+       texte de la source, rendu sur place comme l'addition, et non un appel numéroté qui se
+       mêlait aux notes des auteurs. Le commentaire reste dans la note d'apparat. -->
+  <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]//tei:add/tei:note" priority="30">
+    <span class="tp-marge"><xsl:apply-templates/></span>
   </xsl:template>
   <xsl:template match="tei:ref[@type = 'note'][@xml:id][starts-with(normalize-space(@target), '#')]" priority="10">
     <xsl:variable name="cible" select="substring-after(substring-before(concat(normalize-space(@target), ' '), ' '), '#')"/>
@@ -227,8 +160,7 @@
       </xsl:choose>
     </span>
   </xsl:template>
-  <!-- 2026-11-02 : lettre de l'apparat (a, b, c…) calculée ici, comme l'appel [a] du texte
-       (tp-app-call), et non plus par un compteur CSS : le modèle note-n de hteiml ne donnait ni
+  <!-- 2026-11-02 : lettre de l'apparat (a, b, c…) calculée ici, comme l'appel du texte, et non plus par un compteur CSS : le modèle note-n de hteiml ne donnait ni
        lettre ni numéro cohérent aux <app>. Le reste = note-n de hteiml. -->
   <xsl:template name="note-n">
     <xsl:variable name="resp" select="@resp"/>
@@ -238,7 +170,10 @@
         <xsl:value-of select="@n"/>
       </xsl:when>
       <xsl:when test="self::tei:app[not(@rend = 'table')]">
-        <xsl:number count="tei:app[not(@rend = 'table')]" format="a" level="any" from="tei:text"/>
+        <xsl:number count="tei:app[not(@rend = 'table')][tei:note[normalize-space()] or tei:rdg or tei:witDetail]" format="a" level="any" from="tei:text"/>
+      </xsl:when>
+      <xsl:when test="self::tei:note[ancestor::tei:text[starts-with(@xml:id, 'will-')]][not(parent::tei:app or parent::tei:add or ancestor::tei:back)]">
+        <xsl:number count="tei:note[not(parent::tei:app or parent::tei:add or ancestor::tei:back)]" level="any" from="tei:text[@xml:id]"/>
       </xsl:when>
       <xsl:when test="self::tei:ref[@type='note']">
         <xsl:for-each select="key('id', substring-after(@target, '#'))[1]">
@@ -270,57 +205,31 @@
     <input type="radio" class="tp-mode tp-mode-ed" name="tp-mode-{$w}" id="tp-mode-ed-{$w}"/>
     <label class="tp-mode-label" for="tp-mode-ed-{$w}">Édition</label>
   </xsl:template>
+  <!-- 2026-12-08 : apparat comme dans les autres éditions : lemme, puis appel lettré (a, b…) lié à la
+       liste du bas de page ; l'appel ne sort qu'en Transcription. Un app sans note (will-026) n'a
+       ni appel ni lettre. -->
   <xsl:template match="tei:app[not(@rend = 'table')]" priority="20">
-    <span class="tp-app">
+    <span class="app">
       <xsl:attribute name="id">
         <xsl:call-template name="id"><xsl:with-param name="suffix">_</xsl:with-param></xsl:call-template>
       </xsl:attribute>
       <xsl:apply-templates select="tei:lem/node()"/>
-      <span class="tp-tr tp-app-anchor" tabindex="0">
-        <xsl:variable name="l"><xsl:number count="tei:app[not(@rend = 'table')]" level="any" from="tei:text" format="a"/></xsl:variable>
-        <span class="tp-app-call">[<xsl:value-of select="$l"/>]</span>
-        <span class="tp-app-note"><xsl:value-of select="$l"/><xsl:text>. </xsl:text>
-          <xsl:apply-templates select="tei:note/node() | tei:rdg | tei:witDetail"/>
-        </span>
-      </span>
+      <xsl:if test="tei:note[normalize-space()] or tei:rdg or tei:witDetail">
+        <xsl:call-template name="noteref"><xsl:with-param name="class">noteref tp-tr</xsl:with-param></xsl:call-template>
+      </xsl:if>
     </span>
   </xsl:template>
+  <!-- 2026-12-08 : TEI restructuré (Philippe) : plus de niveaux mois et jour, seulement l'année ; page d'année et
+       page « Les testaments » = leur titre, sans fac-similé (classe sans-image), le sommaire est celui de dots-vue. -->
   <xsl:template match="*[local-name() = 'wrapper']/tei:head | *[local-name() = 'wrapper']/tei:group[count(*) = 1]/tei:head" priority="40">
     <xsl:variable name="lbl" select="normalize-space(.)"/>
     <xsl:variable name="seul" select="count(../*) = 1"/>
-    <xsl:variable name="wj" select="$tp-wills/will[concat(@jour, ' ', @y) = $lbl]"/>
-    <xsl:variable name="wm" select="$tp-wills/will[concat(@mois, ' ', @y) = $lbl]"/>
-    <xsl:variable name="wy" select="$tp-wills/will[@y = $lbl]"/>
     <xsl:choose>
-      <xsl:when test="$seul and $wj">
-        <xsl:call-template name="tp-groupe-page">
-          <xsl:with-param name="niveau" select="'jour'"/>
-          <xsl:with-param name="lbl" select="$lbl"/>
-          <xsl:with-param name="y" select="string($wj[1]/@y)"/>
-          <xsl:with-param name="m" select="string($wj[1]/@m)"/>
-          <xsl:with-param name="when" select="string($wj[1]/@when)"/>
-        </xsl:call-template>
+      <xsl:when test="$seul and matches($lbl, '^\d{4}$')">
+        <section class="tp-groupe sans-image" id="annee-{$lbl}">
+          <h1 class="head"><xsl:value-of select="$lbl"/></h1>
+        </section>
       </xsl:when>
-      <xsl:when test="$seul and $wm">
-        <xsl:call-template name="tp-groupe-page">
-          <xsl:with-param name="niveau" select="'mois'"/>
-          <xsl:with-param name="lbl" select="$lbl"/>
-          <xsl:with-param name="y" select="string($wm[1]/@y)"/>
-          <xsl:with-param name="m" select="string($wm[1]/@m)"/>
-          <xsl:with-param name="when" select="''"/>
-        </xsl:call-template>
-      </xsl:when>
-      <xsl:when test="$seul and $wy">
-        <xsl:call-template name="tp-groupe-page">
-          <xsl:with-param name="niveau" select="'annee'"/>
-          <xsl:with-param name="lbl" select="$lbl"/>
-          <xsl:with-param name="y" select="$lbl"/>
-          <xsl:with-param name="m" select="''"/>
-          <xsl:with-param name="when" select="''"/>
-        </xsl:call-template>
-      </xsl:when>
-      <!-- 2026-10-19 : page « Les testaments » : son titre, puis le sommaire de DoTS (années), sans la barre
-           d'années ni la liste refaites à la main (décision de Maxime) -->
       <xsl:when test="$seul and $lbl = 'Les testaments'">
         <h1 class="head sans-image">Les testaments</h1>
       </xsl:when>
@@ -328,50 +237,6 @@
         <xsl:apply-imports/>
       </xsl:otherwise>
     </xsl:choose>
-  </xsl:template>
-  <xsl:template name="tp-groupe-page">
-    <xsl:param name="niveau"/>
-    <xsl:param name="lbl"/>
-    <xsl:param name="y"/>
-    <xsl:param name="m"/>
-    <xsl:param name="when"/>
-    <xsl:variable name="courant">
-      <xsl:choose>
-        <xsl:when test="$niveau = 'jour'"><xsl:value-of select="concat('jour-', $when)"/></xsl:when>
-        <xsl:when test="$niveau = 'mois'"><xsl:value-of select="concat('mois-', $y, '-', $m)"/></xsl:when>
-        <xsl:when test="$niveau = 'annee'"><xsl:value-of select="concat('annee-', $y)"/></xsl:when>
-        <xsl:otherwise>les-testaments</xsl:otherwise>
-      </xsl:choose>
-    </xsl:variable>
-    <xsl:variable name="cour" select="string($courant)"/>
-    <xsl:variable name="dedans"
-      select="$tp-wills/will[$niveau = 'portail'
-                           or ($niveau = 'annee' and @y = $y)
-                           or ($niveau = 'mois' and @y = $y and @m = $m)
-                           or ($niveau = 'jour' and @when = $when)]"/>
-    <!-- 2026-11-30 : pages année/mois sans fac-similé → classe sans-image (le JS commun y masque Mirador et le bouton image) -->
-    <section class="tp-groupe{if ($niveau = ('annee', 'mois', 'portail')) then ' sans-image' else ''}" id="{$cour}">
-      <!-- navigation année/mois/jour retirée (sommaire de dots-vue) -->
-      <!-- niveau jour : la page du jour affiche le premier testament du jour (pas de page de jour vide) -->
-      <xsl:if test="$niveau = 'jour' and $dedans[1]">
-        <div class="tp-jour-testament">
-          <!-- 2026-10-30 : par le modèle de la page d'un testament (barre Transcription/Édition, navigation, apparat) ;
-               appliqué directement, le texte sortait sans la barre et les deux formes s'affichaient côte à côte
-               (« Novembrenovembre »). -->
-          <xsl:for-each select="document($tp-uri-edition)//tei:text[@xml:id = string($dedans[1]/@id)]">
-            <xsl:call-template name="tp-testament">
-              <xsl:with-param name="avec-nav" select="false()"/>
-            </xsl:call-template>
-          </xsl:for-each>
-        </div>
-      </xsl:if>
-      <xsl:if test="$niveau != 'jour' and $niveau != 'mois'">
-      <h1 class="head">
-        <xsl:value-of select="$lbl"/>
-      </h1>
-      </xsl:if>
-      <!-- portail, année, mois, jour : aucune liste dans la page, le sommaire est celui de dots-vue (2026-11-02) -->
-    </section>
   </xsl:template>
   <xsl:template match="tei:cit/tei:bibl" priority="12">
     <span class="bibl"><xsl:apply-templates/></span>
@@ -399,12 +264,11 @@
 
   <!-- ==== 3. PROPRE AU PROJET ==== -->
   <xsl:template match="tei:TEI[tei:teiHeader]/tei:text" priority="15"/>
+  <!-- date d'un testament dans l'index des testateurs : <date> écrite après le renvoi (2026-12-08) -->
   <xsl:template name="tp-date-testament">
-    <xsl:param name="wid"/>
-    <xsl:variable name="w" select="$tp-wills/will[@id = $wid]"/>
-    <xsl:if test="$w/@when != ''">
-      <xsl:value-of select="concat(' (', substring($w/@when, 9, 2), ' ', $w/@mois, ' ', $w/@y, ')')"/>
-    </xsl:if>
+    <xsl:for-each select="following-sibling::*[1][self::tei:date]">
+      <xsl:value-of select="concat(' (', normalize-space(.), ')')"/>
+    </xsl:for-each>
   </xsl:template>
   <xsl:template match="tei:persName" mode="tp-name">
     <span class="surname" style="font-variant:small-caps;font-weight:bold"><xsl:value-of select="normalize-space(tei:surname)"/></span>
@@ -749,7 +613,6 @@
   <xsl:template match="tei:ref[@type = 'linkToEdition'] | tei:ref[@type = 'linkToPersonsIndex'] | tei:ref[@type = 'linkToIntro'] | tei:ref[@type = 'linkToBibl']" priority="26">
     <xsl:variable name="cible" select="substring-after(normalize-space(@target), '#')"/>
     <xsl:variable name="co" select="tp:page(@corresp, '')"/>
-    <xsl:variable name="ouvr" select="string($tp-unites/unite[@id = $cible]/@ouvrable)"/>
     <xsl:choose>
       <xsl:when test="$cible = ''">
         <xsl:apply-templates/>
@@ -762,17 +625,15 @@
           </xsl:if>
           <xsl:attribute name="href">
                         <xsl:choose>
-              <xsl:when test="starts-with($co, 'testaments-poilus-') and $ouvr != ''">
-                <xsl:value-of select="concat($co, '?refId=', $ouvr, '#', $cible)"/>
+              <!-- 2026-12-08 : un testateur est sur la page unique de l'index (plus de pages par lettre) -->
+              <xsl:when test="@type = 'linkToPersonsIndex'">
+                <xsl:value-of select="concat('testaments-poilus-edition?refId=index-testateurs#', $cible)"/>
               </xsl:when>
               <xsl:when test="starts-with($co, 'testaments-poilus-')">
                 <xsl:value-of select="concat($co, '?refId=', $cible)"/>
               </xsl:when>
               <xsl:when test="$co != ''">
                 <xsl:value-of select="concat('testaments-poilus-edition?refId=', $co, '#', $cible)"/>
-              </xsl:when>
-              <xsl:when test="$ouvr != ''">
-                <xsl:value-of select="concat('testaments-poilus-edition?refId=', $ouvr, '#', $cible)"/>
               </xsl:when>
               <xsl:otherwise>
                 <xsl:value-of select="concat('testaments-poilus-edition?refId=', $cible)"/>
@@ -798,17 +659,14 @@
        (2026-10-13 ; module commun tableau-filtrable.xsl, comportement dans
        testaments-poilus.customJs.js des settings dots-vue).
        Une seule page par index (index-testateurs, index-lieux), sans page par lettre
-       (2026-11-05, Maxime : « on l'utilisera pas ») ; si DoTS n'y donne que le titre, le
-       tableau complet est lu dans le fichier compagnon $tp-uri-edition, comme les autres
-       renvois de cette feuille.
+       (2026-11-05, Maxime : « on l'utilisera pas ») ; chaque index est une unité citable
+       entière, DoTS en donne tout le contenu (plus de fichier compagnon depuis le 08/12/2026).
        Chaque ligne garde l'@xml:id de l'entrée : les liens existants vers #EAime, #pl-039…
        tombent sur elle.
        ==================================================================== -->
   <xsl:template version="3.0" match="tei:listPerson[@xml:id = 'index-testateurs'] | tei:listPlace[@xml:id = 'index-lieux']" priority="12">
     <xsl:variable name="personnes" select="self::tei:listPerson"/>
-    <xsl:variable name="entrees" select="if (.//tei:person | .//tei:place) then (.//tei:person | .//tei:place)
-        else if (doc-available($tp-uri-edition)) then document($tp-uri-edition)//*[@xml:id = current()/@xml:id]//(tei:person | tei:place)
-        else ()"/>
+    <xsl:variable name="entrees" select=".//tei:person | .//tei:place"/>
     <section id="{@xml:id}" class="{if ($personnes) then 'tp-index-persons' else 'tp-index-places'}">
       <!-- 2026-10-19 : titre de page (h1.head) comme les autres corpus, et non un h2 en style en ligne -->
       <h1 class="head"><xsl:value-of select="if ($personnes) then 'Index des testateurs' else 'Index des lieux de décès'"/></h1>
@@ -883,7 +741,7 @@
                       <xsl:variable name="wid" select="substring-after(@target, '#')"/>
                       <xsl:if test="position() &gt; 1"><br/></xsl:if>
                       <a class="internalLink" title="Consulter le testament" href="{concat($tp-route, $wid)}"><xsl:value-of select="concat('n° ', normalize-space(.))"/></a>
-                      <xsl:call-template name="tp-date-testament"><xsl:with-param name="wid" select="$wid"/></xsl:call-template>
+                      <xsl:call-template name="tp-date-testament"/>
                     </xsl:for-each>
                   </xsl:when>
                   <xsl:otherwise><span class="tf-vide">—</span></xsl:otherwise>
@@ -928,7 +786,7 @@
             <xsl:variable name="cles" select="tp:lieu-cles(.)" xmlns:tp="urn:testaments-poilus:xsl"/>
             <xsl:variable name="locs" select="tei:location[not(@type)]"/>
             <xsl:variable name="dep" select="string-join(distinct-values(for $l in $locs return string-join(($l/tei:district[@type = 'departement'][normalize-space(.) != ''], $l/tei:country[normalize-space(.) != 'France'])/normalize-space(.), ', ')), ' ; auj. ')"/>
-            <xsl:variable name="morts" select="tei:note[@type = 'linksToEdition']/tei:ref[starts-with(@target, '#')]"/>
+            <xsl:variable name="morts" select="tei:note[@type = 'linksToEdition']/tei:ref[@type = 'linkToPersonsIndex'][starts-with(@target, '#')]"/>
             <xsl:variable name="geo" select="tei:idno[@type = 'geonamesURI']"/>
             <tr id="{@xml:id}" data-o="{position()}">
               <td class="tp-c-nom" data-sort="{normalize-space($lieu)}" data-f="{tf:plat(string($lieu))}" data-csv="{normalize-space($lieu)}">
@@ -955,12 +813,14 @@
                         </xsl:attribute>
                         <xsl:value-of select="normalize-space(.)"/>
                       </a>
-                      <xsl:variable name="tw" select="$tp-index-personnes/p[@id = $pid]/w"/>
+                      <!-- 2026-12-08 : testaments du testateur écrits dans l'index des lieux, après son renvoi -->
+                      <xsl:variable name="mort" select="."/>
+                      <xsl:variable name="tw" select="following-sibling::tei:ref[@type = 'linkToEdition'][preceding-sibling::tei:ref[@type = 'linkToPersonsIndex'][1] is $mort]"/>
                       <xsl:if test="$tw">
                         <xsl:text> (</xsl:text>
                         <xsl:for-each select="$tw">
                           <xsl:if test="position() &gt; 1"><xsl:text>, </xsl:text></xsl:if>
-                          <a class="internalLink" title="Consulter le testament" href="{concat($tp-route, @id)}"><xsl:value-of select="concat('n° ', .)"/></a>
+                          <a class="internalLink" title="Consulter le testament" href="{concat($tp-route, substring-after(@target, '#'))}"><xsl:value-of select="concat('n° ', normalize-space(.))"/></a>
                         </xsl:for-each>
                         <xsl:text>)</xsl:text>
                       </xsl:if>
