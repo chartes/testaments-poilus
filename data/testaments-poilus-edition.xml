@@ -57,7 +57,7 @@
              <citeStructure unit="année" match="group[@xml:id]" use="@xml:id">
                <citeData property="dct:title" use="normalize-space(head[1])"/>
                <citeStructure unit="testament" match="text[@xml:id]" use="@xml:id">
-                 <citeData property="dct:title" use="concat('Testament de ', front//persName[1], ' du ', substring-after(front/docDate/date, ','), ' ', substring-before(front/docDate/date, ','))"/>
+                 <citeData property="dct:title" use="concat('Testament ', if (matches(normalize-space(string(front//persName[1])), '^[AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜŒ]', 'i')) then 'd’' else 'de ', front//persName[1], ' du ', substring-after(front/docDate/date, ','), ' ', substring-before(front/docDate/date, ','))"/>
                  <citeData use="normalize-space(front/docDate/date/@when)" property="dct:date"/>
                  <citeData use="front//persName[1]" property="dct:creator"/>
                </citeStructure>
