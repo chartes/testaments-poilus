@@ -221,6 +221,26 @@
   </xsl:template>
   <!-- 2026-12-08 : TEI restructuré (Philippe) : plus de niveaux mois et jour, seulement l'année ; page d'année et
        page « Les testaments » = leur titre, sans fac-similé (classe sans-image), le sommaire est celui de dots-vue. -->
+  <!-- Titre d'ouverture d'un testament (« Ceci est mon testament… ») : h2, sous le numéro du testament -->
+  <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]/tei:body/tei:div[@type = 'will']/tei:head" priority="40">
+    <xsl:apply-templates select="tei:pb"/>
+    <h2>
+      <xsl:call-template name="atts">
+        <xsl:with-param name="class"><xsl:value-of select="../@type"/></xsl:with-param>
+      </xsl:call-template>
+      <xsl:apply-templates select="node()[local-name() != 'pb']"/>
+      <xsl:if test="not(following-sibling::*[1][self::tei:head])">
+        <a class="bookmark">
+          <xsl:attribute name="href">
+            <xsl:for-each select="ancestor::tei:div[1]">
+              <xsl:call-template name="href"/>
+            </xsl:for-each>
+          </xsl:attribute>
+          <xsl:text> §</xsl:text>
+        </a>
+      </xsl:if>
+    </h2>
+  </xsl:template>
   <xsl:template match="*[local-name() = 'wrapper']/tei:head | *[local-name() = 'wrapper']/tei:group[count(*) = 1]/tei:head" priority="40">
     <xsl:variable name="lbl" select="normalize-space(.)"/>
     <xsl:variable name="seul" select="count(../*) = 1"/>

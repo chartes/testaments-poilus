@@ -2,7 +2,7 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Testaments de poilus : édition numérique</title>
+            <title>Testaments de guerre de Poilus parisiens (1914-1918) : une édition critique</title>
             <principal ref="https://www.wikidata.org/wiki/Q2965963 https://data.bnf.fr/fr/ark:/12148/cb120148553 https://www.idref.fr/028280067">Christine Nougaret</principal>
             <editor ref="https://www.wikidata.org/wiki/Q42346625 https://data.bnf.fr/fr/ark:/12148/cb169702205 https://www.idref.fr/149350279">Florence Clavaud</editor>
             <funder ref="https://www.wikidata.org/wiki/Q182542 https://data.bnf.fr/fr/ark:/12148/cb11862272t https://www.idref.fr/026359421">Archives nationales</funder>
@@ -1876,13 +1876,13 @@
                   <pb type="pageWithExtraNotes" facs="https://api.nakala.fr/iiif/10.34847/nkl.c8f7984t/b505cf1a6d95c5b5a03c2f7126cb00a04fb57119/full/max/0/default.jpg" corresp="https://testaments-poilus-8e82b1.gitpages.huma-num.fr/manifests/will-001.json"/>
                </div>
             </body>
-            <back>
+            <!--<back>
                <div type="footnotes-will-001">
                   <head>Notes</head>
                   <note xml:id="will-001-footnote001" target="#will-001-001">Sur Paul Chatin de Chastaing, voir Brivois, Maurice Paul
                      Anthime (1886-1918).</note>
                </div>
-            </back>
+            </back>-->
             </text><text xml:id="will-002">
             <front>
                <docDate><date when="1914-07-31">1914, 31 juillet</date>.
