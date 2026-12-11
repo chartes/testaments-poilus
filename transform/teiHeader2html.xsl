@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Page de titre des Testaments de poilus (route /api/dts/cover) : feuille autonome (2026-10-20 : le modèle commun page-de-titre.xsl n'est plus importé, ses règles sont ici).
+<!-- Page de titre des Testaments de poilus (route /api/dts/cover) : feuille autonome.
      Aucun écart : le modèle commun suffit. -->
 <xsl:transform version="2.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   xmlns="http://www.w3.org/1999/xhtml"

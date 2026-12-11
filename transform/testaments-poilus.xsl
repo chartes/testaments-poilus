@@ -7,19 +7,12 @@
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   xmlns:tp="urn:testaments-poilus:xsl"
   exclude-result-prefixes="tei tf xs tp">
-  <!-- Testaments de poilus : surcharge de hteiml, reconstruite le 13/10/2026 en partant du
-       rendu hteiml nu. Tous les modèles de la version précédente sont repris tels quels
-       (sortie identique) : barres de navigation année / mois / jour / testament, bascule
-       Transcription / Édition (boutons radio), pages du fac-similé et agrandissement,
-       en-tête, apparat, index des testateurs et des lieux par lettre, introduction, liens.
-       08/12/2026 : plus de fichier compagnon (testaments-poilus-edition.xml lu par document()) : les
-       dates des testaments et les renvois vers les testaments sont écrits dans les index du TEI ;
-       ordinaux.xsl retiré (les ordinaux sont encodés dans le TEI : <hi rend="sup">). La mise en page du site historique (fac-similé à
-       gauche, texte à droite) est portée par la CSS. -->
+  <!-- Testaments de poilus : surcharge de hteiml (bascule Transcription / Édition par boutons radio, pages du fac-similé,
+       en-tête, apparat, index des testateurs et des lieux, introduction, liens). -->
   <!-- ==== 0. DÉCLARATIONS : imports, sortie, paramètres, variables, clés, fonctions ==== -->
   <xsl:import href="../../renderers/hteiml/xsl/tei2html.xsl"/>
   <xsl:import href="tableau-filtrable.xsl"/>
-  <xsl:import href="bibliographie.xsl"/><!-- bibliographies : module commun (2026-10-15) -->
+  <xsl:import href="bibliographie.xsl"/><!-- Bibliographies : module commun. -->
   <xsl:variable name="elec-base" select="'/elec'"/>
   <xsl:param name="images" select="$elec-base"/>
   <xsl:output indent="no"/>
@@ -32,9 +25,8 @@
         return (if (normalize-space($l/tei:country) = ('France', '')) then $l/tei:district[@type = 'departement'][normalize-space(.) != '']/normalize-space(.) else normalize-space($l/tei:country)))"/>
     </xsl:function>
 
-  <!-- 2026-11-05 : page visée par un renvoi d'index. Le TEI garde dans @corresp les anciennes pages
-       par lettre (lieux-F, testateurs-A : 638 renvois), qui ne sont plus des pages du sommaire ;
-       on renvoie à l'index entier. Sans @corresp : la page par défaut ($defaut). -->
+  <!-- Page visée par un renvoi d'index : l'index entier (les pages par lettre de @corresp ne sont pas au sommaire) ;
+       sans @corresp, la page par défaut ($defaut). -->
   <xsl:function name="tp:page" as="xs:string">
     <xsl:param name="c"/>
     <xsl:param name="defaut" as="xs:string"/>
@@ -69,7 +61,7 @@
       <xsl:if test="$avec-nav"><xsl:call-template name="tp-will-nav"/></xsl:if>
       <xsl:call-template name="tp-mode-bar"/>
       <xsl:apply-templates/>
-      <!-- 2026-12-08 : bas de page comme dans les autres éditions (hteiml) : apparat lettré
+      <!-- Bas de page comme dans les autres éditions (hteiml) : apparat lettré
            (a, b, c…) en Transcription seulement, notes numérotées en Édition seulement. -->
       <xsl:variable name="tp-apps" select=".//tei:app[not(@rend = 'table')][tei:note[normalize-space()] or tei:rdg or tei:witDetail]"/>
       <xsl:if test="$tp-apps">
@@ -91,17 +83,16 @@
       </xsl:if>
     </article>
   </xsl:template>
-  <!-- appel d'une note des auteurs dans un testament (note inline depuis le 08/12/2026) : Édition seulement -->
+  <!-- Appel d'une note des auteurs dans un testament (note inline) : Édition seulement. -->
   <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]//tei:note[not(parent::tei:app or parent::tei:add or ancestor::tei:back)]" priority="30">
     <xsl:call-template name="noteref"><xsl:with-param name="class">noteref tp-ed</xsl:with-param></xsl:call-template>
   </xsl:template>
-  <!-- 2026-12-08 : notes restées dans <back> (appel en commentaire dans le TEI : will-001, will-056) : Édition seulement. -->
+  <!-- Notes restées dans <back> (appel en commentaire dans le TEI : will-001, will-056) : Édition seulement. -->
   <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]/tei:back" priority="30">
     <div class="tp-ed tp-notes"><xsl:next-match/></div>
   </xsl:template>
-  <!-- 2026-12-08 : <note> d'une addition (mention marginale écrite sur le testament) : c'est du
-       texte de la source, rendu sur place comme l'addition, et non un appel numéroté qui se
-       mêlait aux notes des auteurs. Le commentaire reste dans la note d'apparat. -->
+  <!-- <note> d'une addition (mention marginale) : texte de la source, rendu sur place comme l'addition ;
+       le commentaire reste dans la note d'apparat. -->
   <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]//tei:add/tei:note" priority="30">
     <span class="tp-marge"><xsl:apply-templates/></span>
   </xsl:template>
@@ -160,7 +151,7 @@
       </xsl:choose>
     </span>
   </xsl:template>
-  <!-- 2026-11-02 : lettre de l'apparat (a, b, c…) calculée ici, comme l'appel du texte, et non plus par un compteur CSS : le modèle note-n de hteiml ne donnait ni
+  <!-- Lettre de l'apparat (a, b, c…) calculée ici, comme l'appel du texte, et non plus par un compteur CSS : le modèle note-n de hteiml ne donnait ni
        lettre ni numéro cohérent aux <app>. Le reste = note-n de hteiml. -->
   <xsl:template name="note-n">
     <xsl:variable name="resp" select="@resp"/>
@@ -197,7 +188,7 @@
       </xsl:otherwise>
     </xsl:choose>
   </xsl:template>
-  <xsl:template name="tp-will-nav"><!-- 2026-11-02 : navigation année/mois/jour retirée, le sommaire de dots-vue la remplace --></xsl:template>
+  <xsl:template name="tp-will-nav"><!-- Pas de navigation année/mois/jour : le sommaire de dots-vue en tient lieu. --></xsl:template>
   <xsl:template name="tp-mode-bar">
     <xsl:variable name="w" select="@xml:id"/>
     <input type="radio" class="tp-mode tp-mode-tr" name="tp-mode-{$w}" id="tp-mode-tr-{$w}" checked="checked"/>
@@ -205,9 +196,8 @@
     <input type="radio" class="tp-mode tp-mode-ed" name="tp-mode-{$w}" id="tp-mode-ed-{$w}"/>
     <label class="tp-mode-label" for="tp-mode-ed-{$w}">Édition</label>
   </xsl:template>
-  <!-- 2026-12-08 : apparat comme dans les autres éditions : lemme, puis appel lettré (a, b…) lié à la
-       liste du bas de page ; l'appel ne sort qu'en Transcription. Un app sans note (will-026) n'a
-       ni appel ni lettre. -->
+  <!-- Apparat : lemme, puis appel lettré (a, b…) lié à la liste du bas de page, en Transcription seulement ;
+       un app sans note n'a ni appel ni lettre. -->
   <xsl:template match="tei:app[not(@rend = 'table')]" priority="20">
     <span class="app">
       <xsl:attribute name="id">
@@ -219,8 +209,7 @@
       </xsl:if>
     </span>
   </xsl:template>
-  <!-- 2026-12-08 : TEI restructuré (Philippe) : plus de niveaux mois et jour, seulement l'année ; page d'année et
-       page « Les testaments » = leur titre, sans fac-similé (classe sans-image), le sommaire est celui de dots-vue. -->
+  <!-- Page d'année et page « Les testaments » = leur titre, sans fac-similé (classe sans-image) ; sommaire de dots-vue. -->
   <!-- Titre d'ouverture d'un testament (« Ceci est mon testament… ») : h2, sous le numéro du testament -->
   <xsl:template match="tei:text[starts-with(@xml:id, 'will-')]/tei:body/tei:div[@type = 'will']/tei:head" priority="40">
     <xsl:apply-templates select="tei:pb"/>
@@ -284,7 +273,7 @@
 
   <!-- ==== 3. PROPRE AU PROJET ==== -->
   <xsl:template match="tei:TEI[tei:teiHeader]/tei:text" priority="15"/>
-  <!-- date d'un testament dans l'index des testateurs : <date> écrite après le renvoi (2026-12-08) -->
+  <!-- Date d'un testament dans l'index des testateurs : <date> écrite après le renvoi. -->
   <xsl:template name="tp-date-testament">
     <xsl:for-each select="following-sibling::*[1][self::tei:date]">
       <xsl:value-of select="concat(' (', normalize-space(.), ')')"/>
@@ -358,9 +347,8 @@
     </xsl:choose>
     <xsl:call-template name="tp-page-comment"/>
   </xsl:template>
-  <!-- 2026-12-03 (parité ÉLEC) : testament illisible, édité d'après la copie du notaire (testament 18).
-       Transcription : rien du testament (l'enveloppe reste), une note ; Édition : une note, puis le texte de la copie
-       avec ses pages. Les deux notes sont celles de l'ancien site. -->
+  <!-- Testament illisible, édité d'après la copie du notaire (testament 18) : en Transcription, une note ;
+       en Édition, une note puis le texte de la copie avec ses pages. -->
   <xsl:template match="tei:div[@subtype = 'edited-from-notary-transcription']" priority="30">
     <p class="tp-tr editorialComment tp-note-notariale">Note des auteurs de l’édition : nous ne fournissons pas de transcription du testament qui est illisible.</p>
     <div class="tp-ed tp-notariale">
@@ -447,14 +435,14 @@
     <span class="tp-tr tp-var"><xsl:apply-templates select="tei:orig/node() | tei:abbr/node() | tei:sic/node()"/></span>
     <span class="tp-ed tp-var"><xsl:apply-templates select="tei:reg/node() | tei:expan/node() | tei:corr/node()"/></span>
   </xsl:template>
-  <!-- 2026-12-03 (parité ÉLEC) : sic et corr hors choice : sic en Transcription, corr en Édition. -->
+  <!-- Sic et corr hors choice : sic en Transcription, corr en Édition. -->
   <xsl:template match="tei:sic[not(parent::tei:choice)]" priority="30">
     <span class="tp-tr tp-var"><xsl:apply-templates/></span>
   </xsl:template>
   <xsl:template match="tei:corr[not(parent::tei:choice)]" priority="30">
     <span class="tp-ed tp-var"><xsl:apply-templates/></span>
   </xsl:template>
-  <!-- 2026-12-03 (parité ÉLEC) : ligne de points (testament 123) et post-scriptum en marge (testament 126) : mentions de
+  <!-- Ligne de points (testament 123) et post-scriptum en marge (testament 126) : mentions de
        l'ancien site en Transcription ; la ligne de points n'est pas reproduite en Édition. -->
   <xsl:template match="tei:seg[@type = 'pointsLine_inline']" priority="30">
     <span class="tp-tr editorialComment">(ligne de points)</span>
@@ -463,7 +451,7 @@
     <span class="tp-tr editorialComment">(En marge de gauche)</span>
     <xsl:next-match/>
   </xsl:template>
-  <!-- 2026-12-03 (parité ÉLEC) : mot écrit en trop, entre chevrons (CSS). -->
+  <!-- Mot écrit en trop, entre chevrons (CSS). -->
   <xsl:template match="tei:surplus" priority="20">
     <span class="surplus"><xsl:apply-templates/></span>
   </xsl:template>
@@ -479,7 +467,7 @@
       <span class="tp-ed tp-lb-sp"><xsl:text> </xsl:text></span>
     </xsl:if>
   </xsl:template>
-  <!-- 2026-10-29 : lacunes (<gap reason="unreadable"/>, "deleted-unreadable", testaments 18 et 60) : hteiml écrivait la
+  <!-- Lacunes (<gap reason="unreadable"/>, "deleted-unreadable", testaments 18 et 60) : hteiml écrivait la
        raison brute, en anglais (« [deleted-unreadable] »). Mention en français, dans le style des commentaires éditoriaux. -->
   <xsl:template match="tei:gap[@reason = ('unreadable', 'deleted-unreadable', 'illegible')]" priority="20">
     <span class="gap" title="{if (@reason = 'deleted-unreadable') then 'passage biffé illisible' else 'passage illisible'}">
@@ -567,7 +555,7 @@
       </xsl:attribute>
       <xsl:variable name="unite" select="substring-after(normalize-space(@ref), '#')"/>
       <xsl:attribute name="href">
-        <!-- 2026-11-05 : la notice est une ancre de la page d'index (refId=EAime donnait une 404) -->
+        <!-- La notice est une ancre de la page d'index (refId=EAime donnait une 404) -->
         <xsl:value-of select="concat('testaments-poilus-edition?refId=',
             tp:page(@corresp, if (self::tei:persName) then 'index-testateurs' else 'index-lieux'),
             if ($unite != '') then concat('#', $unite) else '')"/>
@@ -645,7 +633,7 @@
           </xsl:if>
           <xsl:attribute name="href">
                         <xsl:choose>
-              <!-- 2026-12-08 : un testateur est sur la page unique de l'index (plus de pages par lettre) -->
+              <!-- Un testateur est sur la page unique de l'index. -->
               <xsl:when test="@type = 'linkToPersonsIndex'">
                 <xsl:value-of select="concat('testaments-poilus-edition?refId=index-testateurs#', $cible)"/>
               </xsl:when>
@@ -674,21 +662,13 @@
     </a>
   </xsl:template>
 
-  <!-- ====================================================================
-       Index des testateurs et des lieux de décès en tableaux triables et filtrables
-       (2026-10-13 ; module commun tableau-filtrable.xsl, comportement dans
-       testaments-poilus.customJs.js des settings dots-vue).
-       Une seule page par index (index-testateurs, index-lieux), sans page par lettre
-       (2026-11-05, Maxime : « on l'utilisera pas ») ; chaque index est une unité citable
-       entière, DoTS en donne tout le contenu (plus de fichier compagnon depuis le 08/12/2026).
-       Chaque ligne garde l'@xml:id de l'entrée : les liens existants vers #EAime, #pl-039…
-       tombent sur elle.
-       ==================================================================== -->
+  <!-- ==== Index des testateurs et des lieux de décès : tableaux triables et filtrables, une page par index (unité citable entière) ;
+       chaque ligne garde l'@xml:id de l'entrée, cible des liens existants ==== -->
   <xsl:template version="3.0" match="tei:listPerson[@xml:id = 'index-testateurs'] | tei:listPlace[@xml:id = 'index-lieux']" priority="12">
     <xsl:variable name="personnes" select="self::tei:listPerson"/>
     <xsl:variable name="entrees" select=".//tei:person | .//tei:place"/>
     <section id="{@xml:id}" class="{if ($personnes) then 'tp-index-persons' else 'tp-index-places'}">
-      <!-- 2026-10-19 : titre de page (h1.head) comme les autres corpus, et non un h2 en style en ligne -->
+      <!-- Titre de page (h1.head) comme les autres corpus, et non un h2 en style en ligne -->
       <h1 class="head"><xsl:value-of select="if ($personnes) then 'Index des testateurs' else 'Index des lieux de décès'"/></h1>
       <xsl:choose>
         <xsl:when test="$personnes"><xsl:call-template name="tp-tableau-testateurs"><xsl:with-param name="entrees" select="$entrees"/><xsl:with-param name="nom-csv" select="'testaments-testateurs'"/></xsl:call-template></xsl:when>
@@ -720,7 +700,7 @@
           </tr>
           <tr class="tf-filtres">
             <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="0"/><xsl:with-param name="libelle" select="'Nom'"/><xsl:with-param name="liste" select="concat($nom-csv, '-noms')"/><xsl:with-param name="suggestions" select="sort(distinct-values($entrees/tei:persName/tei:surname ! normalize-space(.)), $uca)"/></xsl:call-template>
-            <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="1"/><xsl:with-param name="libelle" select="'Année de naissance'"/><xsl:with-param name="type" select="'intervalle'"/><xsl:with-param name="min" select="string(min($entrees/tei:birth[. castable as xs:integer]/xs:integer(.)))"/><xsl:with-param name="max" select="string(max($entrees/tei:birth[. castable as xs:integer]/xs:integer(.)))"/></xsl:call-template><!-- 2026-11-05 : intervalle sur l'année de naissance (data-sort), comme les « Années » des Testaments -->
+            <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="1"/><xsl:with-param name="libelle" select="'Année de naissance'"/><xsl:with-param name="type" select="'intervalle'"/><xsl:with-param name="min" select="string(min($entrees/tei:birth[. castable as xs:integer]/xs:integer(.)))"/><xsl:with-param name="max" select="string(max($entrees/tei:birth[. castable as xs:integer]/xs:integer(.)))"/></xsl:call-template><!-- Intervalle sur l'année de naissance (data-sort), comme les « Années » des Testaments -->
             <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="2"/><xsl:with-param name="libelle" select="'Notice'"/></xsl:call-template>
             <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="3"/><xsl:with-param name="libelle" select="'Décès'"/></xsl:call-template>
             <xsl:call-template name="tf-filtre"><xsl:with-param name="col" select="4"/><xsl:with-param name="libelle" select="'Testament'"/><xsl:with-param name="placeholder" select="'n°'"/></xsl:call-template>
@@ -833,7 +813,7 @@
                         </xsl:attribute>
                         <xsl:value-of select="normalize-space(.)"/>
                       </a>
-                      <!-- 2026-12-08 : testaments du testateur écrits dans l'index des lieux, après son renvoi -->
+                      <!-- Testaments du testateur écrits dans l'index des lieux, après son renvoi -->
                       <xsl:variable name="mort" select="."/>
                       <xsl:variable name="tw" select="following-sibling::tei:ref[@type = 'linkToEdition'][preceding-sibling::tei:ref[@type = 'linkToPersonsIndex'][1] is $mort]"/>
                       <xsl:if test="$tw">
@@ -856,8 +836,7 @@
     </div>
   </xsl:template>
 
-  <!-- 2026-11-05 (Maxime : « l'ancien site va être désactivé ») : anciens sites (*.enc.sorbonne.fr) fermés, plus aucun
-       lien vers eux ; le texte reste. Les réécritures vers dots-vue de cette feuille (priorité plus forte) passent avant. -->
+  <!-- Liens vers les anciens sites (*.enc.sorbonne.fr) : le texte seul ; les réécritures vers dots-vue de cette feuille passent avant. -->
   <xsl:template match="tei:ref[matches(@target, '^https?://([a-z0-9-]+\.)*enc\.sorbonne\.fr')]
                        | tei:ptr[matches(@target, '^https?://([a-z0-9-]+\.)*enc\.sorbonne\.fr')]" mode="#all" version="3.0" priority="1">
     <xsl:choose>
