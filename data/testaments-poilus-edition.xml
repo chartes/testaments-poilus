@@ -16,6 +16,40 @@
                         chartes</affiliation>
                   </persName>
                </respStmt>
+            <respStmt>
+               <resp>Identification et édition critique des documents, élaboration des index, rédaction de l’introduction</resp>
+               <name>Christine Nougaret (École nationale des chartes, Centre Jean-Mabillon)</name>
+            </respStmt>
+            <respStmt>
+               <resp>Numérisation en mode image des documents</resp>
+               <orgName>Archives nationales, direction de l’Appui scientifique, département de la Conservation, service Image</orgName>
+            </respStmt>
+            <respStmt>
+               <resp>Analyse et indexation des minutes notariales au sein des instruments de recherche de la salle des inventaires virtuelle des Archives nationales</resp>
+               <name>Mélisa Locatelli</name>
+            </respStmt>
+            <respStmt>
+               <resp>Direction de l’analyse et de l’indexation des minutes notariales</resp>
+               <name>Marie-Françoise Limon-Bonnet (Archives nationales, direction des Fonds, département du Minutier central des notaires de Paris)</name>
+            </respStmt>
+            <respStmt>
+               <resp>Rédaction de la section sur le projet</resp>
+               <name>Christine Nougaret</name>
+               <name>Florence Clavaud</name>
+            </respStmt>
+            <respStmt>
+               <resp>Conception du modèle de balisage XML/TEI, encodage XML/TEI de l’ensemble des contenus, contrôles de qualité et de cohérence</resp>
+               <name>Florence Clavaud</name>
+               <name>Natalia Pashkeeva (École nationale des chartes, Centre Jean-Mabillon)</name>
+            </respStmt>
+            <respStmt>
+               <resp>Conception et réalisation du site web</resp>
+               <name>Florence Clavaud</name>
+            </respStmt>
+            <respStmt>
+               <resp>Hébergement du site web</resp>
+               <name>Julien Delord (École nationale des chartes, centre de ressources informatiques)</name>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher ref="https://www.chartes.psl.eu/">École nationale des chartes</publisher>
@@ -105,6 +139,7 @@
             <change when="2026-09-29">Paratextes : Liens Mémoire des hommes : les 4 renvois à la base des morts pour la France (ancienne page article.php, disparue) visent sa page de recherche actuelle.</change>
             <change when="2026-10-04">Mentions légales : l'exemple de citation du testament n° 5 renvoie au testament dans l'édition (#will-005) au lieu de l'ancienne page ÉLEC (adresse affichée inchangée) ; 3 adresses du SIV des Archives nationales sans leurs blancs finaux. Le lien Mémoire des hommes d'Alphonse René Poy (ARK m00523a0533d7f92, 404) est laissé : site en maintenance le 04/10, fiche non retrouvée.</change>
             <change when="2026-10-02">Les trois fichiers testaments-poilus-edition, -index et -introduction sont réunis en un seul TEI, sous l’identifiant de l’édition : paratextes, testaments et index sont trois parties du même &lt;text&gt;, un seul refsDecl les déclare, et les deux listes englobantes de l’index deviennent des unités citables (index-testateurs, index-lieux), titrées comme dans le sommaire : « Index des testateurs » (head ajouté) et « Index des lieux de décès » (au lieu de « Lieux de décès »).</change>
+            <change when="2026-12-17">Crédits repris de la page « Crédits » de l’ancien site (elec.enc.sorbonne.fr/testaments-de-poilus/) : huit respStmt.</change>
          </listChange>
       </revisionDesc>
    </teiHeader>

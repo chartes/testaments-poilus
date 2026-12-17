@@ -20,7 +20,8 @@
     <dct:title scope="document" xpath="/TEI/teiHeader/fileDesc/titleStmt/title[1]"/>
     <dct:created scope="document" xpath="/TEI/teiHeader/profileDesc/creation/date[not(@type)]"/>
     <dct:language scope="document" xpath="/TEI/teiHeader/profileDesc/langUsage/language/tokenize(@ident)"/>
-    <dct:contributor scope="document" xpath="/TEI/teiHeader/fileDesc/titleStmt/principal | /TEI/teiHeader/fileDesc/titleStmt/editor"/>
+    <!-- Crédits : principal, editor et les noms des respStmt, sans courriel ni affiliation, dédoublonnés. -->
+    <dct:contributor scope="document" xpath="let $c := function($x) { if ($x//forename or $x//surname) then normalize-space(concat($x//forename[1], ' ', $x//surname[1])) else replace(normalize-space(string-join($x/node()[not(self::email or self::affiliation or self::roleName)], '')), '\s*\(.*\)$', '') } return distinct-values((/TEI/teiHeader/fileDesc/titleStmt/(principal | editor) ! normalize-space(.), /TEI/teiHeader/fileDesc/titleStmt/respStmt/(name | persName | orgName) ! $c(.)))"/>
     <dct:publisher scope="document" xpath="/TEI/teiHeader/fileDesc/publicationStmt/publisher"/>
     <dct:issued scope="document" xpath="/TEI/teiHeader/fileDesc/publicationStmt/date[1]"/>
     <dct:bibliographicCitation scope="document" xpath="/TEI/teiHeader/fileDesc/notesStmt/note[@type='citation']"/>
@@ -38,6 +39,14 @@
       <dots:objectProperty name="name" xpath="."/>
       <dots:objectProperty name="sameAs" xpath="subsequence(tokenize(@ref), 2)"/>
     </schema:editor>
+    <!-- Collaborateurs affichés après l'éditeur scientifique : les respStmt hors principal et editor,
+         sous la forme « nom, fonction (années) », avec leurs autorités (@ref). -->
+    <schema:contributor scope="document" xpath="let $ts := /TEI/teiHeader/fileDesc/titleStmt, $c := function($x) { if ($x//forename or $x//surname) then normalize-space(concat($x//forename[1], ' ', $x//surname[1])) else replace(normalize-space(string-join($x/node()[not(self::email or self::affiliation or self::roleName)], '')), '\s*\(.*\)$', '') }, $ed := $ts/(principal | editor) ! normalize-space(.) for $x in $ts/respStmt/(name | persName | orgName) let $n := $c($x) where $n != '' and not($n = $ed) group by $n return $x[1]" type="object">
+      <dots:objectProperty name="@type" xpath="if (local-name() = 'orgName') then 'schema:Organization' else 'schema:Person'"/>
+      <dots:objectProperty name="@id" xpath="tokenize(@ref)[1]"/>
+      <dots:objectProperty name="name" xpath="let $c := function($x) { if ($x//forename or $x//surname) then normalize-space(concat($x//forename[1], ' ', $x//surname[1])) else replace(normalize-space(string-join($x/node()[not(self::email or self::affiliation or self::roleName)], '')), '\s*\(.*\)$', '') }, $n := $c(.) return concat($n, ', ', string-join(distinct-values(ancestor::titleStmt/respStmt[(name | persName | orgName)[$c(.) = $n]]/resp ! normalize-space(.) ! concat(lower-case(substring(., 1, 1)), substring(., 2))), ' ; '))"/>
+      <dots:objectProperty name="sameAs" xpath="subsequence(tokenize(@ref), 2)"/>
+    </schema:contributor>
     <schema:publisher scope="document" xpath="/TEI/teiHeader/fileDesc/publicationStmt/publisher" type="object">
       <dots:objectProperty name="@type" resourceId="all">schema:Organization</dots:objectProperty>
       <dots:objectProperty name="@id" xpath="./@ref"/>
